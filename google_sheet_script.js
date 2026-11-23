@@ -202,7 +202,12 @@ function supprimerTache(id, date) {
 const contacts = () => onglet("Contacts", ["Nom", "Tous les (jours)", "Dernier contact", "Note"]);
 // « Quand » : texte libre (ex. « jusqu'au 4 janv. ») ; « Fin » : date AAAA-MM-JJ après laquelle l'idée n'est plus proposée
 // « Avec » : la personne avec qui faire cette sortie (nom tel qu'il est dans l'onglet Contacts)
-const activites = () => onglet("Activités", ["Id", "Activité", "Catégorie", "Lieu", "Lien", "Faite le", "Quand", "Fin", "Avec"]);
+const ENTETES_ACTIVITES = ["Id", "Activité", "Catégorie", "Lieu", "Lien", "Faite le", "Quand", "Fin", "Avec", "Détail", "Prix"];
+function activites() {
+  const f = onglet("Activités", ENTETES_ACTIVITES);
+  if (f.getRange(1, 10).getValue() === "") f.getRange(1, 1, 1, ENTETES_ACTIVITES.length).setValues([ENTETES_ACTIVITES]);  // anciennes versions : 9 colonnes
+  return f;
+}
 
 function joursEntre(debut, fin) {
   return Math.round((new Date(fin + "T12:00:00") - new Date(debut + "T12:00:00")) / 86400000);
@@ -219,7 +224,7 @@ function social(date) {
   }).sort((a, b) => b.retard - a.retard);
   const idees = lignes(activites()).filter(l => l.valeurs[1] && (l.valeurs[5] || !l.valeurs[7] || l.valeurs[7] >= date)).map(l =>
     ({ id: l.valeurs[0], titre: l.valeurs[1], categorie: l.valeurs[2], lieu: l.valeurs[3], lien: l.valeurs[4], faite: l.valeurs[5],
-       quand: l.valeurs[6] || "", fin: l.valeurs[7] || "", avec: l.valeurs[8] || "" }));
+       quand: l.valeurs[6] || "", fin: l.valeurs[7] || "", avec: l.valeurs[8] || "", detail: l.valeurs[9] || "", prix: l.valeurs[10] || "" }));
   return { contacts: liste, activites: idees };
 }
 
@@ -245,11 +250,11 @@ function supprimerContact(nom, date) {
   return social(date);
 }
 
-function enregistrerActivites(liste) {  // [{ titre, categorie, lieu, lien, quand, fin }] ; ignore les doublons
+function enregistrerActivites(liste) {  // [{ titre, categorie, lieu, lien, quand, fin, detail, prix }] ; ignore les doublons
   const deja = lignes(activites()).map(l => l.valeurs[1].toLowerCase());
   const nouvelles = liste.filter(a => a.titre && !deja.includes(a.titre.toLowerCase()));
   nouvelles.forEach((a, i) => activites().appendRow([String(Date.now() + i), a.titre, a.categorie || "Autre", a.lieu || "", a.lien || "", "",
-    a.quand || "", a.fin || ""]));
+    a.quand || "", a.fin || "", "", a.detail || "", a.prix || ""]));
   return nouvelles.length;
 }
 

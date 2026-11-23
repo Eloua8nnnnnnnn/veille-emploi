@@ -163,6 +163,8 @@
   .idee .titre-idee { font-size: 14px; font-weight: 500; }
   .idee .actions-idee { display: flex; gap: 6px; align-items: center; margin-top: auto; }
   .idee a { font-size: 12px; color: var(--violet-moyen); }
+  .idee .texte-idee { margin: 0; font-size: 13px; line-height: 1.45; color: var(--texte); }
+  .idee .prix { align-self: flex-start; font-size: 12px; font-weight: 500; color: var(--violet); background: var(--violet-fond); border-radius: 999px; padding: 2px 10px; }
   .cat { font-size: 11px; padding: 2px 9px; border-radius: 999px; align-self: flex-start; }
   details.faites summary { cursor: pointer; font-size: 13px; color: var(--discret); margin: 14px 0 8px; }
   @media (max-width: 1100px) { .theatre { grid-template-columns: 1fr; } }
@@ -345,7 +347,9 @@ function fauxJour(date) {
 }
 const FAUX_SOCIAL = { contacts: [
     { nom: "Paul", frequence: 30, dernier: "2026-10-08", note: "" }, { nom: "Léa", frequence: 14, dernier: "2026-11-18", note: "" },
-    { nom: "Mamie", frequence: 7, dernier: "2026-11-10", note: "" } ], activites: [] };
+    { nom: "Mamie", frequence: 7, dernier: "2026-11-10", note: "" } ], activites: [
+    { id: "a1", titre: "Exemple d'exposition (titre exact)", categorie: "Expo", lieu: "Un musée, Paris 4e", quand: "jusqu'au 15 févr.", prix: "14 € · gratuit -26 ans",
+      detail: "Deux phrases sur ce qu'on y voit et pourquoi ça vaut le détour. Données fictives pour l'aperçu.", lien: "#", faite: "" } ] };
 function fauxSocial(date) {
   const ecart = d => d ? Math.round((new Date(date) - new Date(d)) / 86400000) : null;
   return { contacts: FAUX_SOCIAL.contacts.map(c => ({ ...c, ecart: ecart(c.dernier),
@@ -656,23 +660,8 @@ $("choix-social").addEventListener("click", e => {
 });
 
 // ---------- Social ----------
-const CATEGORIES = { "Culture": "c-violet", "Plein air": "c-vert", "Restaurants": "c-creme", "Sport": "c-bleu", "Soirée": "c-rose", "Balade": "c-vert", "Autre": "c-bleu" };
+const CATEGORIES = { "Expo": "c-violet", "Concert": "c-rose", "Culture": "c-violet", "Plein air": "c-vert", "Restaurants": "c-creme", "Sport": "c-bleu", "Soirée": "c-rose", "Balade": "c-vert", "Autre": "c-bleu" };
 $("categorie-activite").innerHTML = Object.keys(CATEGORIES).map(c => `<option>${c}</option>`).join("");
-// Idées de départ : des classiques parisiens, à supprimer ou compléter librement
-const IDEES_DE_DEPART = [
-  { titre: "Pique-nique au bord du canal Saint-Martin", categorie: "Plein air", lieu: "Paris 10e" },
-  { titre: "Coucher de soleil aux Buttes-Chaumont", categorie: "Plein air", lieu: "Paris 19e" },
-  { titre: "Nocturne du jeudi au musée d'Orsay", categorie: "Culture", lieu: "Paris 7e" },
-  { titre: "Concert à la Philharmonie de Paris", categorie: "Culture", lieu: "Paris 19e" },
-  { titre: "Expo à la Fondation Louis Vuitton", categorie: "Culture", lieu: "Bois de Boulogne" },
-  { titre: "Déjeuner au marché des Enfants-Rouges", categorie: "Restaurants", lieu: "Paris 3e" },
-  { titre: "Brunch puis balade dans le Marais", categorie: "Restaurants", lieu: "Paris 3e-4e" },
-  { titre: "Balade sur la Coulée verte René-Dumont", categorie: "Balade", lieu: "Paris 12e" },
-  { titre: "Chiner aux puces de Saint-Ouen", categorie: "Balade", lieu: "Saint-Ouen" },
-  { titre: "Séance de bloc en salle d'escalade", categorie: "Sport", lieu: "" },
-  { titre: "Verre en terrasse au bord de la Seine", categorie: "Soirée", lieu: "" },
-  { titre: "Cinéma en plein air à La Villette (l'été)", categorie: "Culture", lieu: "Paris 19e" },
-];
 let donneesSocial = null, categorieChoisie = "";
 const initiales = nom => nom.split(/\s+/).map(m => m[0]).join("").slice(0, 2).toUpperCase();
 function texteContact(c) {
@@ -715,6 +704,8 @@ function afficherSocial(d) {
       <span class="cat ${CATEGORIES[a.categorie] || "c-bleu"}">${echapper(a.categorie)}</span>
       <span class="titre-idee">${echapper(a.titre)}</span>
       ${a.lieu || a.quand ? `<span class="detail-contact">${echapper([a.lieu, a.quand].filter(Boolean).join(" · "))}</span>` : ""}
+      ${a.prix ? `<span class="prix">${echapper(a.prix)}</span>` : ""}
+      ${a.detail ? `<p class="texte-idee">${echapper(a.detail)}</p>` : ""}
       <div class="actions-idee">
         <select class="avec ${a.avec ? "choisi" : ""}" data-avec="${echapper(a.id)}" aria-label="Avec qui ?">
           <option value="">Avec qui ?</option>${d.contacts.map(c => `<option ${c.nom === a.avec ? "selected" : ""}>${echapper(c.nom)}</option>`).join("")}
@@ -727,7 +718,7 @@ function afficherSocial(d) {
   $("activites").innerHTML = d.activites.length
     ? (aFaire.length ? `<div class="idees">${aFaire.map(idee).join("")}</div>` : `<div class="vide">Toutes les idées de cette catégorie sont faites.</div>`)
       + (faites.length ? `<details class="faites"><summary>Déjà faites (${faites.length})</summary><div class="idees">${faites.map(idee).join("")}</div></details>` : "")
-    : `<div class="vide">Aucune idée pour l'instant. <button class="lien" id="idees-depart">Ajouter des idées de départ</button></div>`;
+    : `<div class="vide">Aucune idée pour l'instant : clique sur « Plus d'idées avec Claude ».</div>`;
   majCarteSocial();
 }
 
@@ -762,7 +753,6 @@ $("activites").addEventListener("click", e => {
   const f = e.target.closest("[data-faite]"), s = e.target.closest("[data-supprimer-activite]");
   if (f) actionSocial("activiteFaite", f.dataset.faite, f.dataset.etat !== "1");
   if (s) actionSocial("supprimerActivite", s.dataset.supprimerActivite);
-  if (e.target.id === "idees-depart") actionSocial("ajouterActivites", IDEES_DE_DEPART);
 });
 $("plus-idees").addEventListener("click", async () => {
   const theatre = categorieChoisie === "Théâtre";
