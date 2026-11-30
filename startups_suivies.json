@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lien": "https://qru.pet/",
      "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "392a0fbafcab336eaffdec7542abc78dac7c09f9"
+   "empreinte": "5c85149addff32467ae2fa681a9de2902cfe811c"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -288,7 +288,7 @@
      "lieu": "Paris"
     }
    ],
-   "empreinte": "416cd403713ff6aeb4522a7d0bbb4a25c697d98e"
+   "empreinte": "77341920f575be76a4fe436fb442221c6d6c9afc"
   },
   "Treewater": {
    "site": "https://www.treewater.fr/",
@@ -763,6 +763,11 @@
    "page": "http://www.arlq.ai/careers",
    "offres": [
     {
+     "titre": "Junior - ITOps",
+     "lien": "http://www.arlq.ai/careers/junior-itops",
+     "lieu": "Paris (2nd arrondissement), hybrid"
+    },
+    {
      "titre": "Technical Program Manager, Research",
      "lien": "http://www.arlq.ai/careers/technical-program-manager-research",
      "lieu": "Paris"
@@ -813,7 +818,7 @@
      "lieu": "On-site in Paris (2nd arr.)"
     }
    ],
-   "empreinte": "9e8f1b9cf1b4a2edc22a28156780e457ddacdce1"
+   "empreinte": "98f79330d8209d9305cadbda597bb71038bf15c3"
   },
   "Actionable": {
    "site": "http://actionable.live/",
@@ -966,7 +971,12 @@
    "page": "https://www.ascendance-ft.com/career",
    "offres": [
     {
-     "titre": "Approvisionneur / Gestionnaire de stock(all gender)",
+     "titre": "Technical Pre-Sales Engineer (all gender)",
+     "lien": "https://taleez.com/apply/technical-pre-sales-all-gender-toulouse-ascendance-cdi",
+     "lieu": "Toulouse"
+    },
+    {
+     "titre": "Approvisionneur / Gestionnaire de stock (all gender)",
      "lien": "https://taleez.com/apply/approvisionneur-gestionnaire-de-stock-all-gender-muret-ascendance-cdi",
      "lieu": "Muret"
     },
@@ -1016,7 +1026,7 @@
      "lieu": "Toulouse"
     }
    ],
-   "empreinte": "6afcb0e72a30ef454273386045badfa72e23da79"
+   "empreinte": "0a2207553ba5db780cafcfa7006ed2d0e1c7b4cc"
   },
   "Womed": {
    "site": "http://www.womedtech.com/",
@@ -1098,7 +1108,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "3ae6c106e8d4b0ef546f6f525939a942735a2f48"
+   "empreinte": "0d16b907db519d3a2f3f664eb59a82bdc923b95d"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1230,6 +1240,11 @@
      "lieu": "Paris, France - hybrid"
     },
     {
+     "titre": "Founding Product Designer",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqMSGs5LDNjrcp48Y3xtNzH-founding-product-designer",
+     "lieu": "Paris, France - hybrid"
+    },
+    {
      "titre": "Senior backend engineer - NodeJS / Rust",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDo2YcQupubW5r7HskHJZsry-senior-backend-engineer-nodejs-rust",
      "lieu": "Paris, France - hybrid"
@@ -1270,17 +1285,12 @@
      "lieu": "Remote"
     },
     {
-     "titre": "Forward Deployed Engineer - UK",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqyJHNTHbv5YY-sgwY_vYm0-forward-deployed-engineer-uk",
-     "lieu": "United kingdom - remote"
-    },
-    {
      "titre": "Sales Leader - West Coast",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
      "lieu": "United states - remote"
     }
    ],
-   "empreinte": "f21019e2800c8989920980c98505b145c8c02d00"
+   "empreinte": "4e7ebb01ffacab8aae331137487eb07788d73687"
   },
   "Wheere": {
    "site": "http://wheere.io/",
