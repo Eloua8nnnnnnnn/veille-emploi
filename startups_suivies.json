@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/",
+     "lien": "https://qru.pet/offre-emploi-barf/",
      "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "5c85149addff32467ae2fa681a9de2902cfe811c"
+   "empreinte": "23b34d4f972ffb8ec004733c1352139963f3f63c"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -1108,7 +1108,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "0d16b907db519d3a2f3f664eb59a82bdc923b95d"
+   "empreinte": "b4ae7ab4b094f3e0d75c80009a56ec931ce551d1"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1118,7 +1118,7 @@
    "outil": "page",
    "page": "https://www.encarta.bio/home",
    "offres": [],
-   "empreinte": "dc5f6c6aa6233a81e1357223745adbe10d3fcbdf"
+   "empreinte": "6a331d883d640a962d8ad3ed5aca62f33e1c7ace"
   },
   "Stracker": {
    "site": "http://www.stracker.tech/",
@@ -1189,7 +1189,7 @@
    "outil": "page",
    "page": "http://twinsight-medical.com/careers/",
    "offres": [],
-   "empreinte": "7807e0194621c69f07762259ef5c6c54b24a5d93"
+   "empreinte": "61bf51f746cad293547b8443db359cc6b7713b18"
   },
   "Rivage": {
    "site": "https://eldorado.co/bo/portfolio/stats?field_date_de_lev_e_souhait_value%5Bmin%5D%5Bdate%5D=06%2F07%2F26&amp;field_date_de_lev_e_souhait_value%5Bmax%5D%5Bdate%5D=12%2F07%2F26&amp;field_business_model_tid_op=or&amp;field_sector_tid_op=or&amp;field_strategy_tid_op=or&amp;field_votre_lev_e_de_fond_tid_op=or&amp;field_montant_de_l_investissemen_value_op=%3D&amp;field_montant_de_l_investissemen_value%5Bvalue%5D=&amp;field_montant_de_l_investissemen_value%5Bmin%5D=&amp;field_montant_de_l_investissemen_value%5Bmax%5D=",
@@ -1235,13 +1235,13 @@
    "page": "http://www.tsuga.com/resources/join-us",
    "offres": [
     {
-     "titre": "Senior Product Manager",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
+     "titre": "Founding Product Designer",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqMSGs5LDNjrcp48Y3xtNzH-founding-product-designer",
      "lieu": "Paris, France - hybrid"
     },
     {
-     "titre": "Founding Product Designer",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqMSGs5LDNjrcp48Y3xtNzH-founding-product-designer",
+     "titre": "Senior Product Manager",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
      "lieu": "Paris, France - hybrid"
     },
     {
@@ -1260,19 +1260,9 @@
      "lieu": "United states - remote"
     },
     {
-     "titre": "Sales Leader - UK",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDoWp2Ae2w2300RkGat4bA8W-sales-leader-uk",
-     "lieu": "United kingdom - remote"
-    },
-    {
      "titre": "Product Marketing Manager, USA",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrOPV1aG3tyBT62QxvjdHqo-product-marketing-manager-usa",
      "lieu": "United states - remote"
-    },
-    {
-     "titre": "Head of Enablement, GTM",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDoCP5J4gS55hRRQy-5dzygS-head-of-enablement-gtm",
-     "lieu": "New york, United states - remote"
     },
     {
      "titre": "Regional Marketing Manager, USA",
@@ -1280,17 +1270,12 @@
      "lieu": "United states - remote"
     },
     {
-     "titre": "Enterprise Sales Account Executive, LATAM",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDoZG_bg7VUeOu48mP6dICtY-enterprise-sales-account-executive-latam",
-     "lieu": "Remote"
-    },
-    {
      "titre": "Sales Leader - West Coast",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
      "lieu": "United states - remote"
     }
    ],
-   "empreinte": "4e7ebb01ffacab8aae331137487eb07788d73687"
+   "empreinte": "e7c738e0694701f048c9eac5c02171d894dbdb19"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1591,7 +1576,7 @@
    "outil": "page",
    "page": "https://tiva-performance.com/pages/performance-club",
    "offres": [],
-   "empreinte": "a27d10948505a92087d3824efdf1d20259ef179a"
+   "empreinte": "911422a9b0cd258b8850be12391650bbfe1eb417"
   },
   "Lucis": {
    "site": "https://www.lucis.life/fr",
@@ -1628,16 +1613,21 @@
    "offres": [
     {
      "titre": "Account Manager",
-     "lien": "mailto:recrutement@thia.fr",
+     "lien": "https://www.thiasantementale.fr/jobs",
      "lieu": "Paris 8e"
     },
     {
      "titre": "Product Manager",
-     "lien": "mailto:recrutement@thia.fr",
+     "lien": "https://www.thiasantementale.fr/jobs",
      "lieu": "Montpellier"
+    },
+    {
+     "titre": "Assistant(e) opérations et support",
+     "lien": "https://www.thiasantementale.fr/jobs",
+     "lieu": "Paris 8ème arrondissement"
     }
    ],
-   "empreinte": "5624301c0941183999c80091ee05d893e8b7ca7b"
+   "empreinte": "8959bcc0aade17e2caf83f2fbd16668724f2718f"
   },
   "MySunBed": {
    "site": "http://mysunbed.com",
