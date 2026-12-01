@@ -78,6 +78,7 @@ MOTS_EXCLUS_STARTUP = re.compile(
     r"|head of|director|vp|vice president|senior|sr\.?|lead|principal)\b",
     re.I,
 )
+LECTURES_PARTIELLES = set()  # sources dont un des sites n'a pas répondu : on n'en retire aucune offre ce jour-là
 LIENS_CONNUS = set()  # rempli par main() : évite de rouvrir chaque jour les annonces déjà analysées
 
 
@@ -876,34 +877,121 @@ def jeunes_startups():
 FONDS_GETRO = ["jobs.accel.com", "jobs.generalcatalyst.com", "jobs.insightpartners.com", "jobs.khoslaventures.com",
                "jobs.thrivecap.com", "jobs.craftventures.com", "jobs.techstars.com",  # États-Unis et monde
                "careers.antler.co", "jobs.mevp.com"]  # Asie du Sud-Est (Antler) et Moyen-Orient (MEVP)
+FONDS_GETRO_EUROPE = ["careers.atomico.com", "careers.creandum.com", "jobs.pointnine.com", "jobs.hvcapital.com",
+                      "jobs.earlybird.com", "jobs.dawncapital.com", "jobs.byfounders.vc", "jobs.mmc.vc",
+                      "careers.speedinvest.com"]
 RECHERCHES_GETRO = ["chief of staff", "founder associate", "founders associate", "bizops", "business operations",
                     "strategy operations", "special projects", "associate product manager", "product manager", "product owner"]
 STADES_GARDES = {"pre_seed", "seed", "series_a", "series_b", "series_c"}  # jeunes startups en forte croissance
 
 
-def fonds_investissement():
-    """Offres des startups financées par de grands fonds (pages publiques Getro), filtrées par stade de financement."""
+def lire_getro(site):
+    """Offres des startups financées par un fonds (page publique Getro), filtrées par stade de financement."""
     offres = {}
-    for site in FONDS_GETRO:
-        for recherche in RECHERCHES_GETRO:
-            contenu = lire(f"https://{site}/jobs", params={"q": recherche}).text
-            m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', contenu, re.S)
-            if not m:
+    for recherche in RECHERCHES_GETRO:
+        contenu = lire(f"https://{site}/jobs", params={"q": recherche}).text
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', contenu, re.S)
+        if not m:
+            continue
+        for o in json.loads(m.group(1))["props"]["pageProps"]["initialState"]["jobs"]["found"]:
+            org = o.get("organization") or {}
+            # « Remote » est une plateforme qui republie les offres d'autres entreprises : on l'ignore
+            if org.get("stage") not in STADES_GARDES or not o.get("url") or org.get("name") == "Remote":
                 continue
-            for o in json.loads(m.group(1))["props"]["pageProps"]["initialState"]["jobs"]["found"]:
-                org = o.get("organization") or {}
-                # « Remote » est une plateforme qui republie les offres d'autres entreprises : on l'ignore
-                if org.get("stage") not in STADES_GARDES or not o.get("url") or org.get("name") == "Remote":
-                    continue
-                offres.setdefault(o["url"], {
-                    "entreprise": org.get("name", ""),
-                    "titre": o["title"],
-                    "lieu": " / ".join(o.get("locations") or []) or ("Remote" if o.get("workMode") == "remote" else ""),
-                    "date_publication": datetime.fromtimestamp(o["createdAt"], timezone.utc).strftime("%Y-%m-%d") if o.get("createdAt") else "",
-                    "lien": o["url"],  # lien direct vers l'annonce sur le site de la startup
-                })
-            time.sleep(1)
+            offres.setdefault(o["url"], {
+                "entreprise": org.get("name", ""),
+                "titre": o["title"],
+                "lieu": " / ".join(o.get("locations") or []) or ("Remote" if o.get("workMode") == "remote" else ""),
+                "date_publication": datetime.fromtimestamp(o["createdAt"], timezone.utc).strftime("%Y-%m-%d") if o.get("createdAt") else "",
+                "lien": o["url"],  # lien direct vers l'annonce sur le site de la startup
+            })
+        time.sleep(1)
     return list(offres.values())
+
+
+def lire_fonds(source, lire_site, sites):
+    """Lit plusieurs fonds. Si l'un d'eux ne répond pas (deux essais), on continue avec les autres."""
+    offres, echecs = {}, 0
+    for site in sites:
+        for essai in (1, 2):
+            try:
+                for o in lire_site(site):
+                    offres.setdefault(o["lien"], o)
+                break
+            except Exception as erreur:
+                if essai == 1:
+                    time.sleep(10)
+                    continue
+                print(f"⚠️  {source}, {site} : lecture impossible ({erreur})")
+                LECTURES_PARTIELLES.add(source)
+                echecs += 1
+    if echecs == len(sites):
+        raise RuntimeError("aucun fonds lisible")
+    return list(offres.values())
+
+
+def fonds_investissement():
+    return lire_fonds("Fonds d'investissement (US)", lire_getro, FONDS_GETRO)
+
+
+def fonds_europe():
+    return lire_fonds("Fonds européens", lire_getro, FONDS_GETRO_EUROPE)
+
+
+# Fonds dont le site d'offres utilise l'outil Consider
+FONDS_CONSIDER = ["careers.balderton.com", "jobs.notion.vc", "jobs.alven.co", "jobs.xange.vc",  # Europe
+                  "jobs.sequoiacap.com", "jobs.lsvp.com",  # États-Unis et monde (Sequoia, Lightspeed)
+                  "careers.peakxv.com", "jobs.monkshill.com"]  # Inde et Asie du Sud-Est
+RECHERCHES_CONSIDER = ["chief of staff", "founder", "business operations", "bizops", "strategy", "special projects",
+                       "product manager", "product owner", "product analyst"]
+SALARIES_MAX_CONSIDER = 500  # Consider ne distingue pas les séries B, C, D… (« Growth ») : on limite donc la taille
+
+
+def lire_consider(site):
+    """Offres des startups financées par un fonds dont le site utilise Consider (recherche publique, sans connexion).
+    Comme un visiteur : on ouvre la page, qui donne un jeton de session, puis on lance les recherches avec ce jeton."""
+    offres = {}
+    session = requests.Session()
+    session.headers.update(EN_TETES)
+    page = session.get(f"https://{site}/jobs", timeout=30)
+    page.raise_for_status()
+    jeton = re.search(r'"csrfToken":"([^"]+)"', page.text)
+    fonds = re.search(r'"board":(\{[^}]*\})', page.text)
+    if not jeton or not fonds:
+        raise RuntimeError(f"{site} : la page a changé")
+    for recherche in RECHERCHES_CONSIDER:
+        trouvees, suite = [], {}
+        while True:  # par pages de 100 offres
+            time.sleep(1)
+            reponse = session.post(f"https://{site}/api-boards/search-jobs", timeout=60,
+                                   headers={"x-csrf-token": jeton.group(1)},
+                                   json={"meta": {"size": 100, **suite}, "board": json.loads(fonds.group(1)),
+                                         "query": {"titlePrefix": recherche}})
+            reponse.raise_for_status()
+            resultat = reponse.json()
+            trouvees += resultat["jobs"]
+            sequence = resultat["meta"].get("sequence")
+            if not sequence or not resultat["jobs"] or len(trouvees) >= 1000:
+                break
+            suite = {"sequence": sequence}
+        for o in trouvees:
+            stade = (o.get("fundingLV") or {}).get("value")
+            salaries = o.get("companyStaffCount")
+            petite = salaries is not None and salaries <= SALARIES_MAX_CONSIDER
+            if not o.get("url") or not (stade in ("Seed funded", "Series A") or (stade in ("Growth", None) and petite)):
+                continue
+            offres.setdefault(o["url"], {
+                "entreprise": o.get("companyName", ""),
+                "titre": o["title"],
+                "lieu": " / ".join(l for l in o.get("locations") or [] if l) or ("Remote" if o.get("remote") else ""),
+                "date_publication": (o.get("timeStamp") or "")[:10],
+                "lien": o["url"],
+            })
+    return list(offres.values())
+
+
+def fonds_consider():
+    return lire_fonds("Fonds (Consider)", lire_consider, FONDS_CONSIDER)
 
 
 # ---------- LinkedIn : recherche publique (sans connexion), postes de Chief of Staff dans le monde ----------
@@ -1139,11 +1227,13 @@ SOURCES = {"Etihad Airways": etihad, "Lufthansa": lufthansa,
            "Business France (VIE)": business_france, "Y Combinator": y_combinator,
            "French Tech 120": french_tech, "Asie / Moyen-Orient": asie_moyen_orient,
            "Afrique": afrique, "Jeunes startups (levées de fonds)": jeunes_startups,
-           "Fonds d'investissement (US)": fonds_investissement, "Hacker News (US)": who_is_hiring, "LinkedIn": linkedin,
+           "Fonds d'investissement (US)": fonds_investissement,
+           "Fonds européens": fonds_europe, "Fonds (Consider)": fonds_consider, "Hacker News (US)": who_is_hiring, "LinkedIn": linkedin,
            "Welcome to the Jungle": welcome_to_the_jungle,
            "Alertes e-mail": alertes_email}
 VOLETS = {"Business France (VIE)": "autres", "Y Combinator": "startups", "French Tech 120": "startups", "Asie / Moyen-Orient": "startups", "Afrique": "startups", "Jeunes startups (levées de fonds)": "startups",
-          "Fonds d'investissement (US)": "startups", "Hacker News (US)": "startups", "LinkedIn": "startups",
+          "Fonds d'investissement (US)": "startups",
+          "Fonds européens": "startups", "Fonds (Consider)": "startups", "Hacker News (US)": "startups", "LinkedIn": "startups",
           "Welcome to the Jungle": "startups"}  # les autres sources vont dans le volet « compagnies »
 SANS_VERIFICATION = {"Alertes e-mail", "LinkedIn"}  # e-mails, et LinkedIn qui ne montre que la semaine : on ne peut pas vérifier qu'elles sont toujours en ligne
 
@@ -1368,7 +1458,7 @@ def main():
 
     client = anthropic.Anthropic(api_key=cle_api())
     systemes = {volet: consignes(volet) for volet in ("compagnies", "startups", "autres")}
-    a_analyser, en_ligne, sources_lues = [], set(), set()
+    a_analyser, en_ligne, sources_lues, deja_ajoutes = [], set(), set(), set()
     LIENS_CONNUS.update(connues)
 
     for nom, recuperer in SOURCES.items():
@@ -1383,11 +1473,13 @@ def main():
         for offre in offres:
             en_ligne.add(offre["lien"])
         for offre in retenues:
-            if offre["lien"] not in connues:
+            if offre["lien"] not in connues and offre["lien"] not in deja_ajoutes:  # une offre vue dans deux sources n'est analysée qu'une fois
+                deja_ajoutes.add(offre["lien"])
                 a_analyser.append(dict(offre, source=nom))
 
     # Retire les offres qui ne sont plus en ligne (seulement pour les sites lus avec succès)
-    retirees = [l for l, o in connues.items() if o["source"] in sources_lues and o["source"] not in SANS_VERIFICATION and l not in en_ligne
+    retirees = [l for l, o in connues.items() if o["source"] in sources_lues and o["source"] not in SANS_VERIFICATION
+                and o["source"] not in LECTURES_PARTIELLES and l not in en_ligne
                 and o["entreprise"] not in ENTREPRISES_EN_ECHEC]
     for lien in retirees:
         del connues[lien]
