@@ -140,10 +140,10 @@
     {
      "titre": "Agent commercial terrain (H/F)",
      "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "Plusieurs secteurs ouverts en France"
+     "lieu": "Plusieurs secteurs ouverts en France, dont Île-de-France"
     }
    ],
-   "empreinte": "23b34d4f972ffb8ec004733c1352139963f3f63c"
+   "empreinte": "a84c1a033e23e46fce9d5e38465c416ad073bdac"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -976,7 +976,7 @@
      "lieu": "Toulouse"
     },
     {
-     "titre": "Approvisionneur / Gestionnaire de stock (all gender)",
+     "titre": "Approvisionneur / Gestionnaire de stock(all gender)",
      "lien": "https://taleez.com/apply/approvisionneur-gestionnaire-de-stock-all-gender-muret-ascendance-cdi",
      "lieu": "Muret"
     },
@@ -988,16 +988,11 @@
     {
      "titre": "Stage - Technicien Production & Assemblage Batteries (all gender)",
      "lien": "https://taleez.com/apply/stage-technicien-production-assemblage-batteries-all-gender-muret-ascendance",
-     "lieu": "Toulouse"
+     "lieu": "Muret"
     },
     {
      "titre": "Hybrid Electrical Propulsive Test Intern (all gender)",
      "lien": "https://taleez.com/apply/hybrid-electrical-propulsive-test-intern-all-gender-toulouse-ascendance",
-     "lieu": "Toulouse"
-    },
-    {
-     "titre": "VTOL Aerodynamic Simulation and Modelling Intern (all gender)",
-     "lien": "https://taleez.com/apply/vtol-aerodynamic-and-performance-intern-all-gender-toulouse-ascendance",
      "lieu": "Toulouse"
     },
     {
@@ -1026,7 +1021,7 @@
      "lieu": "Toulouse"
     }
    ],
-   "empreinte": "0a2207553ba5db780cafcfa7006ed2d0e1c7b4cc"
+   "empreinte": "670cdf530cc0d3637bfe8f4b6db2d9d14a826300"
   },
   "Womed": {
    "site": "http://www.womedtech.com/",
@@ -1108,7 +1103,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "b4ae7ab4b094f3e0d75c80009a56ec931ce551d1"
+   "empreinte": "50046f4c7d9503e0248c9c9f24c44fec69803d57"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1118,7 +1113,7 @@
    "outil": "page",
    "page": "https://www.encarta.bio/home",
    "offres": [],
-   "empreinte": "6a331d883d640a962d8ad3ed5aca62f33e1c7ace"
+   "empreinte": "dc5f6c6aa6233a81e1357223745adbe10d3fcbdf"
   },
   "Stracker": {
    "site": "http://www.stracker.tech/",
@@ -1237,17 +1232,17 @@
     {
      "titre": "Founding Product Designer",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqMSGs5LDNjrcp48Y3xtNzH-founding-product-designer",
-     "lieu": "Paris, France - hybrid"
+     "lieu": "Paris, France"
     },
     {
      "titre": "Senior Product Manager",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
-     "lieu": "Paris, France - hybrid"
+     "lieu": "Paris, France"
     },
     {
      "titre": "Senior backend engineer - NodeJS / Rust",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDo2YcQupubW5r7HskHJZsry-senior-backend-engineer-nodejs-rust",
-     "lieu": "Paris, France - hybrid"
+     "lieu": "Paris, France"
     },
     {
      "titre": "Enterprise Sales Account Executive, West Coast (USA)",
@@ -1260,6 +1255,11 @@
      "lieu": "United states - remote"
     },
     {
+     "titre": "Sales Leader - West Coast",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
+     "lieu": "United states - remote"
+    },
+    {
      "titre": "Product Marketing Manager, USA",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrOPV1aG3tyBT62QxvjdHqo-product-marketing-manager-usa",
      "lieu": "United states - remote"
@@ -1268,14 +1268,9 @@
      "titre": "Regional Marketing Manager, USA",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrRdRy8RawI9Z9YvUHuyULI-regional-marketing-manager-usa",
      "lieu": "United states - remote"
-    },
-    {
-     "titre": "Sales Leader - West Coast",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
-     "lieu": "United states - remote"
     }
    ],
-   "empreinte": "e7c738e0694701f048c9eac5c02171d894dbdb19"
+   "empreinte": "2a525c44437ec96e987ce7497584a0dd95304b4b"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1684,7 +1679,7 @@
    "outil": "page",
    "page": "http://prelude.so/careers",
    "offres": [],
-   "empreinte": "d975de0b2d3db9ca392fabae9c7b49181e6dcb72"
+   "empreinte": "fa0f9f7ba9cf69da338471df47ca66e1b01f6256"
   },
   "Otrera New Energy": {
    "site": "http://otrera.fr/",
@@ -1770,7 +1765,7 @@
    "outil": "page",
    "page": "http://www.donecle.com/ https:/www.donecle.com/2026/09/japans-first-jal-and-donecle-launch-joint-verification-for-fully-autonomous-drone-aircraft-exterior-inspections/",
    "offres": [],
-   "empreinte": "3c98e5888cbee0fbe985c3c43ac724cfd986992e"
+   "empreinte": "547a12f017c2db21f18a032e842c09488b1a8d00"
   },
   "Mirabelle": {
    "site": "http://www.mirabelle-retraite.fr/",
