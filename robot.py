@@ -67,7 +67,7 @@ MOTS_EXCLUS_VIE = re.compile(
 )
 # Volet 2 (startups) : postes de Chief of Staff, bras droit du CEO, projets stratégiques
 MOTS_CIBLES_STARTUP = re.compile(
-    r"\b(chief of staff|ceo office|office of the ceo|founder'?s? associate|founding associate|bras droit"
+    r"\b(chief of staff|ceo office|office of the ceo|founder'?s? (?:associate|office)|founding associate|bras droit"
     r"|strateg\w*|bizops|business operations|strategy (?:&|and) operations|special projects"
     r"|transformation|project manager|chef de projets?|generalist|operations associate"
     r"|product owner|product manager|product analyst|associate product|apm)\b",
@@ -766,7 +766,7 @@ def trouver_offres_startup(site):
             return {"outil": trouve[0], "code": trouve[1]}
         if trouve:  # offres publiées sur Welcome to the Jungle : illisibles par le robot
             return {"outil": "wttj", "code": trouve[1]}
-        if len(nettoyer(contenu)) > 300:
+        if len(nettoyer(contenu)) > 100:  # une page carrières de petite startup peut être très courte
             return {"outil": "page", "page": page}
         time.sleep(1)
     return {"outil": "wttj", "code": trouve[1]} if trouve else {"outil": "aucun"}
@@ -841,6 +841,31 @@ def offres_page_carrieres(client, nom, fiche):
              "lien": urljoin(fiche["page"], o["lien"]) or fiche["page"]} for o in fiche.get("offres", [])]
 
 
+def lire_startups_suivies(startups, champ_date, mois):
+    """Lit les offres des startups suivies depuis moins de `mois` mois (outil de recrutement ou page carrières)."""
+    limite = (datetime.now(timezone.utc) - timedelta(days=30 * mois)).strftime("%Y-%m-%d")
+    client = anthropic.Anthropic(api_key=cle_api())
+    offres, echecs, lisibles = [], 0, 0
+    for cle, fiche in startups.items():
+        if fiche[champ_date] < limite or fiche["outil"] in ("aucun", "wttj"):
+            continue
+        nom = fiche.get("nom", cle)
+        lisibles += 1
+        try:
+            if fiche["outil"] == "page":
+                offres += offres_page_carrieres(client, nom, fiche)
+            else:
+                offres += offres_ats(fiche["outil"], nom, fiche["code"])
+        except Exception as erreur:
+            print(f"⚠️  Startup {nom} : lecture impossible ({erreur})")
+            ENTREPRISES_EN_ECHEC.add(nom)
+            echecs += 1
+        time.sleep(0.5)
+    if lisibles and echecs > lisibles / 2:
+        raise RuntimeError(f"{echecs} startups sur {lisibles} illisibles")
+    return offres
+
+
 def jeunes_startups():
     """Offres des jeunes startups suivies (amorçage, série A, série B), découvertes via leurs levées de fonds."""
     suivi = charger_suivi()
@@ -849,27 +874,75 @@ def jeunes_startups():
         print(f"Jeunes startups : {nouvelles} nouvelles startups découvertes, {len(suivi['startups'])} suivies")
     except Exception as erreur:
         print(f"⚠️  Découverte des levées de fonds impossible ({erreur})")
-    limite = (datetime.now(timezone.utc) - timedelta(days=30 * MOIS_SUIVI)).strftime("%Y-%m-%d")
-    client = anthropic.Anthropic(api_key=cle_api())
-    offres, echecs, lisibles = [], 0, 0
-    for nom, fiche in suivi["startups"].items():
-        if fiche["levee_le"] < limite or fiche["outil"] in ("aucun", "wttj"):
+    try:
+        return lire_startups_suivies(suivi["startups"], "levee_le", MOIS_SUIVI)
+    finally:
+        FICHIER_STARTUPS.write_text(json.dumps(suivi, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ---------- Product Hunt : startups qui viennent de lancer un produit ----------
+# Le flux RSS public donne les ~50 derniers produits mis en avant. Product Hunt donne l'adresse de chaque
+# produit par une redirection (/r/p/…, autorisée par son robots.txt), qu'on lit sans ouvrir la page.
+# Chaque startup est ensuite suivie 4 mois, comme les jeunes startups ci-dessus.
+
+FLUX_PRODUCT_HUNT = "https://www.producthunt.com/feed"
+MOIS_SUIVI_PH = 4
+JOURS_REVERIFICATION = 30  # une startup sans page carrières est revérifiée tous les 30 jours
+GRANDS_GROUPES = {"google.com", "apple.com", "microsoft.com", "microsoft.ai", "meta.com", "facebook.com", "amazon.com",
+                  "aboutamazon.com", "grok.com", "x.ai", "x.com", "openai.com", "chatgpt.com", "anthropic.com",
+                  "claude.ai", "github.com", "producthunt.com", "youtube.com", "mozilla.ai", "mozilla.org",
+                  "linkedin.com", "notion.so", "figma.com", "canva.com", "adobe.com", "shopify.com", "stripe.com",
+                  "salesforce.com", "nvidia.com", "minimax.io", "minimaxi.com", "laravel.com", "chrome.google.com"}
+
+
+def site_product_hunt(id_produit):
+    """Adresse du site d'un produit Product Hunt, lue dans la redirection (sans suivre le lien)."""
+    reponse = requests.head(f"https://www.producthunt.com/r/p/{id_produit}", headers=EN_TETES, timeout=20)
+    adresse = urlparse(reponse.headers.get("location", ""))
+    return f"{adresse.scheme}://{adresse.netloc}/" if adresse.scheme.startswith("http") else ""
+
+
+def product_hunt():
+    """Offres des startups récemment lancées sur Product Hunt."""
+    suivi = charger_suivi()
+    ph = suivi.setdefault("producthunt", {"lus": [], "startups": {}})
+    aujourd_hui = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    nouvelles = 0
+    for entree in re.findall(r"<entry>(.*?)</entry>", lire(FLUX_PRODUCT_HUNT).text, re.S):
+        id_produit = re.search(r"Post/(\d+)", entree).group(1)
+        if id_produit in ph["lus"]:
             continue
-        lisibles += 1
+        nom = html.unescape(re.search(r"<title>(.*?)</title>", entree, re.S).group(1)).strip()
         try:
-            if fiche["outil"] == "page":
-                offres += offres_page_carrieres(client, nom, fiche)
-            else:
-                offres += offres_ats(fiche["outil"], nom, fiche["code"])
+            site = site_product_hunt(id_produit)
         except Exception as erreur:
-            print(f"⚠️  Jeune startup {nom} : lecture impossible ({erreur})")
-            ENTREPRISES_EN_ECHEC.add(nom)
-            echecs += 1
-        time.sleep(0.5)
-    FICHIER_STARTUPS.write_text(json.dumps(suivi, ensure_ascii=False, indent=1), encoding="utf-8")
-    if lisibles and echecs > lisibles / 2:
-        raise RuntimeError(f"{echecs} startups sur {lisibles} illisibles")
-    return offres
+            print(f"⚠️  Product Hunt {nom} : adresse introuvable ({erreur})")
+            continue  # réessayé au prochain lancement
+        ph["lus"].append(id_produit)
+        domaine = urlparse(site).netloc.lower().removeprefix("www.")
+        if (not domaine or domaine in ph["startups"] or domaine in GRANDS_GROUPES
+                or ".".join(domaine.split(".")[-2:]) in GRANDS_GROUPES):
+            continue
+        fiche = {"nom": nom, "site": site, "lance_le": aujourd_hui, "verifie_le": aujourd_hui}
+        fiche.update(trouver_offres_startup(site))
+        ph["startups"][domaine] = fiche
+        nouvelles += 1
+        print(f"  + {nom} ({site}) : {fiche['outil']}")
+        time.sleep(1)
+    # Au-delà de 4 mois, une startup n'est plus suivie
+    fin_suivi = (datetime.now(timezone.utc) - timedelta(days=30 * MOIS_SUIVI_PH)).strftime("%Y-%m-%d")
+    ph["startups"] = {d: f for d, f in ph["startups"].items() if f["lance_le"] >= fin_suivi}
+    # Les startups sans page carrières en créent souvent une plus tard : on revérifie (30 au plus par jour)
+    a_revoir = (datetime.now(timezone.utc) - timedelta(days=JOURS_REVERIFICATION)).strftime("%Y-%m-%d")
+    for fiche in [f for f in ph["startups"].values() if f["outil"] == "aucun" and f["verifie_le"] < a_revoir][:30]:
+        fiche.update(trouver_offres_startup(fiche["site"]), verifie_le=aujourd_hui)
+        time.sleep(1)
+    ph["lus"] = ph["lus"][-1000:]
+    print(f"Product Hunt : {nouvelles} nouvelles startups, {len(ph['startups'])} suivies")
+    try:
+        return lire_startups_suivies(ph["startups"], "lance_le", MOIS_SUIVI_PH)
+    finally:
+        FICHIER_STARTUPS.write_text(json.dumps(suivi, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # ---------- États-Unis : job boards de fonds d'investissement et « Who is hiring? » ----------
@@ -1226,13 +1299,13 @@ SOURCES = {"Etihad Airways": etihad, "Lufthansa": lufthansa,
            "China Eastern Airlines": china_eastern,
            "Business France (VIE)": business_france, "Y Combinator": y_combinator,
            "French Tech 120": french_tech, "Asie / Moyen-Orient": asie_moyen_orient,
-           "Afrique": afrique, "Jeunes startups (levées de fonds)": jeunes_startups,
+           "Afrique": afrique, "Jeunes startups (levées de fonds)": jeunes_startups, "Product Hunt": product_hunt,
            "Fonds d'investissement (US)": fonds_investissement,
            "Fonds européens": fonds_europe, "Fonds (Consider)": fonds_consider, "Hacker News (US)": who_is_hiring, "LinkedIn": linkedin,
            "Welcome to the Jungle": welcome_to_the_jungle,
            "Alertes e-mail": alertes_email}
 VOLETS = {"Business France (VIE)": "autres", "Y Combinator": "startups", "French Tech 120": "startups", "Asie / Moyen-Orient": "startups", "Afrique": "startups", "Jeunes startups (levées de fonds)": "startups",
-          "Fonds d'investissement (US)": "startups",
+          "Product Hunt": "startups", "Fonds d'investissement (US)": "startups",
           "Fonds européens": "startups", "Fonds (Consider)": "startups", "Hacker News (US)": "startups", "LinkedIn": "startups",
           "Welcome to the Jungle": "startups"}  # les autres sources vont dans le volet « compagnies »
 SANS_VERIFICATION = {"Alertes e-mail", "LinkedIn"}  # e-mails, et LinkedIn qui ne montre que la semaine : on ne peut pas vérifier qu'elles sont toujours en ligne
