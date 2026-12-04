@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "Plusieurs secteurs ouverts en France, dont Île-de-France"
+     "lien": "https://qru.pet/",
+     "lieu": "France (plusieurs secteurs ouverts)"
     }
    ],
-   "empreinte": "a84c1a033e23e46fce9d5e38465c416ad073bdac"
+   "empreinte": "6f4f8535c72593b3cf9f42ee20a24c819032bf2d"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -636,12 +636,27 @@
    "page": "http://www.wealthcome.fr/nous-rejoindre",
    "offres": [
     {
-     "titre": "Full Stack Developer H/F",
-     "lien": "http://www.wealthcome.fr/nous-rejoindre/full-stack-developer-h-f",
-     "lieu": "Non précisé"
+     "titre": "Développeur Fullstack Senior (F/H)",
+     "lien": "http://www.wealthcome.fr/nous-rejoindre/developpeur-fullstack-senior-f-h",
+     "lieu": ""
+    },
+    {
+     "titre": "Customer Success Manager Senior (F/H)",
+     "lien": "http://www.wealthcome.fr/nous-rejoindre/customer-success-manager-senior-f-h",
+     "lieu": ""
+    },
+    {
+     "titre": "Contrôleur financier (F/H)",
+     "lien": "http://www.wealthcome.fr/nous-rejoindre/controleur-financier-f-h",
+     "lieu": ""
+    },
+    {
+     "titre": "Chief of Staff du DG (F/H)",
+     "lien": "http://www.wealthcome.fr/nous-rejoindre/chief-of-staff-du-dg-f-h",
+     "lieu": ""
     }
    ],
-   "empreinte": "d6efa5cb084445f52107324eab669188852ca4a8"
+   "empreinte": "5ab75aa1ff5e8d954a52ef0e758c5647a1b7ab52"
   },
   "Kheops": {
    "site": "https://www.kheops.io/",
@@ -1103,7 +1118,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "50046f4c7d9503e0248c9c9f24c44fec69803d57"
+   "empreinte": "a339697be1276becd27b2aa52d14205f313f7753"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1230,11 +1245,6 @@
    "page": "http://www.tsuga.com/resources/join-us",
    "offres": [
     {
-     "titre": "Founding Product Designer",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqMSGs5LDNjrcp48Y3xtNzH-founding-product-designer",
-     "lieu": "Paris, France"
-    },
-    {
      "titre": "Senior Product Manager",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
      "lieu": "Paris, France"
@@ -1270,7 +1280,7 @@
      "lieu": "United states - remote"
     }
    ],
-   "empreinte": "2a525c44437ec96e987ce7497584a0dd95304b4b"
+   "empreinte": "e2c42eef8c7464b6839a128914b1649fc95e0f57"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1291,25 +1301,25 @@
     {
      "titre": "Green IT R&D Lead (Product Builder)",
      "lien": "https://sopht.welcomekit.co/jobs/greenit-r-d-lead-product-builder",
-     "lieu": ""
+     "lieu": "Non précisé"
     },
     {
      "titre": "Full Stack Lead Dev",
      "lien": "http://sopht.com/careers",
-     "lieu": ""
+     "lieu": "Non précisé"
     },
     {
      "titre": "CFO",
      "lien": "http://sopht.com/careers",
-     "lieu": ""
+     "lieu": "Non précisé"
     },
     {
      "titre": "Senior Account Exec UK",
      "lien": "http://sopht.com/careers",
-     "lieu": ""
+     "lieu": "Royaume-Uni"
     }
    ],
-   "empreinte": "32567e7818434a9c4ec720353eaffed4af95763a"
+   "empreinte": "e513229ea620756fde6596501176e4272d0a9968"
   },
   "Comand AI": {
    "site": "http://www.comand.ai/",
