@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/",
-     "lieu": "France (plusieurs secteurs ouverts)"
+     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lieu": "Plusieurs secteurs ouverts en France (dont Île de France)"
     }
    ],
-   "empreinte": "6f4f8535c72593b3cf9f42ee20a24c819032bf2d"
+   "empreinte": "c15fafb37077782d2f2e2bfa7225b05c64b982f4"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -288,7 +288,7 @@
      "lieu": "Paris"
     }
    ],
-   "empreinte": "77341920f575be76a4fe436fb442221c6d6c9afc"
+   "empreinte": "03d0b6b7b7894f9fee5f87f2c2b65c33c60ac811"
   },
   "Treewater": {
    "site": "https://www.treewater.fr/",
@@ -778,11 +778,6 @@
    "page": "http://www.arlq.ai/careers",
    "offres": [
     {
-     "titre": "Junior - ITOps",
-     "lien": "http://www.arlq.ai/careers/junior-itops",
-     "lieu": "Paris (2nd arrondissement), hybrid"
-    },
-    {
      "titre": "Technical Program Manager, Research",
      "lien": "http://www.arlq.ai/careers/technical-program-manager-research",
      "lieu": "Paris"
@@ -833,7 +828,7 @@
      "lieu": "On-site in Paris (2nd arr.)"
     }
    ],
-   "empreinte": "98f79330d8209d9305cadbda597bb71038bf15c3"
+   "empreinte": "9e8f1b9cf1b4a2edc22a28156780e457ddacdce1"
   },
   "Actionable": {
    "site": "http://actionable.live/",
@@ -1003,11 +998,6 @@
     {
      "titre": "Stage - Technicien Production & Assemblage Batteries (all gender)",
      "lien": "https://taleez.com/apply/stage-technicien-production-assemblage-batteries-all-gender-muret-ascendance",
-     "lieu": "Muret"
-    },
-    {
-     "titre": "Hybrid Electrical Propulsive Test Intern (all gender)",
-     "lien": "https://taleez.com/apply/hybrid-electrical-propulsive-test-intern-all-gender-toulouse-ascendance",
      "lieu": "Toulouse"
     },
     {
@@ -1036,7 +1026,7 @@
      "lieu": "Toulouse"
     }
    ],
-   "empreinte": "670cdf530cc0d3637bfe8f4b6db2d9d14a826300"
+   "empreinte": "e7f8d217f44a827df45cb11f75962738b3681736"
   },
   "Womed": {
    "site": "http://www.womedtech.com/",
@@ -1118,7 +1108,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "a339697be1276becd27b2aa52d14205f313f7753"
+   "empreinte": "2d8b94b0159ccc57b3ff6138c9024be4fafcb6c5"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1581,7 +1571,7 @@
    "outil": "page",
    "page": "https://tiva-performance.com/pages/performance-club",
    "offres": [],
-   "empreinte": "911422a9b0cd258b8850be12391650bbfe1eb417"
+   "empreinte": "8a53d0748dfa35dbafd0f2cc3dda5300d6467c0c"
   },
   "Lucis": {
    "site": "https://www.lucis.life/fr",
