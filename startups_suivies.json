@@ -136,8 +136,14 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [],
-   "empreinte": "e8819a736e4a1dd79f8586ecab9fd3621c2d8d03"
+   "offres": [
+    {
+     "titre": "Agent commercial terrain (H/F)",
+     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lieu": "France (plusieurs secteurs ouverts, dont Île-de-France)"
+    }
+   ],
+   "empreinte": "fd8f51b7361d74211b55f76181cb5794b6f57ea5"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -701,10 +707,15 @@
     {
      "titre": "Développeur",
      "lien": "https://www.linkedin.com/jobs/view/4464332867",
-     "lieu": ""
+     "lieu": "Pérols (34)"
+    },
+    {
+     "titre": "Customer Support Specialist N2 (H/F)",
+     "lien": "https://www.linkedin.com/jobs/view/4484964320",
+     "lieu": "Pérols (34)"
     }
    ],
-   "empreinte": "9691b221e95a8077fbdfdf7b618f8faae003aa76"
+   "empreinte": "663ad032a72a8e70407d5200ea17bdb19311766f"
   },
   "AbTx": {
    "site": "http://www.abtx-bio.com/",
@@ -1102,7 +1113,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "b27d09cf62761836ad1cec05437bee4019e49df0"
+   "empreinte": "84846fff131a5f8b20b4462a63c490ce56e24801"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1565,7 +1576,7 @@
    "outil": "page",
    "page": "https://tiva-performance.com/pages/performance-club",
    "offres": [],
-   "empreinte": "8a53d0748dfa35dbafd0f2cc3dda5300d6467c0c"
+   "empreinte": "32e7eb94ae14084f35191852bef764b23c846253"
   },
   "Lucis": {
    "site": "https://www.lucis.life/fr",
