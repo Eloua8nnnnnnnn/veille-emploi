@@ -136,14 +136,8 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [
-    {
-     "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "France (plusieurs secteurs ouverts, dont Île-de-France)"
-    }
-   ],
-   "empreinte": "fd8f51b7361d74211b55f76181cb5794b6f57ea5"
+   "offres": [],
+   "empreinte": "fa481a32e556b7e09613e5e25e16efba0d3fac0c"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -1113,7 +1107,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "84846fff131a5f8b20b4462a63c490ce56e24801"
+   "empreinte": "8e7223c3e8def127abf93b89fdda9cb451b201f1"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1275,7 +1269,7 @@
      "lieu": "United states - remote"
     }
    ],
-   "empreinte": "e2c42eef8c7464b6839a128914b1649fc95e0f57"
+   "empreinte": "2cbe28256edec3a8e31305125b5c8b7a9cc25845"
   },
   "Wheere": {
    "site": "http://wheere.io/",
