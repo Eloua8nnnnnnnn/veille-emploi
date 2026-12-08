@@ -509,6 +509,9 @@ function etatPreparation(o) {
   return `<div class="preparation">${texte}${l.Etat === "Prêt" && l.Note ? `<br><small>${echapper(l.Note)}</small>` : ""}</div>`;
 }
 
+const BAIE_SF = /San Francisco|\bSF\b|Bay Area|Palo Alto|Mountain View|San Mateo|Redwood City|Menlo Park|Oakland|Berkeley|Sunnyvale|San Jose|Burlingame|Santa Clara|Foster City|Emeryville|Los Altos|Cupertino|San Bruno/i;
+const dansLaBaie = o => BAIE_SF.test(o.lieu || "");
+
 function offresDuVolet() {
   return donnees.offres.filter(o => o.volet === ongletActif && joursDepuis(o.date_publication) <= JOURS_MAX);
 }
@@ -516,7 +519,12 @@ function offresDuVolet() {
 function afficherOffres() {
   const toutes = offresDuVolet();
   $("a-consulter").hidden = ongletActif !== "compagnies";
+  const choixSF = $("f-pays").value === "__sf";
   remplirMenu($("f-pays"), "Tous les pays", toutes.map(o => o.pays));
+  if (toutes.some(dansLaBaie)) {  // choix spécial en tête de liste : la baie de San Francisco
+    $("f-pays").options[0].insertAdjacentHTML("afterend", '<option value="__sf">Baie de San Francisco</option>');
+    if (choixSF) $("f-pays").value = "__sf";
+  }
   remplirMenu($("f-contrat"), "Tous les contrats", toutes.map(o => o.type_contrat));
   remplirMenu($("f-niveau"), "Tous les niveaux", toutes.map(o => o.niveau));
 
@@ -528,7 +536,7 @@ function afficherOffres() {
 
   const f = { pays: $("f-pays").value, metier: $("f-metier").value, contrat: $("f-contrat").value, niveau: $("f-niveau").value, statut: $("f-statut").value };
   const visibles = toutes.filter(o =>
-    (!f.pays || o.pays === f.pays) && (!f.metier || metier(o) === f.metier) &&
+    (!f.pays || (f.pays === "__sf" ? dansLaBaie(o) : o.pays === f.pays)) && (!f.metier || metier(o) === f.metier) &&
     (!f.contrat || o.type_contrat === f.contrat) && (!f.niveau || o.niveau === f.niveau) &&
     (!f.statut || (statuts[o.lien] || "aucun") === f.statut));
   const tri = $("f-tri").value === "score"

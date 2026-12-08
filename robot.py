@@ -536,6 +536,10 @@ def business_france():
     return offres
 
 
+BAIE_SF = re.compile(r"San Francisco|Palo Alto|Mountain View|San Mateo|Redwood City|Menlo Park|Oakland|Berkeley"
+                     r"|Sunnyvale|San Jose|Burlingame|Santa Clara|Foster City|Emeryville|Los Altos|Cupertino|San Bruno")
+
+
 def y_combinator():
     """Offres publiques des startups Y Combinator (ycombinator.com/jobs ; Work at a Startup bloque les robots).
 
@@ -557,10 +561,53 @@ def y_combinator():
                 "lien": base + o["url"],
             })
         time.sleep(1)
+    # Ces pages ne montrent qu'une cinquantaine d'offres : on lit aussi la page « Jobs » de chaque startup YC
+    # de la baie de San Francisco qui recrute (environ 800, liste publique yc-oss)
+    try:
+        startups_sf = [s for s in lire("https://yc-oss.github.io/api/companies/all.json").json()
+                       if s.get("isHiring") and s.get("status") == "Active" and BAIE_SF.search(s.get("all_locations") or "")]
+    except Exception as erreur:
+        print(f"⚠️  Liste des startups YC illisible ({erreur}) : pages des startups de San Francisco non lues")
+        startups_sf = []
+    # YC refuse au-delà de quelques centaines de pages d'affilée : une moitié des startups un jour, l'autre le lendemain.
+    # Les startups non lues ce jour-là gardent leurs offres (elles ne sont pas retirées du tableau de bord).
+    startups_sf.sort(key=lambda s: s["slug"])
+    jour = aujourd_hui.toordinal() % 2
+    for s in startups_sf[1 - jour::2]:
+        ENTREPRISES_EN_ECHEC.add(s["name"])
+    startups_sf = startups_sf[jour::2]
+    lues = 0
+    for n, s in enumerate(startups_sf):
+        try:
+            postes = props_yc(lire(f"{base}/companies/{s['slug']}/jobs").text).get("jobPostings") or []
+        except Exception:
+            time.sleep(60)  # YC freine le robot (« trop de requêtes ») : une minute de pause, puis un dernier essai
+            try:
+                postes = props_yc(lire(f"{base}/companies/{s['slug']}/jobs").text).get("jobPostings") or []
+            except Exception as erreur:
+                print(f"⚠️  Y Combinator : lecture des startups de San Francisco arrêtée ({erreur})")
+                ENTREPRISES_EN_ECHEC.update(x["name"] for x in startups_sf[n:])  # leurs offres sont gardées
+                break
+        lues += 1
+        for o in postes:
+            offres.setdefault(base + o["url"], {
+                "entreprise": o["companyName"], "titre": o["title"], "lieu": o.get("location") or "",
+                "date_publication": date_relative(o.get("createdAt") or "", aujourd_hui), "lien": base + o["url"],
+            })
+        time.sleep(1)
+    print(f"Y Combinator : {lues} startups de San Francisco lues sur {len(startups_sf)} prévues aujourd'hui, {len(offres)} offres en tout")
     for offre in offres.values():
         if offre["lien"] in LIENS_CONNUS or not filtre_titre("Y Combinator", offre["titre"]):
             continue
-        j = props_yc(lire(offre["lien"]).text).get("job") or {}
+        try:
+            j = props_yc(lire(offre["lien"]).text).get("job") or {}
+        except Exception:  # YC freine (« trop de requêtes ») : une minute de pause, un essai, sinon on s'arrête là
+            time.sleep(60)
+            try:
+                j = props_yc(lire(offre["lien"]).text).get("job") or {}
+            except Exception as erreur:
+                print(f"⚠️  Y Combinator : annonces détaillées non ouvertes ({erreur}) ; Claude les lira à l'analyse")
+                break
         # Les infos utiles à Claude, sans le nom du recruteur (hiringManager)
         offre["texte"] = (f"Startup : {j.get('companyName')} ({j.get('companyOneLiner')}), promotion YC {j.get('companyBatchName')}\n"
                           f"Contrat : {j.get('type')} · Expérience minimale : {j.get('minExperience')} · Visa : {j.get('visa')}\n"
