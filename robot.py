@@ -569,6 +569,57 @@ def y_combinator():
     return list(offres.values())
 
 
+SAISONS_YC = {"Winter": "W", "Spring": "X", "Summer": "S", "Fall": "F"}  # « Summer 2024 » s'écrit S24
+
+
+def nom_simple(nom):
+    """Nom d'entreprise comparable : minuscules, sans ponctuation ni « Inc », « Ltd »…"""
+    nom = re.sub(r"\b(inc|ltd|llc|gmbh|sas|corp|co)\b\.?", "", nom.lower())
+    return re.sub(r"[^a-z0-9]", "", nom)
+
+
+PAYS_EN_ANGLAIS = {"États-Unis": "USA", "France": "France", "Allemagne": "Germany", "Royaume-Uni": "United Kingdom",
+                   "Inde": "India", "Singapour": "Singapore", "Indonésie": "Indonesia", "Espagne": "Spain",
+                   "Canada": "Canada", "Émirats arabes unis": "United Arab Emirates", "Pays-Bas": "Netherlands",
+                   "Suède": "Sweden", "Brésil": "Brazil", "Mexique": "Mexico", "Nigeria": "Nigeria", "Kenya": "Kenya",
+                   "Suisse": "Switzerland", "Israël": "Israel", "Japon": "Japan", "Corée du Sud": "South Korea",
+                   "Portugal": "Portugal", "Belgique": "Belgium", "Pologne": "Poland", "Italie": "Italy"}
+
+
+def marquer_yc(offres):
+    """Ajoute la promotion Y Combinator (ex. « S24 ») aux offres des startups passées par YC.
+
+    Liste publique yc-oss (copie quotidienne de l'annuaire ycombinator.com/companies). Pour éviter les
+    homonymes, on ne garde que les startups encore actives, au nom unique, et situées dans le pays de l'offre."""
+    try:
+        startups = {}
+        for s in lire("https://yc-oss.github.io/api/companies/all.json").json():
+            if s.get("status") not in ("Active", "Public") or len(nom_simple(s["name"])) < 3:
+                continue
+            saison, _, annee = (s.get("batch") or "").partition(" ")
+            promo = SAISONS_YC[saison] + annee[-2:] if saison in SAISONS_YC else "YC"
+            lieux = s.get("all_locations") or ""
+            startups.setdefault(nom_simple(s["name"]), []).append((promo, lieux))
+    except Exception as erreur:  # liste indisponible : on garde les étiquettes de la veille
+        print(f"⚠️  Liste des startups YC illisible ({erreur})")
+        return
+    for offre in offres:
+        trouvees = startups.get(nom_simple(offre["entreprise"]), [])
+        promo = None
+        if len(trouvees) == 1:
+            promo, lieux = trouvees[0]
+            pays = PAYS_EN_ANGLAIS.get(offre.get("pays") or "")
+            # Pays différent (ex. une « Pollen » à Paris et une autre à San Francisco) : sans doute un homonyme
+            if pays and pays != "USA" and pays not in lieux and "Remote" not in lieux:
+                promo = None
+        if offre.get("source") == "Y Combinator":
+            promo = promo or "YC"
+        if promo:
+            offre["yc"] = promo
+        else:
+            offre.pop("yc", None)
+
+
 def props_yc(page_html):
     """Les pages YC rangent leurs données dans un attribut data-page (format JSON)."""
     m = re.search(r'data-page="([^"]+)"', page_html)
@@ -1625,6 +1676,7 @@ def main():
             offre["pertinente"] = False
             offre["raison"] = f"VIE en Europe, gardé seulement s'il vous correspond très bien ({SCORE_VIE_EUROPE}/10 minimum). " + offre["raison"]
 
+    marquer_yc(connues.values())
     donnees = {"derniere_mise_a_jour": maintenant,
                "offres": sorted(connues.values(), key=lambda o: o["date_publication"], reverse=True)}
     FICHIER_OFFRES.parent.mkdir(exist_ok=True)

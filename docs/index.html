@@ -169,6 +169,7 @@
   .etiquette::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
   .nouveau { background: var(--accent-fond); color: var(--accent); }
   .visa { background: var(--vert-fond); color: var(--vert); }
+  .yc { background: var(--orange-fond); color: var(--orange); }
   /* Couleurs par type de contrat et par état de candidature */
   .c-vert { background: var(--vert-fond); color: var(--vert); }
   .c-bleu { background: var(--bleu-ciel-fond); color: var(--bleu-ciel); }
@@ -589,6 +590,7 @@ function carteOffre(o) {
         ${ancienne ? '<span class="etiquette c-gris">Plus de 30 jours</span>' : ""}
         <span class="etiquette ${couleurContrat(o.type_contrat)}">${echapper(o.type_contrat)}</span>
         ${o.visa === "Parrainé" ? '<span class="etiquette visa">Visa parrainé</span>' : ""}
+        ${o.yc ? `<span class="etiquette yc" title="Startup passée par Y Combinator">YC${o.yc === "YC" ? "" : " " + echapper(o.yc)}</span>` : ""}
         <a class="titre" href="${echapper(o.lien)}" target="_blank" rel="noopener">${echapper(o.titre)}</a>
       </div>
       <span class="score">${o.score}<small>/10</small></span>
