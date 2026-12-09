@@ -136,8 +136,14 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [],
-   "empreinte": "fa481a32e556b7e09613e5e25e16efba0d3fac0c"
+   "offres": [
+    {
+     "titre": "Agent commercial terrain (H/F)",
+     "lien": "https://qru.pet",
+     "lieu": "Plusieurs secteurs ouverts en France, dont Île-de-France"
+    }
+   ],
+   "empreinte": "dd8b9f511898c704aa1a8c7e5e4b564383a0dc59"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -980,12 +986,12 @@
    "page": "https://www.ascendance-ft.com/career",
    "offres": [
     {
-     "titre": "Technical Pre-Sales Engineer (all gender)",
+     "titre": "Pre-sales Engineer (all gender)",
      "lien": "https://taleez.com/apply/technical-pre-sales-all-gender-toulouse-ascendance-cdi",
      "lieu": "Toulouse"
     },
     {
-     "titre": "Approvisionneur / Gestionnaire de stock(all gender)",
+     "titre": "Approvisionneur / Gestionnaire de stock (all gender)",
      "lien": "https://taleez.com/apply/approvisionneur-gestionnaire-de-stock-all-gender-muret-ascendance-cdi",
      "lieu": "Muret"
     },
@@ -997,7 +1003,7 @@
     {
      "titre": "Stage - Technicien Production & Assemblage Batteries (all gender)",
      "lien": "https://taleez.com/apply/stage-technicien-production-assemblage-batteries-all-gender-muret-ascendance",
-     "lieu": "Toulouse"
+     "lieu": "Muret"
     },
     {
      "titre": "Strategy & Partnership Director (all gender)",
@@ -1025,7 +1031,7 @@
      "lieu": "Toulouse"
     }
    ],
-   "empreinte": "e7f8d217f44a827df45cb11f75962738b3681736"
+   "empreinte": "3ffcc9df08ab68483d42e50034a3f6ab14582dba"
   },
   "Womed": {
    "site": "http://www.womedtech.com/",
@@ -1107,7 +1113,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "8e7223c3e8def127abf93b89fdda9cb451b201f1"
+   "empreinte": "747cf90a16ec8e102c52a07760886467451716d3"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1117,7 +1123,7 @@
    "outil": "page",
    "page": "https://www.encarta.bio/home",
    "offres": [],
-   "empreinte": "dc5f6c6aa6233a81e1357223745adbe10d3fcbdf"
+   "empreinte": "6a331d883d640a962d8ad3ed5aca62f33e1c7ace"
   },
   "Stracker": {
    "site": "http://www.stracker.tech/",
@@ -1327,27 +1333,22 @@
    "page": "http://rocapi.ne/careers",
    "offres": [
     {
-     "titre": "Mobile Engineer",
-     "lien": "http://rocapi.ne/",
-     "lieu": "Remote-friendly"
-    },
-    {
-     "titre": "Data Engineer",
+     "titre": "Data Engineer Internship",
      "lien": "http://rocapi.ne/",
      "lieu": "Paris"
     },
     {
-     "titre": "Publishing Associate",
+     "titre": "Publishing Associate Internship",
      "lien": "http://rocapi.ne/",
      "lieu": "Paris"
     },
     {
-     "titre": "Product Manager",
+     "titre": "Product Manager Internship",
      "lien": "http://rocapi.ne/",
-     "lieu": "Paris ou remote"
+     "lieu": "Paris or remote"
     }
    ],
-   "empreinte": "bda5ee2e3ee6964f8f07a07e7da5f5238fd0faa2"
+   "empreinte": "fb076f9a7d37b0fff0e9e0f242cacb35f86304d7"
   },
   "CardNexus": {
    "site": "http://cardnexus.com/",
@@ -1805,5 +1806,60 @@
    "outil": "teamtailor",
    "code": "oligoplus"
   }
+ },
+ "producthunt": {
+  "lus": [
+   "1342584",
+   "1349766",
+   "1342244",
+   "1348348",
+   "1348550",
+   "1345843",
+   "1335977",
+   "1350926",
+   "1347895",
+   "1348246",
+   "1345665",
+   "1336292",
+   "1349955",
+   "1339343",
+   "1347751",
+   "1344932",
+   "1350952",
+   "1350368",
+   "1350573",
+   "1343617",
+   "1340782",
+   "1310522",
+   "1341331",
+   "1346665",
+   "1349108",
+   "1348485",
+   "1350899",
+   "1350461",
+   "1348879",
+   "1338935",
+   "1298676",
+   "1350659",
+   "1348858",
+   "1350088",
+   "1347589",
+   "1321881",
+   "1346031",
+   "1344014",
+   "1350768",
+   "1349594",
+   "1350258",
+   "1339342",
+   "1348977",
+   "1338222",
+   "1341904",
+   "1337406",
+   "1343882",
+   "1348285",
+   "1348309",
+   "1347360"
+  ],
+  "startups": {}
  }
 }

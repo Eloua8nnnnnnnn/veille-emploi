@@ -1,6 +1,169 @@
 {
-  "derniere_mise_a_jour": "2026-12-08T16:15:01Z",
+  "derniere_mise_a_jour": "2026-12-09T18:43:39Z",
   "offres": [
+    {
+      "entreprise": "Cathay Pacific",
+      "titre": "Senior Command Center Analyst",
+      "lieu": "Hong Kong SAR (China)",
+      "date_publication": "2026-12-09",
+      "lien": "https://careers.cathaypacific.com/en/careers/jobs/hong-kong/senior-command-center-analyst-32909",
+      "source": "Cathay Pacific",
+      "pertinente": false,
+      "score": 0,
+      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "",
+      "visa": "Non mentionné",
+      "pays": "",
+      "afrique": false,
+      "volet": "compagnies",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "ecartee_sur_titre": true
+    },
+    {
+      "entreprise": "Qantas",
+      "titre": "Senior Strategy Associate",
+      "lieu": "Melbourne, au",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.smartrecruiters.com/QantasGroup/6000000001639818",
+      "source": "Qantas",
+      "pertinente": false,
+      "score": 0,
+      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "",
+      "visa": "Non mentionné",
+      "pays": "",
+      "afrique": false,
+      "volet": "compagnies",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "ecartee_sur_titre": true
+    },
+    {
+      "entreprise": "Etihad Airways",
+      "titre": "Databricks Data Analyst – AI/BI & FinOps",
+      "lieu": "Abu Dhabi, United Arab Emirates",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.smartrecruiters.com/EtihadAirways5/744000166127069",
+      "source": "Etihad Airways",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Ce poste de Data Analyst orienté ingénierie des données (Databricks, pipelines, FinOps) ne correspond pas à un poste de business analyst, business owner, product owner ou product manager que vous recherchez, même si l'expérience demandée (3 ans) reste acceptable.",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "3 ans minimum (data engineer ou data analyst)",
+      "missions": "pipelines de données, analyse de données, optimisation des coûts cloud Azure et Databricks, gouvernance des données",
+      "visa": "Non mentionné",
+      "pays": "Émirats arabes unis",
+      "afrique": false,
+      "volet": "compagnies",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Qantas",
+      "titre": "Specialist, E-Commerce Marketplace",
+      "lieu": "Sydney, au",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.smartrecruiters.com/QantasGroup/6000000001639470",
+      "source": "Qantas",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Ce poste de Specialist E-Commerce Marketplace n'est ni un poste de product owner, business analyst, business owner ou product manager, et il exige plus de 5 ans d'expérience. Le contrat est de type CDD (14 mois).",
+      "type_contrat": "CDD",
+      "niveau": "Senior",
+      "experience_demandee": "5 ans minimum",
+      "missions": "gestion des partenaires et catégories du marketplace, stratégie commerciale, négociation, suivi de l'engagement et du chiffre d'affaires",
+      "visa": "Non mentionné",
+      "pays": "Australie",
+      "afrique": false,
+      "volet": "compagnies",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Parallel",
+      "titre": "Product Manager ",
+      "lieu": "Paris",
+      "date_publication": "2026-12-09",
+      "lien": "https://www.ycombinator.com/companies/parallel/jobs/Of4qrbe-product-manager",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste exige 5 ans d'expérience minimum et un visa américain ou une nationalité US, ce qui vous écarte sur deux critères éliminatoires, même si le rôle de product manager en startup IA est proche de votre profil.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "5 ans minimum",
+      "missions": "roadmap produit, discovery auprès d'hôpitaux, spécifications, priorisation, métriques de succès",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W24"
+    },
+    {
+      "entreprise": "Alan",
+      "titre": "CTO Founder Associate - internship",
+      "lieu": "Paris, France",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
+      "source": "French Tech 120",
+      "pertinente": false,
+      "score": 4,
+      "raison": "Stage de Founder Associate auprès du CTO d'Alan, une scale-up en croissance, mais le poste est surtout un rôle d'ingénierie pratique qui demande de savoir lire et écrire du code, Git et des systèmes, ce qui s'éloigne de votre profil produit et stratégie ; le stage est aussi à signaler clairement.",
+      "type_contrat": "Stage",
+      "niveau": "Junior",
+      "experience_demandee": "Non précisée",
+      "missions": "développement de features et d'outils internes, agents IA, projets techniques transverses, stratégie technique",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Airwallex",
+      "titre": "Manager, Enterprise Strategy & GTM, CN",
+      "lieu": "SG - Singapore",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.ashbyhq.com/airwallex/fb6a2666-9759-4d68-b19e-b7d4d864b2e2",
+      "source": "Asie / Moyen-Orient",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Ce poste de manager en stratégie revenus pour la Chine exige plus de 5 ans d'expérience et 2 ans de POS, avec un profil très commercial et opérationnel sur les terminaux de paiement, loin de votre profil de product owner ou de chef de projet stratégique, et il exige le mandarin courant.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "5 ans minimum (dont 2 ans en POS)",
+      "missions": "stratégie POS, go-to-market, opérations terminaux, partenariats distributeurs, analyse de marché Chine",
+      "visa": "Non mentionné",
+      "pays": "Singapour",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Grab",
+      "titre": "Assistant Manager, Self-Serve Business Strategy & Planning",
+      "lieu": "Petaling Jaya, my",
+      "date_publication": "2026-12-09",
+      "lien": "https://jobs.smartrecruiters.com/grab/744000166118029",
+      "source": "Asie / Moyen-Orient",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste demande au moins 4 ans d'expérience, au-delà de votre limite de 3 ans, et Grab est une grande entreprise tech cotée plutôt qu'une startup ou scale-up en croissance.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "4 ans minimum",
+      "missions": "Conception et pilotage de programmes stratégiques de croissance SMB, expérimentations, reporting aux directions",
+      "visa": "Non mentionné",
+      "pays": "Malaisie",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
     {
       "entreprise": "Etihad Airways",
       "titre": "Revenue Management Analyst",
@@ -65,27 +228,6 @@
       "ecartee_sur_titre": true
     },
     {
-      "entreprise": "Qantas",
-      "titre": "Senior Strategy Associate",
-      "lieu": "Melbourne, au",
-      "date_publication": "2026-12-08",
-      "lien": "https://jobs.smartrecruiters.com/QantasGroup/6000000001636304",
-      "source": "Qantas",
-      "pertinente": false,
-      "score": 0,
-      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
-      "type_contrat": "Non précisé",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "",
-      "visa": "Non mentionné",
-      "pays": "",
-      "afrique": false,
-      "volet": "compagnies",
-      "premiere_vue": "2026-12-08T16:15:01Z",
-      "ecartee_sur_titre": true
-    },
-    {
       "entreprise": "Qatar Airways",
       "titre": "Digital Product Specialist",
       "lieu": "Qatar - Doha",
@@ -103,26 +245,6 @@
       "pays": "Qatar",
       "afrique": false,
       "volet": "compagnies",
-      "premiere_vue": "2026-12-08T16:15:01Z"
-    },
-    {
-      "entreprise": "Alan",
-      "titre": "CTO Founder Associate - internship",
-      "lieu": "Paris, France",
-      "date_publication": "2026-12-08",
-      "lien": "https://jobs.ashbyhq.com/alan/d457e0f1-2418-4759-b4ed-e41fdff50bf0",
-      "source": "French Tech 120",
-      "pertinente": false,
-      "score": 3,
-      "raison": "Stage de six mois chez Alan, une scale-up qui correspond à votre cible, mais le poste est avant tout un rôle d'ingénierie pratique (code en production, agents IA) qui exige des études d'ingénieur, ce qui s'éloigne de votre profil de bras droit ou de product owner.",
-      "type_contrat": "Stage",
-      "niveau": "Junior",
-      "experience_demandee": "Non précisée",
-      "missions": "développement de fonctionnalités et d'outils internes, agents IA, projets tech transverses, lien avec le CTO",
-      "visa": "Non mentionné",
-      "pays": "France",
-      "afrique": false,
-      "volet": "startups",
       "premiere_vue": "2026-12-08T16:15:01Z"
     },
     {
@@ -304,6 +426,127 @@
       "afrique": false,
       "volet": "autres",
       "premiere_vue": "2026-12-08T16:15:01Z"
+    },
+    {
+      "entreprise": "CAP VERT",
+      "titre": "ANALYSTE M&A - CORPORATE DEVELOPMENT (H/F)",
+      "lieu": "ESPAGNE - MADRID",
+      "lien": "https://mon-vie-via.businessfrance.fr/offres/249311",
+      "date_publication": "2026-12-08",
+      "source": "Business France (VIE)",
+      "pertinente": false,
+      "score": 0,
+      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "",
+      "visa": "Non mentionné",
+      "pays": "",
+      "afrique": false,
+      "volet": "autres",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "ecartee_sur_titre": true
+    },
+    {
+      "entreprise": "Exotrail",
+      "titre": "Project Manager (H/F)",
+      "lieu": "Toulouse",
+      "date_publication": "2026-12-08",
+      "lien": "https://careers.exotrail.com/jobs/8856917-project-manager-h-f",
+      "source": "French Tech 120",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste demande au moins 12 ans d'expérience dont 5 ans en pilotage de projets industriels complexes, bien au-delà de la limite de 3 ans, et il s'agit d'un poste de pilotage de projet spatial sans lien avec les postes recherchés.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "12 ans minimum, dont 5 ans en pilotage de projets industriels complexes",
+      "missions": "pilotage du projet RPOD, planning et budget, coordination des équipes, relation client et fournisseurs, suivi financier",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Pallet",
+      "titre": "Strategy and Ops",
+      "lieu": "San Francisco, CA, USA",
+      "date_publication": "2026-12-08",
+      "lien": "https://boards.greenhouse.io/pallet/jobs/5319343007",
+      "source": "Fonds d'investissement (US)",
+      "pertinente": true,
+      "score": 6,
+      "raison": "Ce poste de Strategy and Ops auprès du CEO et du Chief of Staff d'une scale-up de 50 M$ levés correspond bien à votre profil, mais il est basé sur site à San Francisco ou New York, et l'annonce ne dit ni si l'entreprise parraine les visas ni si le poste est ouvert aux candidats hors des États-Unis : à vérifier avant de postuler.",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "pricing et business case, enablement commercial, projets bizops du CEO, rituels opérationnels internes",
+      "visa": "Non mentionné",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Caronsale",
+      "titre": "(Junior) Strategy & Operations Manager Automotive (m/w/d)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-12-08",
+      "lien": "https://boards.greenhouse.io/caronsale/jobs/5060277101",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste de Strategy & Operations en scale-up correspond bien à votre profil, mais l'annonce exige un allemand de niveau C2, langue que vous n'avez pas et qui n'est pas un simple atout, ce qui motive le refus.",
+      "type_contrat": "Non précisé",
+      "niveau": "Junior",
+      "experience_demandee": "1 an minimum (stages et alternances acceptés)",
+      "missions": "gestion de comptes clients automobiles, onboarding de partenariats, reporting et KPI, analyses stratégiques, projets transverses, processus assistés par l'IA",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Caronsale",
+      "titre": "(Junior) Strategic Operations Manager - New Segments (m/w/d)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-12-08",
+      "lien": "https://boards.greenhouse.io/caronsale/jobs/5059036101",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste exige un allemand de niveau C2, langue autre que le français et l'anglais, ce qui écarte l'offre malgré un profil de Strategic Operations proche du vôtre.",
+      "type_contrat": "Non précisé",
+      "niveau": "Junior",
+      "experience_demandee": "Au moins 1 an (stages et alternances acceptés)",
+      "missions": "pilotage de la mise en place des partenariats, suivi des ventes et reporting, projets stratégiques, automatisation par l'IA",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "QuantumDiamonds",
+      "titre": "Product Manager (f/m/d)",
+      "lieu": "Munich, Germany",
+      "date_publication": "2026-12-08",
+      "lien": "https://jobs.ashbyhq.com/quantumdiamonds/25a26a38-46cc-4307-8bd1-91d9268b6dd1",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 4,
+      "raison": "Le poste de product manager est proche de votre profil et l'entreprise est une startup deep-tech en croissance à Munich, mais l'annonce demande plusieurs années d'expérience en product management pour du matériel complexe et la responsabilité de la roadmap, ce qui va au-delà d'un profil junior de 0 à 3 ans.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "Plusieurs années en product management (non chiffré)",
+      "missions": "exigences produit, roadmap QDm.1, relation clients et ingénierie, critères d'acceptation, go-to-market",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Qantas",
@@ -571,26 +814,6 @@
       "premiere_vue": "2026-12-08T16:15:01Z"
     },
     {
-      "entreprise": "Félix",
-      "titre": "Product Manager",
-      "lieu": "Bogotá, Bogota, Colombia",
-      "date_publication": "2026-12-07",
-      "lien": "https://co.linkedin.com/jobs/view/product-manager-at-f%C3%A9lix-4497591007",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Ce poste est situé en Colombie, hors des zones géographiques que vous ciblez, et l'entreprise n'embauche en Amérique latine que des personnes résidant à Bogotá ou dans d'autres villes listées, ce qui vous exclut. Il demande aussi de piloter des squads et de mener des OKR, un profil plutôt senior.",
-      "type_contrat": "Non précisé",
-      "niveau": "Senior",
-      "experience_demandee": "Non précisée (« proven experience » en stratégie produit)",
-      "missions": "roadmap des nouveaux marchés, lancement de pays, squad transverse, KPI CVR/MAU/rétention, arbitrages entre marchés",
-      "visa": "Non mentionné",
-      "pays": "Colombie",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-12-08T16:15:01Z"
-    },
-    {
       "entreprise": "Sphinx Defense builds software to solve complex national sec",
       "titre": "Sphinx Defense builds software to solve complex national security problems for America and its allies. Founded by engineers and technologists with dee",
       "lieu": "",
@@ -651,6 +874,26 @@
       "premiere_vue": "2026-12-08T16:15:01Z"
     },
     {
+      "entreprise": "Houseeazy",
+      "titre": "Founders Office Associate",
+      "lieu": "Noida, Uttar Pradesh, India",
+      "date_publication": "2026-12-07",
+      "lien": "https://in.linkedin.com/jobs/view/founders-office-associate-at-houseeazy-4497140218",
+      "source": "Fonds d'investissement (US)",
+      "pertinente": true,
+      "score": 7,
+      "raison": "Ce poste de Founder's Office Associate dans une PropTech en croissance à Noida correspond à votre recherche de bras droit des fondateurs, avec une dimension stratégie, analyse et opérations, et l'Asie figure parmi les zones retenues ; l'expérience n'est pas précisée et le contrat est indiqué comme « Full-time », sans mention de visa.",
+      "type_contrat": "Non précisé",
+      "niveau": "Junior",
+      "experience_demandee": "Non précisée",
+      "missions": "planification et suivi des activités, analyse de données, études de marché, documentation SOP, soutien à la direction des fondateurs",
+      "visa": "Non mentionné",
+      "pays": "Inde",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "FirstWork",
       "titre": "Product Manager, Communications",
       "lieu": "Remote (US)",
@@ -668,7 +911,8 @@
       "pays": "États-Unis (remote)",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-06T14:12:16Z"
+      "premiere_vue": "2026-12-06T14:12:16Z",
+      "yc": "S24"
     },
     {
       "entreprise": "Anthropic",
@@ -728,7 +972,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-05T14:00:45Z"
+      "premiere_vue": "2026-12-05T14:00:45Z",
+      "yc": "S18"
     },
     {
       "entreprise": "David AI",
@@ -748,7 +993,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-05T14:00:45Z"
+      "premiere_vue": "2026-12-05T14:00:45Z",
+      "yc": "S24"
     },
     {
       "entreprise": "WeWard",
@@ -831,6 +1077,47 @@
       "premiere_vue": "2026-12-08T16:15:01Z"
     },
     {
+      "entreprise": "Laserhub",
+      "titre": "Product Manager - Growth and Retention (m/f/x)",
+      "lieu": "Delaware, USA / Baden-Baden, Germany",
+      "date_publication": "2026-12-05",
+      "lien": "https://laserhub-gmbh.jobs.personio.de/job/2921786",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste exige 4 ans d'expérience minimum et une maîtrise courante de l'allemand (« fluent in German and English »), ce qui dépasse vos critères : 3 ans maximum et français ou anglais uniquement.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "4 ans minimum",
+      "missions": "ownership produit de la croissance et rétention, priorisation, expérimentations, suivi des indicateurs, coordination avec marketing et ventes",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Firstwork",
+      "titre": "Product Manager, Communications",
+      "lieu": "India",
+      "date_publication": "2026-12-05",
+      "lien": "https://jobs.ashbyhq.com/firstwork/0b1a0595-d38c-46f5-9c55-1d6e95e85089",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Cette offre exige au moins 4 ans d'expérience en product management, au-delà de la limite de 3 ans que vous avez fixée, et le profil visé est plus senior que votre niveau actuel.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "4 ans minimum",
+      "missions": "roadmap produit, conception d'agents conversationnels, expérience multicanale, métriques et évaluation, conformité",
+      "visa": "Non mentionné",
+      "pays": "Inde",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S24"
+    },
+    {
       "entreprise": "Qantas",
       "titre": "Senior Financial Analyst",
       "lieu": "Sydney, au",
@@ -869,7 +1156,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
+      "premiere_vue": "2026-12-04T05:44:18Z",
+      "yc": "S23"
     },
     {
       "entreprise": "Nox Metals",
@@ -889,7 +1177,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
+      "premiere_vue": "2026-12-04T05:44:18Z",
+      "yc": "S25"
     },
     {
       "entreprise": "SmartNews",
@@ -989,7 +1278,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
+      "premiere_vue": "2026-12-04T05:44:18Z",
+      "yc": "S16"
     },
     {
       "entreprise": "AirHelp",
@@ -1009,7 +1299,8 @@
       "pays": "Espagne",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
+      "premiere_vue": "2026-12-04T05:44:18Z",
+      "yc": "W14"
     },
     {
       "entreprise": "LiveEO",
@@ -1212,7 +1503,8 @@
       "pays": "Royaume-Uni",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-05T14:00:45Z"
+      "premiere_vue": "2026-12-05T14:00:45Z",
+      "yc": "W20"
     },
     {
       "entreprise": "AP-HP - Direction des Services Numériques (DSN)",
@@ -1295,6 +1587,27 @@
       "premiere_vue": "2026-12-05T14:00:45Z"
     },
     {
+      "entreprise": "SafetyWing",
+      "titre": "Strategy & Operations Intern, SafetyWing Startups",
+      "lieu": "Remote",
+      "date_publication": "2026-12-04",
+      "lien": "https://safetywing.pinpointhq.com/en/postings/b3f54faa-c9a0-415a-96c0-89a6342f3df7",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 6,
+      "raison": "Le poste de stratégie et opérations correspond à votre recherche et aucune expérience n'est exigée, mais c'est un stage (contrat secondaire) et l'annonce ne détaille ni les missions ni les attendus.",
+      "type_contrat": "Stage",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "Non détaillées dans l'annonce (stratégie et opérations pour SafetyWing Startups)",
+      "visa": "Non mentionné",
+      "pays": "Télétravail (remote, entreprise basée à San Francisco)",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W18"
+    },
+    {
       "entreprise": "Corgi",
       "titre": "IT Operations Associate",
       "lieu": "London, England, GB",
@@ -1313,7 +1626,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-12-03T04:37:59Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "S24"
     },
     {
       "entreprise": "Whatnot",
@@ -1333,7 +1647,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-03T04:37:59Z"
+      "premiere_vue": "2026-12-03T04:37:59Z",
+      "yc": "W20"
     },
     {
       "entreprise": "HyLight",
@@ -1353,7 +1668,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-03T04:37:59Z"
+      "premiere_vue": "2026-12-03T04:37:59Z",
+      "yc": "S23"
     },
     {
       "entreprise": "COACH",
@@ -1373,7 +1689,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-03T04:37:59Z"
+      "premiere_vue": "2026-12-03T04:37:59Z",
+      "yc": "YC"
     },
     {
       "entreprise": "Grab",
@@ -1433,7 +1750,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-03T04:37:59Z"
+      "premiere_vue": "2026-12-03T04:37:59Z",
+      "yc": "S20"
     },
     {
       "entreprise": "Monzo",
@@ -1495,7 +1813,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-12-04T05:44:18Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "S15"
     },
     {
       "entreprise": "Root Managed Services",
@@ -1599,7 +1918,8 @@
       "pays": "États-Unis, Singapour",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
+      "premiere_vue": "2026-12-04T05:44:18Z",
+      "yc": "W25"
     },
     {
       "entreprise": "Grab",
@@ -1702,6 +2022,67 @@
       "premiere_vue": "2026-12-04T05:44:18Z"
     },
     {
+      "entreprise": "Y/n",
+      "titre": "Chief of Staff",
+      "lieu": "San Francisco, CA, US",
+      "date_publication": "2026-12-03",
+      "lien": "https://www.ycombinator.com/companies/yn/jobs/BCvpx6c-chief-of-staff",
+      "source": "Y Combinator",
+      "pertinente": true,
+      "score": 7,
+      "raison": "Ce poste de Chief of Staff opérationnel dans une startup YC S23 de San Francisco correspond à votre profil, et l'annonce indique que l'entreprise parraine les visas ; le seuil de 3 ans d'expérience reste acceptable, même si l'annonce mentionne aussi « 1-4 years ».",
+      "type_contrat": "CDI",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "3+ ans (annonce indique aussi 1-4 ans)",
+      "missions": "opérations business, recrutement, organisation du rythme d'équipe, sourcing de compute, relations presse, appui à la direction",
+      "visa": "Parrainé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "YC"
+    },
+    {
+      "entreprise": "OpenFX",
+      "titre": "Regional Product Manager - LatAm",
+      "lieu": "Remote / são paulo, state of são paulo, brazil",
+      "date_publication": "2026-12-03",
+      "lien": "https://boards.greenhouse.io/openfx/jobs/5499310008",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 1,
+      "raison": "Cette offre est écartée car elle exige plus de 8 ans d'expérience, un poste de niveau senior, et le portugais courant (requis, pas en option), alors que vous ne cherchez pas un poste à ce niveau d'expérience.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "8 ans minimum",
+      "missions": "produit, volume et revenu net par corridor, lancements en LatAm, tarification, partenaires de paiement",
+      "visa": "Non mentionné",
+      "pays": "Brésil",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "OpenFX",
+      "titre": "Regional Product Manager - APAC",
+      "lieu": "Manila, Philippines",
+      "date_publication": "2026-12-03",
+      "lien": "https://boards.greenhouse.io/openfx/jobs/5499475008",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste demande plus de 8 ans d'expérience en product, trading ou trésorerie, ce qui dépasse largement les 3 ans maximum acceptés, et il s'agit d'un rôle senior de responsabilité régionale sans encadrement direct mais à fort niveau d'altitude ; il ne correspond donc pas à votre profil de product owner junior.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "8 ans minimum",
+      "missions": "ownership produit régional APAC, pricing FX et payouts, partenaires bancaires, lancements de devises, suivi des volumes et revenus par corridor",
+      "visa": "Non mentionné",
+      "pays": "Philippines",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Lufthansa Group (Eurowings Digital GmbH)",
       "titre": "Data Platform Engineer (all genders)",
       "lieu": "Cologne, Germany",
@@ -1750,27 +2131,6 @@
       "date_publication": "2026-12-02",
       "lien": "https://careers.qatarairways.com/global/JobDetail/Lead-Business-Intelligence-Analyst-People-Analytics/26247",
       "source": "Qatar Airways",
-      "pertinente": false,
-      "score": 0,
-      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
-      "type_contrat": "Non précisé",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "",
-      "visa": "Non mentionné",
-      "pays": "",
-      "afrique": false,
-      "volet": "compagnies",
-      "premiere_vue": "2026-12-03T04:37:59Z",
-      "ecartee_sur_titre": true
-    },
-    {
-      "entreprise": "Qantas",
-      "titre": "Senior Analyst Commercial Revenue Fare Products",
-      "lieu": "Sydney, au",
-      "date_publication": "2026-12-02",
-      "lien": "https://jobs.smartrecruiters.com/QantasGroup/6000000001621433",
-      "source": "Qantas",
       "pertinente": false,
       "score": 0,
       "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
@@ -1882,26 +2242,6 @@
       "missions": "stratégie SEO/AIO, discovery produit, roadmap, pilotage d'une équipe pluridisciplinaire, Web et Agentic Commerce",
       "visa": "Non mentionné",
       "pays": "Japon",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-12-03T04:37:59Z"
-    },
-    {
-      "entreprise": "Ethos",
-      "titre": "Expert Opportunity - Associate Product Manager ($80/hr, up to $1,600/week)",
-      "lieu": "India",
-      "date_publication": "2026-12-02",
-      "lien": "https://in.linkedin.com/jobs/view/expert-opportunity-associate-product-manager-%2480-hr-up-to-%241-600-week-at-begun-4442712044",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 1,
-      "raison": "Cette offre est une mission freelance rémunérée à l'heure pour entraîner un modèle d'IA, pas un poste interne en startup, et elle demande plus de 4 ans d'expérience, ce qui dépasse votre fourchette de 0 à 3 ans.",
-      "type_contrat": "Autre",
-      "niveau": "Intermédiaire",
-      "experience_demandee": "4+ ans",
-      "missions": "évaluation et amélioration de présentations et slide decks générés par IA pour l'entraînement d'un modèle de langage",
-      "visa": "Non mentionné",
-      "pays": "Inde",
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-12-03T04:37:59Z"
@@ -2307,26 +2647,6 @@
       "premiere_vue": "2026-12-03T04:37:59Z"
     },
     {
-      "entreprise": "Ethos",
-      "titre": "Expert Opportunity - Product Owner ($80/hr, up to $1,600/week)",
-      "lieu": "India",
-      "date_publication": "2026-12-02",
-      "lien": "https://in.linkedin.com/jobs/view/expert-opportunity-product-owner-%2480-hr-up-to-%241-600-week-at-begun-4455151353",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 1,
-      "raison": "Cette offre ne correspond pas à votre recherche : il s'agit d'une mission d'expert rémunérée à l'heure pour entraîner un modèle d'IA, pas d'un poste interne en startup, et elle exige au moins 4 ans d'expérience produit, au-delà de votre limite de 3 ans.",
-      "type_contrat": "Autre",
-      "niveau": "Intermédiaire",
-      "experience_demandee": "4 ans minimum",
-      "missions": "entraînement d'un modèle d'IA sur des documents, tableurs et présentations produit (PRD, roadmaps, tests A/B)",
-      "visa": "Non mentionné",
-      "pays": "Inde",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-12-04T05:44:18Z"
-    },
-    {
       "entreprise": "Taptap Send",
       "titre": "Founders Associate",
       "lieu": "Singapore, Singapore",
@@ -2385,6 +2705,26 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-12-08T16:15:01Z"
+    },
+    {
+      "entreprise": "PlayPlay",
+      "titre": "AI Product Manager (remplacement congé maternité) PlayPlay",
+      "lieu": "Paris",
+      "date_publication": "2026-12-02",
+      "lien": "https://playplay.teamtailor.com/jobs/8795389-ai-product-manager-remplacement-conge-maternite-playplay",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste est intéressant (product management sur un agent IA conversationnel, lancé et amélioré en production), mais l'annonce demande 4 à 6 ans d'expérience en tant que Product Manager, au-delà des 3 ans que vous visez, et le contrat n'est pas indiqué explicitement mais semble être un CDD de remplacement.",
+      "type_contrat": "CDD",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "4 à 6 ans en tant que Product Manager",
+      "missions": "construction et évaluation d'un agent IA conversationnel, prompting, arbitrages qualité/latence/coût, KPIs, product enablement CS et Sales",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Etihad Airways",
@@ -2450,27 +2790,6 @@
       "ecartee_sur_titre": true
     },
     {
-      "entreprise": "Ethos",
-      "titre": "Expert Opportunity - Strategy and Operations Consultant ($80/hr, up to $1,600/week)",
-      "lieu": "India",
-      "date_publication": "2026-12-01",
-      "lien": "https://in.linkedin.com/jobs/view/expert-opportunity-strategy-and-operations-consultant-%2480-hr-up-to-%241-600-week-at-begun-4442124557",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 0,
-      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
-      "type_contrat": "Non précisé",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "",
-      "visa": "Non mentionné",
-      "pays": "",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-12-01T23:29:39Z",
-      "ecartee_sur_titre": true
-    },
-    {
       "entreprise": "Sidekick Labs",
       "titre": "Senior Technical Product Manager | REMOTE (US Timezones)",
       "lieu": "REMOTE (US Timezones)",
@@ -2510,7 +2829,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-12-01T23:29:39Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "S22"
     },
     {
       "entreprise": "VALEO SYSTEMES D ESSUYAGE",
@@ -2651,7 +2971,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-01T23:29:39Z"
+      "premiere_vue": "2026-12-01T23:29:39Z",
+      "yc": "S16"
     },
     {
       "entreprise": "Vetcove",
@@ -2671,7 +2992,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-01T23:29:39Z"
+      "premiere_vue": "2026-12-01T23:29:39Z",
+      "yc": "S16"
     },
     {
       "entreprise": "Eagle",
@@ -2711,7 +3033,8 @@
       "pays": "Télétravail (monde, GMT-8 à GMT+2)",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-01T23:29:39Z"
+      "premiere_vue": "2026-12-01T23:29:39Z",
+      "yc": "W20"
     },
     {
       "entreprise": "DuckDuckGo - we are looking for candidates that are excited ",
@@ -2914,6 +3237,46 @@
       "premiere_vue": "2026-12-03T04:37:59Z"
     },
     {
+      "entreprise": "Proper",
+      "titre": "Founders Associate",
+      "lieu": "Copenhagen, Denmark",
+      "date_publication": "2026-12-01",
+      "lien": "https://rumli.teamtailor.com/jobs/8767271-founders-associate",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste de Founders Associate correspond bien à votre profil et l'entreprise est une scale-up en forte croissance, mais l'annonce exige explicitement le danois courant (« fluent in English and Danish »), ce qui est un critère éliminatoire pour vous.",
+      "type_contrat": "Non précisé",
+      "niveau": "Junior",
+      "experience_demandee": "Non précisée",
+      "missions": "projets pour les cofondateurs, budgets et reporting, analyses de marché, intégration des acquisitions, automatisation des processus",
+      "visa": "Non mentionné",
+      "pays": "Danemark",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "konfetti",
+      "titre": "Founders Associate (m/f/x)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-12-01",
+      "lien": "https://join.com/companies/gokonfetti/17003264-founders-associate-m-f-x",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste de Founders Associate dans une startup berlinoise de 30 personnes correspond bien à votre profil, mais l'annonce exige un allemand verhandlungssicher et fließend, une langue autre que le français ou l'anglais, ce qui vous exclut.",
+      "type_contrat": "CDD",
+      "niveau": "Junior",
+      "experience_demandee": "1 à 2 ans idéalement (profils avec moins d'expérience acceptés)",
+      "missions": "soutien opérationnel aux fondateurs, lancement de nouvelles initiatives (corporate gifting, retail), appui aux équipes commerciales, optimisation des processus et automatisation",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Lufthansa Group (Lufthansa Systems Poland Sp. z o.o.)",
       "titre": "Python Developer (GCP & Data Engineering) (all genders)",
       "lieu": "Gdansk, Poland",
@@ -3094,7 +3457,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-30T16:37:20Z"
+      "premiere_vue": "2026-11-30T16:37:20Z",
+      "yc": "W18"
     },
     {
       "entreprise": "Goodvest",
@@ -3278,6 +3642,27 @@
       "afrique": false,
       "volet": "compagnies",
       "premiere_vue": "2026-12-01T23:29:39Z"
+    },
+    {
+      "entreprise": "voize",
+      "titre": "Founding Product Manager - US Remote",
+      "lieu": "United States / Remote",
+      "date_publication": "2026-11-30",
+      "lien": "https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 4,
+      "raison": "Poste de Founding Product Manager dans une scale-up en forte croissance, qui correspond à votre intérêt pour le produit, l'IA et les environnements réglementés, mais le rôle est basé aux États-Unis, l'annonce ne mentionne pas de parrainage de visa, et « Founding » suggère un niveau plus senior que votre profil.",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "définition de la stratégie produit US, pilotage des pilotes vers un business scalable, recherche utilisateurs auprès d'infirmiers, priorisation et métriques, arbitrages techniques avec l'ingénierie et le ML",
+      "visa": "Non mentionné",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W22"
     },
     {
       "entreprise": "Singapore Airlines",
@@ -3780,6 +4165,26 @@
       "afrique": false,
       "volet": "autres",
       "premiere_vue": "2026-11-28T13:55:40Z"
+    },
+    {
+      "entreprise": "Vocca",
+      "titre": "Business Operations (Revenue & GTM)",
+      "lieu": "Paris",
+      "date_publication": "2026-11-27",
+      "lien": "https://jobs.ashbyhq.com/vocca/6717bca8-53f6-40c8-ad3b-9d374495634b",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste est un Business/Revenue Operations orienté CRM, facturation et analyse, avec 3 à 6 ans d'expérience exigés : il dépasse les 3 ans demandés et ne correspond pas aux postes produit ou stratégie recherchés.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "3 à 6 ans",
+      "missions": "RevOps, CRM, facturation et analyses de revenus, suivi des performances commerciales",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Technik AG)",
@@ -4569,6 +4974,26 @@
       "premiere_vue": "2026-12-03T04:37:59Z"
     },
     {
+      "entreprise": "Harbor Lab",
+      "titre": "Product Manager",
+      "lieu": "Attiki, Athens 104 45, Greece",
+      "date_publication": "2026-11-26",
+      "lien": "https://apply.workable.com/harborlab/j/6D2397C30B",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste correspond bien à votre profil produit en B2B SaaS, mais l'annonce demande 3 à 5 ans d'expérience en product management, et la borne haute dépasse la limite de 3 ans que vous vous êtes fixée.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "3 à 5 ans en product management",
+      "missions": "vision produit, roadmap priorisée, pilotage de features de bout en bout, analyse customer et métriques, support go-to-market",
+      "visa": "Non mentionné",
+      "pays": "Grèce",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Swiggy",
       "titre": "Strategic Account Manager",
       "lieu": "Bengaluru, in",
@@ -4611,26 +5036,6 @@
       "ecartee_sur_titre": true
     },
     {
-      "entreprise": "Cathay Pacific",
-      "titre": "Digital Manager – Customer and Retail",
-      "lieu": "Hong Kong SAR (China)",
-      "date_publication": "2026-11-25",
-      "lien": "https://careers.cathaypacific.com/en/careers/jobs/hong-kong/digital-manager-customer-and-retail-32788",
-      "source": "Cathay Pacific",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Ce poste exige 5 à 8 ans d'expérience et implique de piloter des équipes et des partenaires, ce qui dépasse le plafond de 3 ans que vous vous êtes fixé et relève d'un rôle de management.",
-      "type_contrat": "CDI",
-      "niveau": "Senior",
-      "experience_demandee": "5 à 8 ans minimum",
-      "missions": "pilotage de l'intégration de partenaires, coordination inter-équipes, feuille de route digitale, innovation IA et data, gestion de projets",
-      "visa": "Non mentionné",
-      "pays": "Hong Kong (Chine)",
-      "afrique": false,
-      "volet": "compagnies",
-      "premiere_vue": "2026-11-25T15:19:57Z"
-    },
-    {
       "entreprise": "Hypotenuse AI",
       "titre": "Forward Deployed Product Manager (Ecommerce & AI) - Singapore/United States",
       "lieu": "San Francisco, CA, US / SG",
@@ -4648,7 +5053,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-25T15:19:57Z"
+      "premiere_vue": "2026-11-25T15:19:57Z",
+      "yc": "S20"
     },
     {
       "entreprise": "Voodoo",
@@ -5094,6 +5500,26 @@
       "premiere_vue": "2026-12-08T16:15:01Z"
     },
     {
+      "entreprise": "Caronsale",
+      "titre": "Werkstudent Strategy & Operations Logistik (m/w/d)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-11-25",
+      "lien": "https://boards.greenhouse.io/caronsale/jobs/5040453101",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Ce poste est un job étudiant (Werkstudent) réservé aux inscrits en cours d'études, et il exige un allemand C1 obligatoire, une langue autre que le français ou l'anglais, ce qui vous exclut.",
+      "type_contrat": "Autre",
+      "niveau": "Junior",
+      "experience_demandee": "Stage ou job étudiant préalable exigé, aucune durée précisée",
+      "missions": "logistique, optimisation de processus, dashboards, onboarding de transporteurs, reporting",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Lufthansa Group (Lufthansa Systems Poland Sp. z o.o.)",
       "titre": "AI Developer (Java&Python) (all genders)",
       "lieu": "Gdansk, Poland",
@@ -5176,26 +5602,6 @@
       "premiere_vue": "2026-11-24T15:34:19Z"
     },
     {
-      "entreprise": "Emirates Group (Emirates Group)",
-      "titre": "Business Solutions & Operations Officer – Loyalty & AI Enablement",
-      "lieu": "Dubai, United Arab Emirates",
-      "date_publication": "2026-11-24",
-      "lien": "https://www.emiratesgroupcareers.com/search-and-apply/21732/",
-      "source": "Emirates",
-      "pertinente": false,
-      "score": 3,
-      "raison": "L'annonce demande 5 ans d'expérience en informatique (ou 12 ans de scolarité), au-delà de la limite de 3 ans, et le poste est présenté comme un rôle de management ; le périmètre reste aussi plus opérationnel que product owner.",
-      "type_contrat": "Non précisé",
-      "niveau": "Senior",
-      "experience_demandee": "5 ans minimum en informatique, IT Sales ou équivalent",
-      "missions": "support au lancement de partenariats et produits, coordination technique, gestion de la disponibilité de la plateforme Skywards, support aux campagnes promotionnelles",
-      "visa": "Non mentionné",
-      "pays": "Émirats arabes unis",
-      "afrique": false,
-      "volet": "compagnies",
-      "premiere_vue": "2026-11-24T15:34:19Z"
-    },
-    {
       "entreprise": "Coupang",
       "titre": "Product Manager II (Eats Shopping)",
       "lieu": "Seoul, South Korea",
@@ -5273,7 +5679,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-24T15:34:19Z"
+      "premiere_vue": "2026-11-24T15:34:19Z",
+      "yc": "X25"
     },
     {
       "entreprise": "Rain",
@@ -5576,7 +5983,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-27T14:43:58Z"
+      "premiere_vue": "2026-11-27T14:43:58Z",
+      "yc": "S16"
     },
     {
       "entreprise": "P.B.O.",
@@ -5679,24 +6087,25 @@
       "premiere_vue": "2026-11-28T13:55:40Z"
     },
     {
-      "entreprise": "Qatar Airways",
-      "titre": "Product Development QACC",
-      "lieu": "Qatar - Doha",
+      "entreprise": "Truewind",
+      "titre": "Product Manager, Agentic",
+      "lieu": "San Francisco, CA, US",
       "date_publication": "2026-11-24",
-      "lien": "https://careers.qatarairways.com/global/JobDetail/Senior-Executive-Sous-Chef-Product-Development-QACC/69656",
-      "source": "Qatar Airways",
+      "lien": "https://www.ycombinator.com/companies/truewind/jobs/ON4pbuX-product-manager-agentic",
+      "source": "Y Combinator",
       "pertinente": false,
-      "score": 1,
-      "raison": "Ce poste est un rôle de sous-chef senior en cuisine, sans rapport avec le product owner ou le business analyst, et il exige au minimum 6 ans d'expérience et l'encadrement d'équipe.",
-      "type_contrat": "Non précisé",
-      "niveau": "Senior",
-      "experience_demandee": "6 ans minimum",
-      "missions": "Supervision de la production culinaire, encadrement des chefs, contrôle qualité des repas",
-      "visa": "Non mentionné",
-      "pays": "Qatar",
+      "score": 2,
+      "raison": "Le poste est exclu : l'en-tête de l'annonce exige « US citizen/visa only », ce qui correspond à une nationalité ou un visa déjà obtenu, alors que vous n'avez pas de visa de travail hors de l'Union européenne. Le texte mentionne aussi un besoin d'expertise comptable et 3+ ans d'expérience, ce qui s'éloigne de votre profil.",
+      "type_contrat": "CDI",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "3 ans minimum (3+ ans)",
+      "missions": "roadmap de l'accounting agentique, discovery auprès des comptables, sprint planning, décisions de périmètre, prototypage avec outils de code IA",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
       "afrique": false,
-      "volet": "compagnies",
-      "premiere_vue": "2026-12-03T04:37:59Z"
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W23"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Cargo AG)",
@@ -5996,7 +6405,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-26T14:45:28Z"
+      "premiere_vue": "2026-11-26T14:45:28Z",
+      "yc": "S20"
     },
     {
       "entreprise": "Ladders",
@@ -6036,7 +6446,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-26T14:45:28Z"
+      "premiere_vue": "2026-11-26T14:45:28Z",
+      "yc": "W17"
     },
     {
       "entreprise": "Ekie",
@@ -6259,6 +6670,26 @@
       "premiere_vue": "2026-12-03T04:37:59Z"
     },
     {
+      "entreprise": "Distribusion Technologies",
+      "titre": "Product Manager, Platform (all genders)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-11-23",
+      "lien": "https://careers.distribusion.com/o/product-manager-platform-all-genders-4",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 6,
+      "raison": "Vous pouvez postuler : c'est un poste de product manager en scale-up (série C, croissance 10x) en CDI, avec 2 ans d'expérience demandés, et l'Allemagne ne pose aucun problème de droit de travail pour un citoyen français. Le score reste modéré car le rôle est très technique (API, systèmes à forte charge, conception d'architecture) alors que votre profil est plutôt orienté IA générative et produit conversationnel.",
+      "type_contrat": "CDI",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "2 ans minimum",
+      "missions": "Roadmap et priorisation de l'API de réservation et de post-vente, nouvelles fonctionnalités, expérience développeur, conception de solutions techniques, analyse des données, alignement des parties prenantes",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Horizon3",
       "titre": "Staff Revenue Strategy & Operations Manager (GTM Planning)",
       "lieu": "United States",
@@ -6318,7 +6749,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "F25"
     },
     {
       "entreprise": "Rocapine",
@@ -7224,6 +7656,26 @@
       "premiere_vue": "2026-11-28T13:55:40Z"
     },
     {
+      "entreprise": "Swan",
+      "titre": "Payment Product Manager - Banking Platform",
+      "lieu": "Paris, France",
+      "date_publication": "2026-11-20",
+      "lien": "https://www.welcometothejungle.com/fr/companies/swan/jobs/payment-product-manager-banking-platform_paris_SWAN_w2zKkJR",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 4,
+      "raison": "Le poste est un CDI de product manager dans une scale-up fintech, ce qui colle à votre profil, mais l'annonce le classe explicitement en poste confirmé/senior et demande plus de 3 ans d'expérience, ce qui dépasse vos critères.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "3 ans et plus",
+      "missions": "roadmap produit de la plateforme de paiement, priorisation, collaboration avec clients et partenaires financiers, automatisation des opérations de paiement",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Lufthansa Group (Lufthansa Technik AG)",
       "titre": "Internship Digital Literacy",
       "lieu": "Hamburg, Germany",
@@ -7402,7 +7854,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "W22"
     },
     {
       "entreprise": "Fabric",
@@ -7624,7 +8077,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-23T16:13:04Z"
+      "premiere_vue": "2026-11-23T16:13:04Z",
+      "yc": "S18"
     },
     {
       "entreprise": "CookUnity",
@@ -7685,7 +8139,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-24T15:34:19Z"
+      "premiere_vue": "2026-11-24T15:34:19Z",
+      "yc": "W18"
     },
     {
       "entreprise": "Re:Build Manufacturing",
@@ -7745,27 +8200,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-24T15:34:19Z"
-    },
-    {
-      "entreprise": "Moonfare",
-      "titre": "Chief of Staff",
-      "lieu": "Berlin, Germany",
-      "date_publication": "2026-11-19",
-      "lien": "https://www.welcometothejungle.com/fr/companies/moonfare/jobs/chief-of-staff_berlin_lljtg2mv",
-      "source": "Welcome to the Jungle",
-      "pertinente": true,
-      "score": 6,
-      "raison": "Le poste de Chief of Staff auprès des co-CEO correspond à votre cible, en scale-up fintech de 226 salariés en CDI à Berlin, mais l'annonce demande « 3 à 4 ans » d'expérience en cabinet de conseil ou en poste de direction stratégique, ce qui est à la limite de votre profil.",
-      "type_contrat": "CDI",
-      "niveau": "Intermédiaire",
-      "experience_demandee": "3 ans minimum (3 à 4 ans selon le texte)",
-      "missions": "pilotage d'initiatives stratégiques, préparation des ExCo, rythme opérationnel de direction, appui aux co-CEO et au conseil d'administration",
-      "visa": "Non mentionné",
-      "pays": "Allemagne",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-24T15:34:19Z"
+      "premiere_vue": "2026-11-24T15:34:19Z",
+      "yc": "W19"
     },
     {
       "entreprise": "LaunchDarkly",
@@ -8206,7 +8642,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-28T13:55:40Z"
+      "premiere_vue": "2026-11-28T13:55:40Z",
+      "yc": "S21"
     },
     {
       "entreprise": "Applovin",
@@ -8247,6 +8684,27 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-28T13:55:40Z"
+    },
+    {
+      "entreprise": "Hyperbound",
+      "titre": "Product Manager",
+      "lieu": "San Francisco, CA, US",
+      "date_publication": "2026-11-19",
+      "lien": "https://www.ycombinator.com/companies/hyperbound/jobs/Z2CNdZc-product-manager",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "L'annonce exige explicitement « US citizen/visa only », ce qui vous exclut puisque vous n'avez pas de visa de travail hors UE ; le poste est par ailleurs un rôle très technique (ingénieur logiciel) et une fonction de product manager orientée prototypage, peu alignée avec votre profil produit.",
+      "type_contrat": "CDI",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "3 ans minimum",
+      "missions": "prototypage IA, échanges clients, validation d'idées produit, décisions produit et techniques",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S23"
     },
     {
       "entreprise": "Air New Zealand",
@@ -8327,7 +8785,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "W19"
     },
     {
       "entreprise": "Netter",
@@ -8347,7 +8806,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "X26"
     },
     {
       "entreprise": "AIRBUS",
@@ -8368,26 +8828,6 @@
       "afrique": false,
       "volet": "autres",
       "premiere_vue": "2026-11-18T15:39:00Z"
-    },
-    {
-      "entreprise": "Aqemia",
-      "titre": "Product Manager",
-      "lieu": "Paris",
-      "date_publication": "2026-11-18",
-      "lien": "https://careers.aqemia.com/jobs/8760658-product-manager",
-      "source": "French Tech 120",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Cette offre demande au moins 6 ans d'expérience en product management ou en conseil, bien au-delà de la limite de 3 ans que vous vous êtes fixée, et elle implique de piloter des équipes techniques. Le poste reste intéressant par son lien avec l'IA et la science, mais il ne correspond pas à votre niveau actuel.",
-      "type_contrat": "Non précisé",
-      "niveau": "Senior",
-      "experience_demandee": "6 ans minimum",
-      "missions": "vision produit, découpage en projets, priorisation, suivi des sprints avec les équipes ML, physique et ingénierie",
-      "visa": "Non mentionné",
-      "pays": "France",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-19T09:55:37Z"
     },
     {
       "entreprise": "RENAULT SAS",
@@ -8487,7 +8927,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-21T13:15:29Z"
+      "premiere_vue": "2026-11-21T13:15:29Z",
+      "yc": "S19"
     },
     {
       "entreprise": "New York Life",
@@ -8669,7 +9110,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-27T14:43:58Z"
+      "premiere_vue": "2026-11-27T14:43:58Z",
+      "yc": "S16"
     },
     {
       "entreprise": "Pollen",
@@ -8710,6 +9152,89 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-27T14:43:58Z"
+    },
+    {
+      "entreprise": "Clipboard",
+      "titre": "Strategic Fixer",
+      "lieu": "Remote (US)",
+      "date_publication": "2026-11-18",
+      "lien": "https://www.ycombinator.com/companies/clipboard/jobs/PVCVys4-strategic-fixer",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le visa exige explicitement la nationalité américaine (« US citizen/visa only »), ce qui est un motif de refus, même si le poste de Strategic Fixer est proche de votre profil.",
+      "type_contrat": "CDI",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "2 à 6 ans",
+      "missions": "analyse opérationnelle, pilotage de projets transverses, design de processus, résolution de problèmes clients",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W17"
+    },
+    {
+      "entreprise": "Clipboard",
+      "titre": "Strategic WFM Analyst",
+      "lieu": "Remote (US)",
+      "date_publication": "2026-11-18",
+      "lien": "https://www.ycombinator.com/companies/clipboard/jobs/JVYwNPe-strategic-wfm-analyst",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste est un profil WFM (workforce management, Erlang, modélisation de capacité) très technique et quantitatif, ce qui s'éloigne de votre profil produit et stratégie, et il exige une visa US (« US citizen/visa only »), critère éliminatoire pour vous.",
+      "type_contrat": "CDI",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée (« Any, new grads ok »)",
+      "missions": "prévisions de charge, planification de capacité, optimisation des coûts RH, mémos exécutifs",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W17"
+    },
+    {
+      "entreprise": "Zinier",
+      "titre": "Associate / Member - Founder's Office",
+      "lieu": "Bengaluru, Karnataka, India",
+      "date_publication": "2026-11-18",
+      "lien": "https://boards.greenhouse.io/zinier/jobs/4470426009",
+      "source": "Fonds d'investissement (US)",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le titre annonce un poste Associate au Founder's Office, mais le texte décrit un Product Lead data et IA (Scrum of Scrums, équipe de Product Leads, expérience B2B forte), ce qui relève d'un niveau senior et d'un rôle produit plus large que le poste recherché, sans experience annoncée en années.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "Non précisée",
+      "missions": "roadmap data et IA, écriture d'epics et de stories, pilotage transverse avec plateforme, data et ingénierie",
+      "visa": "Non mentionné",
+      "pays": "Inde",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "voize",
+      "titre": "Product Manager, Agent Platform",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-11-18",
+      "lien": "https://jobs.ashbyhq.com/voize/0ba9fda8-8187-4b4e-ba0d-e06beea78a05",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste de Product Manager sur la plateforme d'agents IA est pertinent côté thématique et localisation (Berlin, startup en forte croissance, anglais suffisant), mais il exige 5 à 8 ans d'expérience et un profil senior, ce qui dépasse la limite de 3 ans que vous visez.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "5-8 ans",
+      "missions": "plateforme d'agents IA, roadmap produit, alignement ingénierie et ML, évaluation de la précision des agents",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W22"
     },
     {
       "entreprise": "DILYNX",
@@ -8790,26 +9315,6 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-19T10:38:34Z"
-    },
-    {
-      "entreprise": "Félix",
-      "titre": "Project Manager (Product)",
-      "lieu": "Buenos Aires, Argentina",
-      "date_publication": "2026-11-17",
-      "lien": "https://ar.linkedin.com/jobs/view/project-manager-product-at-f%C3%A9lix-4490690375",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Ce poste exige au moins 5 ans d'expérience, au-delà du maximum de 3 ans que vous recherchez, et il s'agit d'un rôle de gestion de programme et d'opérations plutôt que de product owner.",
-      "type_contrat": "Non précisé",
-      "niveau": "Senior",
-      "experience_demandee": "5 ans minimum",
-      "missions": "planification trimestrielle, OKRs, coordination de programmes multi-squads, automatisation des processus par l'IA",
-      "visa": "Non mentionné",
-      "pays": "Argentine",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-19T10:56:29Z"
     },
     {
       "entreprise": "Limelight Steel",
@@ -8972,6 +9477,27 @@
       "premiere_vue": "2026-11-25T15:19:57Z"
     },
     {
+      "entreprise": "voize",
+      "titre": "Product Manager, New Products",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-11-17",
+      "lien": "https://jobs.ashbyhq.com/voize/9c47339e-d328-430b-8344-ed53c2efaa86",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 6,
+      "raison": "Poste de product manager dans une scale-up berlinoise en forte croissance (30 à 230 personnes), sans durée d'expérience indiquée, mais l'annonce vise un profil déjà expérimenté (« track record of owning substantial products ») et le rôle implique de faire monter en niveau l'équipe produit, ce qui en fait plutôt un poste intermédiaire ; l'allemand est un atout, non une exigence.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "Non précisée",
+      "missions": "Découverte utilisateurs (soignants), produit et roadmap sur un périmètre, collaboration design et ingénierie, mesure des indicateurs, stratégie produit global",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W22"
+    },
+    {
       "entreprise": "Etihad Airways",
       "titre": "Digital Analytics Officer - UAE Nationals Only",
       "lieu": "Abu Dhabi, United Arab Emirates",
@@ -9069,7 +9595,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-19T10:38:34Z"
+      "premiere_vue": "2026-11-19T10:38:34Z",
+      "yc": "S16"
     },
     {
       "entreprise": "Tenstorrent",
@@ -9152,26 +9679,6 @@
       "premiere_vue": "2026-11-24T15:34:19Z"
     },
     {
-      "entreprise": "Matera",
-      "titre": "Stage : Business Operations (BizOps) : Business Operations Manager / Analyst / Associate",
-      "lieu": "Paris, France",
-      "date_publication": "2026-11-16",
-      "lien": "https://www.welcometothejungle.com/fr/companies/matera/jobs/stage-business-operations-bizops-business-operations-manager-analyst-associate_paris",
-      "source": "Welcome to the Jungle",
-      "pertinente": true,
-      "score": 8,
-      "raison": "Stage en Business Operations auprès du Chief of Staff et du CEO d'une scale-up de 400 salariés, très proche de votre profil ; l'allemand n'étant qu'un plus, l'offre reste pertinente, mais le contrat étant un stage, il est secondaire.",
-      "type_contrat": "Stage",
-      "niveau": "Junior",
-      "experience_demandee": "Non précisée",
-      "missions": "projets stratégiques, études de marché, M&A, préparation des conseils d'administration, coordination des réunions mensuelles",
-      "visa": "Non mentionné",
-      "pays": "France",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-24T15:34:19Z"
-    },
-    {
       "entreprise": "ExaCare",
       "titre": "BizOps Manager",
       "lieu": "Toronto, ON, Canada",
@@ -9230,6 +9737,26 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-23T16:13:04Z"
+    },
+    {
+      "entreprise": "Reonic",
+      "titre": "Founders Associate Talent & Scaling (AI x Greentech) (m/f/d)",
+      "lieu": "Berlin, Germany",
+      "date_publication": "2026-11-14",
+      "lien": "https://jobs.ashbyhq.com/reonic/fdf93229-1283-4cfc-aa7f-fd3ea3970c33",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 5,
+      "raison": "Le titre Founder's Associate et le cadre d'une scale-up en forte croissance correspondent à ce que vous recherchez, mais le poste est surtout orienté RH et recrutement, alors que votre profil est plutôt produit et stratégie ; l'expérience n'étant pas précisée, l'offre reste recevable.",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée",
+      "missions": "recrutement de bout en bout, marque employeur, processus RH, automatisation des outils RH et tâches de bureau, suivi des indicateurs RH",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "AIRBUS HELICOPTERS",
@@ -9450,26 +9977,6 @@
       "pays": "Singapour",
       "volet": "compagnies",
       "premiere_vue": "2026-11-16T17:37:53Z"
-    },
-    {
-      "entreprise": "WATURA",
-      "titre": "CUSTOMER SUCCESS & MARKETING ASSOCIATE (H/F)",
-      "lieu": "ETATS-UNIS - CHICAGO -IL-",
-      "lien": "https://mon-vie-via.businessfrance.fr/offres/248267",
-      "date_publication": "2026-11-12",
-      "source": "Business France (VIE)",
-      "pertinente": true,
-      "score": 5,
-      "raison": "Le poste combine customer success, marketing digital et support commercial, ce qui s'éloigne de votre profil product owner mais reste proche du marketing digital. L'expérience n'est pas exigée, le VIE et l'anglais courant correspondent, mais l'orientation customer success est secondaire pour vous.",
-      "type_contrat": "VIE",
-      "niveau": "Junior",
-      "experience_demandee": "Non précisée",
-      "missions": "customer success, marketing de contenu et campagnes, site web et SEO, support commercial et démonstrations",
-      "visa": "Non mentionné",
-      "pays": "États-Unis",
-      "afrique": false,
-      "volet": "autres",
-      "premiere_vue": "2026-11-18T15:01:36Z"
     },
     {
       "entreprise": "SERVIER INTERNATIONAL",
@@ -9695,27 +10202,6 @@
       "premiere_vue": "2026-11-19T10:38:34Z"
     },
     {
-      "entreprise": "Hera",
-      "titre": "Strategic Finance",
-      "lieu": "New York, NY, USA",
-      "date_publication": "2026-11-12",
-      "lien": "https://jobs.ashbyhq.com/hellohera/6828a388-4e02-4e18-b8e4-d9ca1a3f48af",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 0,
-      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
-      "type_contrat": "Non précisé",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "",
-      "visa": "Non mentionné",
-      "pays": "",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z",
-      "ecartee_sur_titre": true
-    },
-    {
       "entreprise": "Licorne Society",
       "titre": "Chief of staff H/F",
       "lieu": "Paris, France",
@@ -9816,24 +10302,45 @@
       "premiere_vue": "2026-11-25T15:19:57Z"
     },
     {
-      "entreprise": "iwoca",
-      "titre": "Strategy Analyst - Operations Strategy & CRM",
-      "lieu": "London, United Kingdom",
+      "entreprise": "Zip",
+      "titre": "Product Manager, GTM AI Systems",
+      "lieu": "San Francisco",
       "date_publication": "2026-11-12",
-      "lien": "https://www.welcometothejungle.com/fr/companies/iwoca/jobs/strategy-analyst-operations-strategy-crm_london_o5xpb4rb",
-      "source": "Welcome to the Jungle",
-      "pertinente": true,
-      "score": 6,
-      "raison": "Poste d'analyste stratégie et opérations en CDI dans une fintech de 750 salariés, sans expérience minimale indiquée, ce qui correspond à votre profil. Il est plus analytique et centré sur le CRM que product, et le Royaume-Uni est hors UE sans mention de parrainage de visa, à vérifier avant de postuler.",
+      "lien": "https://www.ycombinator.com/companies/zip/jobs/mTKiTH4-product-manager-gtm-ai-systems",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Votre profil ne correspond pas : l'annonce exige 5 ans d'expérience minimum et précise « US citizen/visa only », ce qui est un motif de refus explicite pour un candidat sans visa de travail hors UE.",
       "type_contrat": "CDI",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "Stratégie de contact client via le CRM, expérimentations contrôlées, analyse statistique, recommandations à la direction",
-      "visa": "Non mentionné",
-      "pays": "Royaume-Uni",
+      "niveau": "Senior",
+      "experience_demandee": "5 ans minimum",
+      "missions": "produit GTM IA, specs et prototypes, roadmap, adoption et ROI des outils IA pour les équipes commerciales",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-27T14:43:58Z"
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S20"
+    },
+    {
+      "entreprise": "Kaiko",
+      "titre": "AI Business Operations Intern",
+      "lieu": "Paris",
+      "date_publication": "2026-11-12",
+      "lien": "https://jobs.eu.lever.co/kaiko/08c1f591-5bcc-4f1e-b2b6-dddf40a8bdf9",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste est un stage de 6 mois à Paris dans une scale-up fintech bien adaptée à votre profil d'ouverture, mais il s'adresse à un étudiant d'ingénierie ou d'informatique et demande surtout du Python, du SQL et de la construction d'agents, ce qui en fait un rôle très technique qui ne correspond pas à votre parcours marketing.",
+      "type_contrat": "Stage",
+      "niveau": "Junior",
+      "experience_demandee": "Non précisée (étudiant en dernière année de master ou année de césure en ingénierie ou informatique)",
+      "missions": "construction d'agents et d'automatisations IA, suivi des performances et des coûts IA, gouvernance IA, adoption et accompagnement des équipes, intégration dans des registres MCP",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "PRODUCT DEVELOPMENT EMPLOYENEURSHIP",
@@ -9851,26 +10358,6 @@
       "missions": "planification, coordination et exécution de projets d'automatisation industrielle",
       "visa": "Non mentionné",
       "pays": "Italie",
-      "afrique": false,
-      "volet": "autres",
-      "premiere_vue": "2026-11-18T15:01:36Z"
-    },
-    {
-      "entreprise": "HEETCH",
-      "titre": "CRM MARKETING EUROPE (H/F)",
-      "lieu": "ESPAGNE - BARCELONE",
-      "lien": "https://mon-vie-via.businessfrance.fr/offres/248190",
-      "date_publication": "2026-11-11",
-      "source": "Business France (VIE)",
-      "pertinente": false,
-      "score": 4,
-      "raison": "VIE en Europe, gardé seulement s'il vous correspond très bien (7/10 minimum). Ce VIE de CRM marketing à Barcelone relève du marketing digital et entre dans les critères, mais il demande une expérience solide en CRM que vous n'avez pas, et votre profil est surtout orienté produit et IA.",
-      "type_contrat": "VIE",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée (« première expérience solide » en CRM ou marketing du cycle de vie attendue)",
-      "missions": "parcours CRM passagers et chauffeurs, tests et analyse de performance, veille concurrentielle, intégration de l'IA dans les routines CRM",
-      "visa": "Non mentionné",
-      "pays": "Espagne",
       "afrique": false,
       "volet": "autres",
       "premiere_vue": "2026-11-18T15:01:36Z"
@@ -10216,7 +10703,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "X25"
     },
     {
       "entreprise": "OpenLoop",
@@ -10518,24 +11006,88 @@
       "premiere_vue": "2026-11-22T13:05:49Z"
     },
     {
-      "entreprise": "Cooloc",
-      "titre": "COO (Chief Operating Officer) ou bras droit du CEO (Stage)",
-      "lieu": "Paris, France",
+      "entreprise": "telli",
+      "titre": "Internship - Founders Office (Talent)",
+      "lieu": "Berlin",
       "date_publication": "2026-11-09",
-      "lien": "https://www.welcometothejungle.com/fr/companies/cooloc/jobs/coo-chief-operating-officer-ou-bras-droit-du-ceo_paris",
-      "source": "Welcome to the Jungle",
-      "pertinente": true,
-      "score": 5,
-      "raison": "Le titre « bras droit du CEO » correspond à votre recherche, dans une startup de 20 personnes, mais il s'agit d'un stage et les missions sont surtout administratives, comptables et de recouvrement, avec peu de volet stratégie ou produit. Le profil comptable et juridique demandé ne figure pas dans votre parcours.",
+      "lien": "https://www.ycombinator.com/companies/telli/jobs/ca0q077-internship-founders-office-talent",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Offre écartée : l'annonce exige explicitement « US citizen/visa only », ce qui ferme le poste à un candidat français, et elle demande aussi de communiquer couramment en allemand, une langue autre que le français et l'anglais.",
       "type_contrat": "Stage",
-      "niveau": "Non précisé",
+      "niveau": "Junior",
       "experience_demandee": "Non précisée",
-      "missions": "opérations, recouvrement des impayés, contrôle de gestion, suivi des contrats, process transverses, reporting au CEO",
-      "visa": "Non mentionné",
-      "pays": "France",
+      "missions": "recrutement, sourcing de candidats, outreach, premiers entretiens, pipelines de recrutement, automatisations IA",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "Allemagne",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-25T15:19:57Z"
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "F24"
+    },
+    {
+      "entreprise": "Darwin Robotics",
+      "titre": "Chief of Staff",
+      "lieu": "San Francisco, CA, US",
+      "date_publication": "2026-11-09",
+      "lien": "https://www.ycombinator.com/companies/darwin-robotics/jobs/agnBdfi-chief-of-staff",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste est bien un Chief of Staff en startup YC, mais l'annonce exige que le candidat soit autorisé à travailler aux États-Unis et refuse tout parrainage de visa, ce qui est éliminatoire pour vous.",
+      "type_contrat": "CDI",
+      "niveau": "Non précisé",
+      "experience_demandee": "Non précisée (« any, new grads ok »)",
+      "missions": "relation clients data centers, go-to-market, automatisation prospection, stratégie, recrutement, opérations",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "F25"
+    },
+    {
+      "entreprise": "Lance",
+      "titre": "Chief of Staff",
+      "lieu": "San Francisco, CA, US",
+      "date_publication": "2026-11-09",
+      "lien": "https://www.ycombinator.com/companies/lance/jobs/4tMXdIc-chief-of-staff",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste correspond au titre Chief of Staff, mais l'annonce exige « US citizen/visa only », ce qui est un motif de refus explicite, et elle demande un encadrement d'équipe, ce qui ne correspond pas à votre profil junior.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "Non précisée (« Any », new grads acceptés, mais attente de gestion d'équipe)",
+      "missions": "Bras droit du CEO, opérations, admin, juridique, conformité, finance, automatisation IA",
+      "visa": "Non mentionné",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W26"
+    },
+    {
+      "entreprise": "Zip",
+      "titre": "Product Manager, Self-Serve",
+      "lieu": "Toronto",
+      "date_publication": "2026-11-09",
+      "lien": "https://www.ycombinator.com/companies/zip/jobs/BMD3ccX-product-manager-self-serve",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste demande 5 ans d'expérience minimum (2 à 4+ ans de product management) et exige explicitement « US citizen/visa only », ce qui est un motif de refus malgré le profil produit en startup.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "5+ ans (2-4+ ans de product management)",
+      "missions": "Onboarding, activation et adoption produit, sandbox et versioning de configuration, guidage in-app assisté par IA",
+      "visa": "Non mentionné",
+      "pays": "Canada",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "YC"
     },
     {
       "entreprise": "Nominal",
@@ -10656,6 +11208,88 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-28T13:55:40Z"
+    },
+    {
+      "entreprise": "Junction",
+      "titre": "Product Manager, Patient Access & Fulfillment",
+      "lieu": "Estes Park, CO, USA",
+      "date_publication": "2026-11-07",
+      "lien": "https://jobs.ashbyhq.com/Junction/1365ccc3-ac93-4043-a558-4777e9dc7a4b",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste est explicitement un rôle de PM senior (« senior builder role », « senior PM »), ce qui sort de votre fourchette de 0 à 3 ans, et l'entreprise ne parraine pas les visas (« We do not sponsor visas »), alors que vous n'avez pas de droit de travail hors UE.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "Non précisée (profil « experienced PM », rôle senior)",
+      "missions": "parcours patient, collecte des échantillons, réseau de collecte et de transport, roadmap produit, lancements",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W20"
+    },
+    {
+      "entreprise": "Junction",
+      "titre": "Product Manager, Clinical Data & Workflows",
+      "lieu": "Estes Park, CO, USA",
+      "date_publication": "2026-11-07",
+      "lien": "https://jobs.ashbyhq.com/Junction/ae423a4e-08bc-4a91-b166-55cf7d4e735a",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 1,
+      "raison": "Ce poste est décrit comme un rôle senior (« senior builder role », profil « experienced PM ») et l'entreprise indique ne pas parrainer de visas, ce qui vous exclut sans permis de travail américain ; il s'agit aussi d'un poste à distance réservé à l'heure EST.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "Non précisée (profil senior, expérience en startup Series A–C attendue)",
+      "missions": "clinical coverage, qualité des résultats, expérience prestataires, roadmap produit en laboratoire",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W20"
+    },
+    {
+      "entreprise": "Kraaft",
+      "titre": "Product Manager",
+      "lieu": "Paris, France",
+      "date_publication": "2026-11-07",
+      "lien": "https://www.welcometothejungle.com/en/companies/kraaft/jobs/product-manager_paris",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 8,
+      "raison": "Product Manager en CDI dans une scale-up parisienne (Série A, 70 salariés, fondée en 2020) avec un rôle de discovery, de priorisation et de livraison produit, pour une expérience demandée qui ne dépasse pas 3 ans ; le poste correspond bien à votre profil de product owner, même si la fiche ne détaille pas le niveau exact.",
+      "type_contrat": "CDI",
+      "niveau": "Non précisé",
+      "experience_demandee": "> 1 an (5 ans d'études mentionnés pour le niveau de formation)",
+      "missions": "discovery produit, priorisation des bugs et petites améliorations, analyses d'usage, suivi des performances, livraison de fonctionnalités avec Claude Code",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
+      "entreprise": "Finary",
+      "titre": "Chief of Staff - internship",
+      "lieu": "Paris",
+      "date_publication": "2026-11-07",
+      "lien": "https://jobs.ashbyhq.com/finary/1adc4c57-66e8-43b4-b7a2-056112014cb2",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 8,
+      "raison": "Ce poste de Chief of Staff auprès du CEO dans une scale-up parisienne de 70 personnes correspond bien à votre recherche de bras droit de direction, mais c'est un stage de fin d'études de 6 mois, donc secondaire selon vos critères.",
+      "type_contrat": "Stage",
+      "niveau": "Junior",
+      "experience_demandee": "Non précisée (étudiant en dernière année ou jeune diplômé)",
+      "missions": "projets stratégiques du CEO, business plan, reporting mensuel et relations board, rituels opérationnels, analyses pour décisions clés",
+      "visa": "Non mentionné",
+      "pays": "France",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Systems Poland Sp. z o.o.)",
@@ -10833,7 +11467,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W20"
     },
     {
       "entreprise": "ASF ACT DIGITAL",
@@ -10973,7 +11608,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "W19"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Technical Training GmbH)",
@@ -11151,7 +11787,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-19T10:38:34Z"
+      "premiere_vue": "2026-11-19T10:38:34Z",
+      "yc": "S16"
     },
     {
       "entreprise": "Lucis",
@@ -11171,27 +11808,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
-    },
-    {
-      "entreprise": "Tissium",
-      "titre": "Associate Manager, Innovation & Strategy M/F/X",
-      "lieu": "Paris",
-      "date_publication": "2026-11-03",
-      "lien": "https://careers.tissium.com/jobs/8660682-associate-manager-innovation-strategy-m-f-x",
-      "source": "French Tech 120",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Ce poste relève de l'innovation et de la stratégie marché dans la medtech, avec une forte dimension clinique et réglementaire, loin des postes de bras droit ou de product owner recherchés. Il exige en outre plus de 3 ans d'expérience et une maîtrise approfondie du secteur de la santé, ce qui s'éloigne de votre profil.",
-      "type_contrat": "Non précisé",
-      "niveau": "Intermédiaire",
-      "experience_demandee": "3 ans minimum",
-      "missions": "modèles de marché, analyses de marché, business cases, identification des besoins cliniques, définition des allégations produit",
-      "visa": "Non mentionné",
-      "pays": "France",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-12-07T16:41:08Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "X25"
     },
     {
       "entreprise": "Singapore Airlines",
@@ -11250,7 +11868,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-19T11:58:28Z"
+      "premiere_vue": "2026-11-19T11:58:28Z",
+      "yc": "S21"
     },
     {
       "entreprise": "Climb",
@@ -11468,7 +12087,8 @@
       "pays": "Indonésie",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "S18"
     },
     {
       "entreprise": "Parkours",
@@ -11653,6 +12273,26 @@
       "premiere_vue": "2026-11-23T16:13:04Z"
     },
     {
+      "entreprise": "Amenitiz",
+      "titre": "Chief of Staff",
+      "lieu": "Barcelona, Spain",
+      "date_publication": "2026-10-29",
+      "lien": "https://jobs.ashbyhq.com/amenitiz/0bdd165d-0e0f-44d8-b094-e455b7a75e56",
+      "source": "Fonds européens",
+      "pertinente": true,
+      "score": 6,
+      "raison": "Ce poste de Chief of Staff auprès du CEO d'une scale-up de 50 à 500 personnes à Barcelone correspond à votre recherche, mais l'annonce demande 3 ans d'expérience en Chief of Staff ou CEO office, ce qui dépasse votre expérience actuelle en alternance, et l'anglais courant est exigé.",
+      "type_contrat": "Non précisé",
+      "niveau": "Non précisé",
+      "experience_demandee": "3 ans minimum (Chief of Staff ou CEO office)",
+      "missions": "rituels du comité de direction, OKR, préparation des comités de direction et des investisseurs, pilotage de projets stratégiques transverses, reporting de performance",
+      "visa": "Non mentionné",
+      "pays": "Espagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Doctolib",
       "titre": "Technical Product Manager - Production Data Storage (x/f/m)",
       "lieu": "Paris",
@@ -11749,7 +12389,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W25"
     },
     {
       "entreprise": "telli",
@@ -11769,7 +12410,8 @@
       "pays": "Allemagne",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "F24"
     },
     {
       "entreprise": "Apna",
@@ -11790,6 +12432,26 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-19T11:58:28Z"
+    },
+    {
+      "entreprise": "Isar Aerospace",
+      "titre": "Chief of Staff (m/f/d)",
+      "lieu": "Parsdorf Vaterstetten, Germany",
+      "date_publication": "2026-10-27",
+      "lien": "https://boards.greenhouse.io/isaraerospace/jobs/5016259101",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Ce poste de Chief of Staff du CTO exige un diplôme d'ingénieur et plusieurs années d'expérience technique en aérospatial ou environnement matériel complexe, alors que votre profil est marketing et produit logiciel, et le niveau est de fait senior.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "Plusieurs années (non chiffrées), expérience technique en aérospatial ou matériel complexe",
+      "missions": "Suppléer le CTO en comités produit et programme, suivi des jalons et dépendances, résolution des goulots d'étranglement, reporting technique à la direction",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Mercari",
@@ -12011,7 +12673,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W23"
     },
     {
       "entreprise": "360Learning",
@@ -12111,7 +12774,8 @@
       "pays": "Indonésie",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-19T10:38:34Z"
+      "premiere_vue": "2026-11-19T10:38:34Z",
+      "yc": "S18"
     },
     {
       "entreprise": "Axle Energy",
@@ -12273,25 +12937,24 @@
       "premiere_vue": "2026-11-21T13:15:29Z"
     },
     {
-      "entreprise": "Xendit",
-      "titre": "Financial Operations Associate",
-      "lieu": "Bangkok, Thailand",
+      "entreprise": "Caronsale",
+      "titre": "Strategic Operations Associate (m/w/d)",
+      "lieu": "Berlin, Germany",
       "date_publication": "2026-10-20",
-      "lien": "https://job-boards.greenhouse.io/xendit/jobs/8034311003",
-      "source": "Asie / Moyen-Orient",
+      "lien": "https://boards.greenhouse.io/caronsale/jobs/5010922101",
+      "source": "Fonds européens",
       "pertinente": false,
-      "score": 0,
-      "raison": "Écartée par Claude sur le seul intitulé (annonce non lue).",
+      "score": 2,
+      "raison": "Le poste de Strategic Operations Associate chez une scale-up berlinoise correspond bien à votre profil, mais l'annonce exige un allemand de niveau C2, une langue autre que le français ou l'anglais, ce qui motive le refus.",
       "type_contrat": "Non précisé",
-      "niveau": "Non précisé",
-      "experience_demandee": "Non précisée",
-      "missions": "",
+      "niveau": "Junior",
+      "experience_demandee": "1 à 2 ans",
+      "missions": "projets stratégiques et opérationnels de bout en bout, réduction des coûts et amélioration des processus, automatisation et IA, dashboards et reporting",
       "visa": "Non mentionné",
-      "pays": "",
+      "pays": "Allemagne",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-12-08T16:15:01Z",
-      "ecartee_sur_titre": true
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "Singapore Airlines",
@@ -12330,7 +12993,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W21"
     },
     {
       "entreprise": "Sava Trust Company",
@@ -12350,7 +13014,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "F25"
     },
     {
       "entreprise": "Clicks Health",
@@ -12370,7 +13035,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "F25"
     },
     {
       "entreprise": "https://genhealth.ai/jobs",
@@ -12411,6 +13077,27 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-19T11:58:28Z"
+    },
+    {
+      "entreprise": "Firstwork",
+      "titre": "Product Manager",
+      "lieu": "India",
+      "date_publication": "2026-10-17",
+      "lien": "https://jobs.ashbyhq.com/firstwork/7907ee86-a4ef-4e4b-aa27-332919c6eb94",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 3,
+      "raison": "Le poste demande au moins 4 ans d'expérience en product management B2B, au-delà de la limite de 3 ans que vous visez, et la complexité du périmètre le rapproche d'un rôle confirmé ; votre profil en alternance reste proche du poste sur l'IA et les produits à grande échelle.",
+      "type_contrat": "Non précisé",
+      "niveau": "Intermédiaire",
+      "experience_demandee": "4 ans minimum",
+      "missions": "pilotage stratégique et roadmap d'un périmètre produit, développement de fonctionnalités IA, spécifications de logique de décision, critères d'évaluation, suivi des métriques et coûts unitaires",
+      "visa": "Non mentionné",
+      "pays": "Inde",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S24"
     },
     {
       "entreprise": "China Eastern Airlines",
@@ -12492,7 +13179,8 @@
       "pays": "Thaïlande",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
+      "premiere_vue": "2026-11-22T13:05:49Z",
+      "yc": "S18"
     },
     {
       "entreprise": "Lufthansa Group (time:matters GmbH)",
@@ -12514,6 +13202,26 @@
       "premiere_vue": "2026-11-16T17:37:53Z"
     },
     {
+      "entreprise": "NEURA Robotics",
+      "titre": "Product Owner - Cloud Platform, NeuraGym (Human)",
+      "lieu": "72 Riederich, Germany",
+      "date_publication": "2026-10-15",
+      "lien": "https://jobs.neura-robotics.com/offer-redirect/?offerApiId=NDY1ZjUxZjItOTM1MS00ZjZjLTgwOGItNjRlNGRlMzc4NGFm&showApplicationForm=false",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste exige plus de 5 ans d'expérience en product ownership, ce qui dépasse largement la limite de 3 ans fixée pour votre profil.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "5+ ans en product ownership ou product management",
+      "missions": "vision, roadmap et backlog de la plateforme cloud NeuraGym, priorisation, architecture multi-tenant",
+      "visa": "Non mentionné",
+      "pays": "Allemagne",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
+    },
+    {
       "entreprise": "Trunk Tools",
       "titre": "Strategy & Operations Manager",
       "lieu": "New York, NY, USA",
@@ -12532,6 +13240,26 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-22T13:05:49Z"
+    },
+    {
+      "entreprise": "Moove",
+      "titre": "Program Manager, Executive Programs & Corporate Strategy",
+      "lieu": "Phoenix, AZ, USA / Las Vegas, NV, USA / Miami, FL, USA",
+      "date_publication": "2026-10-14",
+      "lien": "https://careers.moove.io/jobs/8541416-program-manager-executive-programs-corporate-strategy",
+      "source": "Fonds européens",
+      "pertinente": false,
+      "score": 1,
+      "raison": "Le poste exige plus de 8 ans d'expérience, bien au-delà de votre tranche de 0 à 3 ans, et il s'agit d'un profil senior avec forte dimension finance et direction.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "8 ans minimum",
+      "missions": "pilotage stratégique exécutif, programmes transverses, modèles financiers, rédaction pour le conseil d'administration, appui aux levées de fonds et partenariats",
+      "visa": "Non mentionné",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z"
     },
     {
       "entreprise": "China Eastern Airlines",
@@ -12654,6 +13382,90 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-24T15:34:19Z"
+    },
+    {
+      "entreprise": "Monumint",
+      "titre": "Strategic Advisor",
+      "lieu": "US / Remote (US)",
+      "date_publication": "2026-10-10",
+      "lien": "https://www.ycombinator.com/companies/monumint/jobs/4ao5iXu-strategic-advisor",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 1,
+      "raison": "Ce poste est un rôle de conseil externe et ponctuel (environ 30 minutes par mois) qui exige plus de 10 ans d'expérience en services financiers et un profil de dirigeant bancaire, très éloigné du poste interne de bras droit ou de product owner recherché ; de plus l'annonce exige explicitement d'être citoyen américain ou détenteur d'un visa.",
+      "type_contrat": "Autre",
+      "niveau": "Senior",
+      "experience_demandee": "11 ans minimum",
+      "missions": "conseil ponctuel, introductions dans le réseau, retours sur le produit",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "W24"
+    },
+    {
+      "entreprise": "Stoa",
+      "titre": "Chief of Staff",
+      "lieu": "San Francisco, CA, US",
+      "date_publication": "2026-10-10",
+      "lien": "https://www.ycombinator.com/companies/stoa/jobs/eWTo7MT-chief-of-staff",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 1,
+      "raison": "Le poste correspond à votre cible de Chief of Staff, mais l'annonce exige explicitement « US citizen/visa only », ce qui vous exclut faute de visa de travail américain.",
+      "type_contrat": "CDI",
+      "niveau": "Junior",
+      "experience_demandee": "Aucune (débutants acceptés)",
+      "missions": "projets transversaux, rythme opérationnel, gouvernance, suivi des investisseurs, relations juridiques",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S26"
+    },
+    {
+      "entreprise": "Zip",
+      "titre": "GTM Strategy & Operations Manager",
+      "lieu": "New York City",
+      "date_publication": "2026-10-10",
+      "lien": "https://www.ycombinator.com/companies/zip/jobs/P6v20iH-gtm-strategy-operations-manager",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le poste exige 5 ans d'expérience minimum et 8 ans dans la description, ce qui dépasse largement votre limite de 3 ans, et la mention « US citizen/visa only » indique une réservation aux citoyens ou détenteurs de visa, ce qui vous exclut.",
+      "type_contrat": "Non précisé",
+      "niveau": "Senior",
+      "experience_demandee": "5+ ans (8+ ans dans la liste des critères)",
+      "missions": "opérations SE, planification stratégique, cadence GTM, pilotage transverse, analyse de données",
+      "visa": "Nationalité ou visa exigé",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S20"
+    },
+    {
+      "entreprise": "Zip",
+      "titre": "Business Operations Manager",
+      "lieu": "San Francisco",
+      "date_publication": "2026-10-10",
+      "lien": "https://www.ycombinator.com/companies/zip/jobs/uJarX7a-business-operations-manager",
+      "source": "Y Combinator",
+      "pertinente": false,
+      "score": 2,
+      "raison": "Le visa est explicitement réservé aux citoyens américains (« US citizen/visa only »), et l'expérience demandée est de 6 ans, au-delà de votre limite de 3 ans ; le poste est de plus senior.",
+      "type_contrat": "CDI",
+      "niveau": "Senior",
+      "experience_demandee": "6+ ans",
+      "missions": "projets transverses zero-to-one, processus opérationnels, analyse de performance, pilotage avec la direction",
+      "visa": "Non mentionné",
+      "pays": "États-Unis",
+      "afrique": false,
+      "volet": "startups",
+      "premiere_vue": "2026-12-09T18:43:39Z",
+      "yc": "S20"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Technik AG)",
@@ -12892,7 +13704,8 @@
       "pays": "Indonésie",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-19T10:38:34Z"
+      "premiere_vue": "2026-11-19T10:38:34Z",
+      "yc": "S18"
     },
     {
       "entreprise": "Souk ",
@@ -13032,26 +13845,6 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-19T09:55:37Z"
-    },
-    {
-      "entreprise": "Firestorm",
-      "titre": "Deputy Chief of Staff",
-      "lieu": "San Diego, CA, USA",
-      "date_publication": "2026-09-26",
-      "lien": "https://jobs.gem.com/firestorm/am9icG9zdDrchHhbpyL_yl_iHFmDbtNO",
-      "source": "Fonds d'investissement (US)",
-      "pertinente": false,
-      "score": 2,
-      "raison": "Le poste est pertinent sur le fond (bras droit du CEO dans une scale-up de défense), mais l'exigence ITAR/EAR impose d'être citoyen américain ou résident permanent, ce qui vous exclut sans visa de travail américain.",
-      "type_contrat": "Non précisé",
-      "niveau": "Intermédiaire",
-      "experience_demandee": "3 ans minimum",
-      "missions": "agenda et boîte mail du CEO, préparation de réunions, levée de fonds, présentations, projets spéciaux, corporate development",
-      "visa": "Nationalité ou visa exigé",
-      "pays": "États-Unis",
-      "afrique": false,
-      "volet": "startups",
-      "premiere_vue": "2026-11-22T13:05:49Z"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Group Business Services Sp. z o.o.)",
@@ -13272,7 +14065,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "W20"
     },
     {
       "entreprise": "Beam",
@@ -13292,7 +14086,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W22"
     },
     {
       "entreprise": "HUD",
@@ -13312,7 +14107,8 @@
       "pays": "États-Unis, Singapour, Asie (remote)",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W25"
     },
     {
       "entreprise": "HUD",
@@ -13332,7 +14128,8 @@
       "pays": "États-Unis, Singapour, Asie (remote), Amérique du Nord (remote)",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W25"
     },
     {
       "entreprise": "FirstWork",
@@ -13352,7 +14149,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S24"
     },
     {
       "entreprise": "Lufthansa Group (SunExpress)",
@@ -13468,7 +14266,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "S16"
     },
     {
       "entreprise": "Manicule",
@@ -13489,7 +14288,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "X26"
     },
     {
       "entreprise": "Ooak Data",
@@ -13509,7 +14309,8 @@
       "pays": "France",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S26"
     },
     {
       "entreprise": "SiPhox Health",
@@ -13529,7 +14330,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S20"
     },
     {
       "entreprise": "Etihad Airways",
@@ -13587,7 +14389,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S22"
     },
     {
       "entreprise": "HillStar",
@@ -13607,7 +14410,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "F26"
     },
     {
       "entreprise": "Uplane",
@@ -13628,7 +14432,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "F25"
     },
     {
       "entreprise": "Lufthansa Group (Lufthansa Group Business Services Sp. z o.o.)",
@@ -13668,7 +14473,8 @@
       "afrique": false,
       "volet": "startups",
       "premiere_vue": "2026-11-18T15:39:00Z",
-      "ecartee_sur_titre": true
+      "ecartee_sur_titre": true,
+      "yc": "F25"
     },
     {
       "entreprise": "Corgi",
@@ -13688,7 +14494,8 @@
       "pays": "États-Unis, Royaume-Uni",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S24"
     },
     {
       "entreprise": "Vela",
@@ -13708,7 +14515,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "YC"
     },
     {
       "entreprise": "Drillbit",
@@ -13728,7 +14536,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S24"
     },
     {
       "entreprise": "Posh",
@@ -13748,7 +14557,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W22"
     },
     {
       "entreprise": "Tennr",
@@ -13768,7 +14578,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "W23"
     },
     {
       "entreprise": "BoldVoice",
@@ -13788,7 +14599,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S21"
     },
     {
       "entreprise": "Aviator",
@@ -13808,7 +14620,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S21"
     },
     {
       "entreprise": "Reframe",
@@ -13828,7 +14641,8 @@
       "pays": "États-Unis",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "YC"
     },
     {
       "entreprise": "Landeed",
@@ -13848,7 +14662,8 @@
       "pays": "Inde",
       "afrique": false,
       "volet": "startups",
-      "premiere_vue": "2026-11-18T15:39:00Z"
+      "premiere_vue": "2026-11-18T15:39:00Z",
+      "yc": "S22"
     }
   ]
 }
