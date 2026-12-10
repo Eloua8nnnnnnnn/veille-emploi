@@ -47,11 +47,11 @@ Autorisations reçues par e-mail (lecture quotidienne, usage personnel, aucune r
 ## Volet 2 : startups et scale-ups
 
 ### Postes recherchés
-Chief of Staff, bras droit du CEO, chargé de projets stratégiques auprès de la direction générale, au sein d'une startup ou d'une scale-up.
-Aussi : product owner et product manager junior (0 à 3 ans d'expérience), associate product manager, product analyst.
+Chief of Staff, bras droit du CEO, chargé de projets stratégiques auprès de la direction générale, au sein d'une startup ou d'une scale-up. **Priorité (10/12/2026) : Chief of Staff dans des startups aux États-Unis, idéalement passées par Y Combinator** (onglet « YC » du tableau de bord).
+Les postes produit (product owner, product manager, APM, product analyst) sont **mis en pause** dans ce volet depuis le 10/12/2026 ; je les réactiverai peut-être.
 
 ### Mots-clés à cibler
-"Chief of Staff", "Bras droit CEO", "CEO Office", "Chief of Staff / Assistant", "Project Manager Strategy", "Chef de projet transformation", "Product Owner", "Product Manager", "Associate Product Manager", "Product Analyst"
+"Chief of Staff", "Bras droit CEO", "CEO Office", "Chief of Staff / Assistant", "Project Manager Strategy", "Chef de projet transformation", "Founder's Associate", "BizOps", "Strategy & Operations"
 
 ### À exclure
 - Assistant de direction traditionnel (secrétariat pur, gestion d'agendas de cadres de grands groupes)
@@ -66,10 +66,10 @@ Je cherche un poste **interne**, au cœur d'une structure entrepreneuriale en cr
 - Afrique : uniquement les postes particulièrement intéressants, à présenter dans une section à part pour que je juge moi-même
 
 ### Sources d'offres
-- **États-Unis** : les offres publiques de Y Combinator (ycombinator.com/jobs ; Work at a Startup bloque les robots). Depuis le 08/12/2026, le robot lit aussi la page « Jobs » de chaque startup YC de la baie de San Francisco qui recrute (environ 800, d'après l'annuaire public yc-oss) : la moitié un jour, l'autre moitié le lendemain, car YC refuse au-delà de quelques centaines de pages d'affilée. Pas de tri sur le visa ni sur la nationalité des fondateurs : Claude juge chaque offre.
+- **États-Unis** : les offres publiques de Y Combinator (ycombinator.com/jobs ; Work at a Startup bloque les robots). Depuis le 10/12/2026, le robot lit aussi la page « Jobs » de chaque startup YC basée aux États-Unis qui recrute (environ 1 200, d'après l'annuaire public yc-oss) : un tiers par jour, car YC refuse au-delà de quelques centaines de pages d'affilée. Pas de tri sur le visa ni sur la nationalité des fondateurs : Claude juge chaque offre.
 - **Tag YC** : chaque offre d'une startup passée par YC porte sa promotion (ex. « YC S23 »), d'après l'annuaire yc-oss (startups actives, nom unique, même pays que l'offre). Filtre « Baie de San Francisco » dans le menu des pays du tableau de bord.
 - **Fonds d'investissement** : les job boards publics (Getro) de Accel, General Catalyst, Insight, Khosla, Thrive, Craft, Techstars, Antler (Asie du Sud-Est) et MEVP (Moyen-Orient), limités aux startups jusqu'à la série C. Fonds européens (Getro) : Atomico, Creandum, Point Nine, HV Capital, Earlybird, Dawn, byFounders, MMC et Speedinvest. Fonds sur Consider (recherche publique du site, avec le jeton de session donné à chaque visiteur ; sans connexion ; arrêt en cas de captcha) : Balderton, Notion, Alven, XAnge, Sequoia, Lightspeed, Peak XV et Monk's Hill ; Consider ne distingue pas les séries B, C, D…, donc 500 salariés au plus au-delà de la série A. Si un fonds ne répond pas, le robot lit les autres et ne retire aucune offre de cette source ce jour-là. Pas encore lus : a16z (autre outil), Index Ventures (page à étudier), EQT Ventures (bloque le robot) ; pas de site d'offres trouvé pour Partech, Eurazeo et Northzone. Aussi : le fil mensuel « Who is hiring? » de Hacker News.
-- **LinkedIn** (partout) : recherche publique sans connexion, offres de la semaine, « Chief of Staff / Founder's Associate / Founder's Office » et « Strategy & Operations / Business Operations », à Singapour, Hong Kong, Dubaï, Abu Dhabi, Riyad, Tokyo, Séoul, Jakarta, Bangalore, New York, San Francisco, Londres, Berlin, Munich, Stockholm, Barcelone, Paris et Amsterdam. Une pause entre chaque requête ; si LinkedIn freine le robot, il s'arrête pour la journée. Claude ne garde que les startups et scale-ups.
+- **LinkedIn** (partout) : recherche publique sans connexion, offres de la semaine, « Chief of Staff / Founder's Associate / Founder's Office » et « Strategy & Operations / Business Operations », d'abord aux États-Unis (San Francisco, New York, Los Angeles, Boston, Austin, Seattle, Miami), puis à Singapour, Hong Kong, Dubaï, Abu Dhabi, Riyad, Tokyo, Séoul, Jakarta, Bangalore, Londres, Berlin, Munich, Stockholm, Barcelone, Paris et Amsterdam. Une pause entre chaque requête ; si LinkedIn freine le robot, il s'arrête pour la journée. Claude ne garde que les startups et scale-ups.
 - **France** : les sites carrières des entreprises de la promotion en cours du French Tech Next40/120. Le robot lit les 53 entreprises (sur 120, promotion 2026) dont l'outil de recrutement a une interface publique (Lever, Ashby, Greenhouse, Teamtailor, Workable, Recruitee, SmartRecruiters). Les autres utilisent Welcome to the Jungle (lu par la recherche WTTJ ci-dessous) ou leur propre site.
 - **Asie et Moyen-Orient** : Tech in Asia refuse tout ce qui n'est pas un vrai navigateur (non lu). Le robot lit à la place une liste de scale-ups (Grab, Airwallex, Coupang, Careem, Tamara…) dont l'outil de recrutement a une interface publique.
 - **Afrique** : une liste de scale-ups africaines (Jumia, Moniepoint, M-KOPA, Kuda, Yassir…) lues de la même façon.
@@ -80,7 +80,7 @@ Je cherche un poste **interne**, au cœur d'une structure entrepreneuriale en cr
 - N'utilise que des sources accessibles publiquement. Si une source ne peut pas être consultée automatiquement, signale-le-moi.
 
 ### Droit de travailler
-Je n'ai pas de visa de travail hors de l'Union européenne. Écarte les offres qui exigent explicitement la nationalité du pays ou un visa déjà obtenu (par exemple « US citizen / visa only »). Si l'annonce indique que l'entreprise parraine les visas, signale-le.
+Je n'ai pas de visa de travail hors de l'Union européenne. **En startup, ne jamais écarter une offre à cause du visa** (décision du 10/12/2026) : beaucoup d'annonces disent « US citizen / visa only » par défaut alors qu'une solution existe. Le tableau de bord signale « Visa parrainé » ou « Visa exigé », et je juge moi-même.
 
 ---
 

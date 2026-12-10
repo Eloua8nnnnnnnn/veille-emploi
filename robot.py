@@ -69,8 +69,9 @@ MOTS_EXCLUS_VIE = re.compile(
 MOTS_CIBLES_STARTUP = re.compile(
     r"\b(chief of staff|ceo office|office of the ceo|founder'?s? (?:associate|office)|founding associate|bras droit"
     r"|strateg\w*|bizops|business operations|strategy (?:&|and) operations|special projects"
-    r"|transformation|project manager|chef de projets?|generalist|operations associate"
-    r"|product owner|product manager|product analyst|associate product|apm)\b",
+    r"|transformation|project manager|chef de projets?|generalist|operations associate|biz ?ops|founding operations)\b",
+    # Postes produit (product owner / manager / analyst, APM) mis en pause le 10/12/2026 : focus Chief of Staff.
+    # Pour les réactiver, ajouter ici : |product owner|product manager|product analyst|associate product|apm
     re.I,
 )
 MOTS_EXCLUS_STARTUP = re.compile(
@@ -536,8 +537,7 @@ def business_france():
     return offres
 
 
-BAIE_SF = re.compile(r"San Francisco|Palo Alto|Mountain View|San Mateo|Redwood City|Menlo Park|Oakland|Berkeley"
-                     r"|Sunnyvale|San Jose|Burlingame|Santa Clara|Foster City|Emeryville|Los Altos|Cupertino|San Bruno")
+USA = re.compile(r"\bUSA\b|United States")  # pays dans la liste yc-oss (« San Francisco, CA, USA »)
 
 
 def y_combinator():
@@ -546,7 +546,7 @@ def y_combinator():
     Chaque page affiche au plus une cinquantaine d'offres : on lit la page « Operations » et les pages
     par ville, puis on ouvre seulement les annonces nouvelles qui passent le tri par mots-clés."""
     base = "https://www.ycombinator.com"
-    pages = ["operations", "product-manager"] + [f"operations/{ville}" for ville in (
+    pages = ["operations"] + [f"operations/{ville}" for ville in (
         "san-francisco", "new-york", "los-angeles", "seattle", "boston", "austin", "chicago", "remote",
         "london", "paris", "berlin", "amsterdam", "europe", "singapore", "dubai", "india")]
     aujourd_hui = datetime.now(timezone.utc)
@@ -562,22 +562,23 @@ def y_combinator():
             })
         time.sleep(1)
     # Ces pages ne montrent qu'une cinquantaine d'offres : on lit aussi la page « Jobs » de chaque startup YC
-    # de la baie de San Francisco qui recrute (environ 800, liste publique yc-oss)
+    # basée aux États-Unis qui recrute (environ 1 200, liste publique yc-oss)
     try:
-        startups_sf = [s for s in lire("https://yc-oss.github.io/api/companies/all.json").json()
-                       if s.get("isHiring") and s.get("status") == "Active" and BAIE_SF.search(s.get("all_locations") or "")]
+        startups_us = [s for s in lire("https://yc-oss.github.io/api/companies/all.json").json()
+                       if s.get("isHiring") and s.get("status") == "Active" and USA.search(s.get("all_locations") or "")]
     except Exception as erreur:
-        print(f"⚠️  Liste des startups YC illisible ({erreur}) : pages des startups de San Francisco non lues")
-        startups_sf = []
-    # YC refuse au-delà de quelques centaines de pages d'affilée : une moitié des startups un jour, l'autre le lendemain.
+        print(f"⚠️  Liste des startups YC illisible ({erreur}) : pages des startups américaines non lues")
+        startups_us = []
+    # YC refuse au-delà de quelques centaines de pages d'affilée : un tiers des startups par jour (chacune lue tous les 3 jours).
     # Les startups non lues ce jour-là gardent leurs offres (elles ne sont pas retirées du tableau de bord).
-    startups_sf.sort(key=lambda s: s["slug"])
-    jour = aujourd_hui.toordinal() % 2
-    for s in startups_sf[1 - jour::2]:
-        ENTREPRISES_EN_ECHEC.add(s["name"])
-    startups_sf = startups_sf[jour::2]
+    startups_us.sort(key=lambda s: s["slug"])
+    jour = aujourd_hui.toordinal() % 3
+    for n, s in enumerate(startups_us):
+        if n % 3 != jour:
+            ENTREPRISES_EN_ECHEC.add(s["name"])
+    startups_us = startups_us[jour::3]
     lues = 0
-    for n, s in enumerate(startups_sf):
+    for n, s in enumerate(startups_us):
         try:
             postes = props_yc(lire(f"{base}/companies/{s['slug']}/jobs").text).get("jobPostings") or []
         except Exception:
@@ -585,8 +586,8 @@ def y_combinator():
             try:
                 postes = props_yc(lire(f"{base}/companies/{s['slug']}/jobs").text).get("jobPostings") or []
             except Exception as erreur:
-                print(f"⚠️  Y Combinator : lecture des startups de San Francisco arrêtée ({erreur})")
-                ENTREPRISES_EN_ECHEC.update(x["name"] for x in startups_sf[n:])  # leurs offres sont gardées
+                print(f"⚠️  Y Combinator : lecture des startups américaines arrêtée ({erreur})")
+                ENTREPRISES_EN_ECHEC.update(x["name"] for x in startups_us[n:])  # leurs offres sont gardées
                 break
         lues += 1
         for o in postes:
@@ -595,7 +596,7 @@ def y_combinator():
                 "date_publication": date_relative(o.get("createdAt") or "", aujourd_hui), "lien": base + o["url"],
             })
         time.sleep(1)
-    print(f"Y Combinator : {lues} startups de San Francisco lues sur {len(startups_sf)} prévues aujourd'hui, {len(offres)} offres en tout")
+    print(f"Y Combinator : {lues} startups américaines lues sur {len(startups_us)} prévues aujourd'hui, {len(offres)} offres en tout")
     for offre in offres.values():
         if offre["lien"] in LIENS_CONNUS or not filtre_titre("Y Combinator", offre["titre"]):
             continue
@@ -1169,8 +1170,10 @@ def fonds_consider():
 
 RECHERCHES_LINKEDIN = ['"Chief of Staff" OR "Founder\'s Associate" OR "Founders Associate" OR "Founder\'s Office"',
                        '"Strategy & Operations" OR "Strategy and Operations" OR "Business Operations" OR "BizOps"']
-VILLES_LINKEDIN = ["Singapore", "Hong Kong", "Dubai, United Arab Emirates", "Tokyo, Japan", "New York, United States",
-                   "San Francisco Bay Area", "London, United Kingdom", "Berlin, Germany", "Paris, France", "Amsterdam, Netherlands",
+VILLES_LINKEDIN = ["San Francisco Bay Area", "New York, United States", "Los Angeles, California, United States",
+                   "Boston, Massachusetts, United States", "Austin, Texas, United States", "Seattle, Washington, United States",
+                   "Miami, Florida, United States",  # les États-Unis d'abord : si LinkedIn freine, ce sont elles qui sont lues
+                   "Singapore", "Hong Kong", "Dubai, United Arab Emirates", "Tokyo, Japan", "London, United Kingdom", "Berlin, Germany", "Paris, France", "Amsterdam, Netherlands",
                    "Seoul, South Korea", "Jakarta, Indonesia", "Bengaluru, India", "Riyadh, Saudi Arabia", "Abu Dhabi, United Arab Emirates",
                    "Stockholm, Sweden", "Munich, Germany", "Barcelona, Spain"]
 
@@ -1497,15 +1500,16 @@ def consignes(volet="compagnies"):
         sujet = "des offres d'emploi en startup et scale-up"
         condition_poste = """1. Le poste correspond aux postes recherchés du volet 2 : Chief of Staff, bras droit du CEO,
      CEO Office, Founder's Associate, chargé de projets stratégiques ou de transformation auprès de
-     la direction, poste généraliste stratégie et opérations, ou poste produit junior : product owner,
-     product manager peu expérimenté, associate product manager, product analyst. Écarte les assistants de direction
+     la direction, poste généraliste stratégie et opérations (BizOps, Strategy & Operations).
+     Les postes produit (product manager, product owner…) ne sont PAS recherchés dans ce volet. Écarte les assistants de direction
      traditionnels (secrétariat, agendas), les office managers purs, les consultants en cabinet
      externe, et les postes purement techniques ou commerciaux.
      L'entreprise doit être une startup ou une scale-up en croissance : écarte les grands groupes établis
      (banques, multinationales, grandes entreprises tech cotées, cabinets de conseil ou de recrutement).
-     Écarte les offres au Brésil qui exigent le portugais. Écarte les offres qui exigent la
-     nationalité du pays ou un visa déjà obtenu (« US citizen », « must be authorized to work in
-     the US », « no visa sponsorship »). « US citizenship/visa not required » n'est PAS un motif de refus."""
+     Écarte les offres au Brésil qui exigent le portugais.
+     Le visa n'est JAMAIS un motif de refus dans ce volet, même si l'annonce indique « US citizen/visa only »
+     (case par défaut du formulaire Y Combinator, cochée même pour des postes à Paris), « must be authorized
+     to work in the US » ou « no visa sponsorship » : le candidat jugera lui-même. Renseigne seulement le champ visa."""
     elif volet == "autres":
         profil += "\n" + texte[texte.index("## Volet 1"):texte.index("## Volet 3")]
         sujet = "des offres de VIE (volontariat international en entreprise) et d'autres offres proches"
@@ -1519,6 +1523,8 @@ def consignes(volet="compagnies"):
         sujet = "des offres d'emploi de compagnies aériennes"
         condition_poste = """1. Le poste correspond aux postes recherchés du volet 1 (business analyst, business owner,
      product owner, product manager peu expérimenté, ou intitulés proches)."""
+    nationaux = ("Écarte aussi les postes qui " if volet == "startups"  # en startup, le visa n'est jamais un motif de refus
+                 else "Écarte aussi les postes réservés aux nationaux du pays, et ceux qui ")
     return f"""Tu aides un candidat à trier {sujet}.
 
 {profil}
@@ -1531,7 +1537,7 @@ Pour l'offre fournie, réponds en français :
      (4 ans, 5 ans…) ou s'il s'agit d'un poste senior, de direction ou d'encadrement d'équipe.
   3. Le contrat est un CDI, un CDD, un VIE, un graduate program ou un stage. Un contrat non précisé n'est PAS un motif de refus :
      écarte uniquement les autres types de contrats explicitement indiqués (freelance, intérim…).
-  Écarte aussi les postes réservés aux nationaux du pays, et ceux qui exigent une autre langue que
+  {nationaux}exigent une autre langue que
   le français ou l'anglais (par exemple l'allemand courant). Si cette autre langue est seulement un
   plus (« un atout », « nice to have », « is a plus »), garde l'offre et signale-le dans la raison.
   Le candidat est citoyen français : il peut travailler sans permis dans toute l'Union européenne,
@@ -1541,7 +1547,8 @@ Pour l'offre fournie, réponds en français :
 - raison : une phrase qui justifie le verdict, en vouvoyant le candidat.
 - missions : les missions en une phrase courte (ex. « produit, priorisation, suivi des indicateurs »).
 - experience_demandee : par exemple « 2 ans minimum » ou « Non précisée ».
-- visa : « Parrainé » seulement si l'annonce dit que l'entreprise parraine les visas.
+- visa : « Parrainé » seulement si l'annonce dit que l'entreprise parraine les visas ; « Nationalité ou visa exigé »
+  si elle exige la nationalité ou un visa déjà obtenu (dont « US citizen/visa only »).
 - pays : le pays du poste, en français.
 - afrique : true si le poste est situé en Afrique, false sinon."""
 

@@ -286,8 +286,9 @@
   </div>
 
   <nav class="creux">
-    <button data-onglet="compagnies" class="actif">Compagnies aériennes</button>
-    <button data-onglet="startups">Offres en startup</button>
+    <button data-onglet="yc" class="actif">Startups YC</button>
+    <button data-onglet="startups">Autres startups</button>
+    <button data-onglet="compagnies">Compagnies aériennes</button>
     <button data-onglet="autres">Offres autres</button>
     <button data-onglet="candidatures">Mes candidatures</button>
   </nav>
@@ -378,7 +379,7 @@ const JOURS_ANCIENNE = 30;  // grisées au-delà
 const JOURS_MAX = 60;       // plus affichées du tout au-delà
 const STAGES = ["Stage", "Alternance"];
 let donnees = { offres: [] };
-let ongletActif = "compagnies";
+let ongletActif = "yc";
 let candidatures = { lignes: [], etats: [], contrats: [] };
 
 // ---------- Stockage dans le navigateur (protégé : peut être indisponible) ----------
@@ -512,8 +513,11 @@ function etatPreparation(o) {
 const BAIE_SF = /San Francisco|\bSF\b|Bay Area|Palo Alto|Mountain View|San Mateo|Redwood City|Menlo Park|Oakland|Berkeley|Sunnyvale|San Jose|Burlingame|Santa Clara|Foster City|Emeryville|Los Altos|Cupertino|San Bruno/i;
 const dansLaBaie = o => BAIE_SF.test(o.lieu || "");
 
+// Onglet « Startups YC » : les offres en startup des entreprises passées par Y Combinator ; « Autres startups » : le reste
 function offresDuVolet() {
-  return donnees.offres.filter(o => o.volet === ongletActif && joursDepuis(o.date_publication) <= JOURS_MAX);
+  const volet = ongletActif === "yc" ? "startups" : ongletActif;
+  return donnees.offres.filter(o => o.volet === volet && joursDepuis(o.date_publication) <= JOURS_MAX &&
+    (volet !== "startups" || !!o.yc === (ongletActif === "yc")));
 }
 
 function afficherOffres() {
@@ -529,7 +533,7 @@ function afficherOffres() {
   remplirMenu($("f-niveau"), "Tous les niveaux", toutes.map(o => o.niveau));
 
   if (!toutes.length) {
-    const textes = { startups: "Aucune offre en startup pour l'instant : le robot les ajoute chaque matin.", autres: "Aucune offre VIE pour l'instant : le robot les ajoute chaque matin." };
+    const textes = { yc: "Aucune offre de startup YC pour l'instant : le robot les ajoute chaque matin.", startups: "Aucune offre en startup pour l'instant : le robot les ajoute chaque matin.", autres: "Aucune offre VIE pour l'instant : le robot les ajoute chaque matin." };
     $("liste-offres").innerHTML = `<p class="vide">${textes[ongletActif] || "Aucune offre pour l'instant."}</p>`;
     return;
   }
@@ -598,6 +602,7 @@ function carteOffre(o) {
         ${ancienne ? '<span class="etiquette c-gris">Plus de 30 jours</span>' : ""}
         <span class="etiquette ${couleurContrat(o.type_contrat)}">${echapper(o.type_contrat)}</span>
         ${o.visa === "Parrainé" ? '<span class="etiquette visa">Visa parrainé</span>' : ""}
+        ${o.visa === "Nationalité ou visa exigé" ? '<span class="etiquette c-gris" title="L\'annonce demande la nationalité ou un visa déjà obtenu (souvent une case cochée par défaut)">Visa exigé ?</span>' : ""}
         ${o.yc ? `<span class="etiquette yc" title="Startup passée par Y Combinator">YC${o.yc === "YC" ? "" : " " + echapper(o.yc)}</span>` : ""}
         <a class="titre" href="${echapper(o.lien)}" target="_blank" rel="noopener">${echapper(o.titre)}</a>
       </div>
