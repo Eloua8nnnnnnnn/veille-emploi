@@ -136,14 +136,8 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [
-    {
-     "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/",
-     "lieu": "Plusieurs secteurs ouverts en France"
-    }
-   ],
-   "empreinte": "4f87553f5e2ecb6944fc5f2e4f346b7ec369272c"
+   "offres": [],
+   "empreinte": "9b8534703da5bc80734227b4eb82ef60fd69c5af"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -505,21 +499,21 @@
    "offres": [
     {
      "titre": "Product Engineer (reliability)",
-     "lien": "mailto:jobs@fleuret.ai?subject=Product%20Engineer",
+     "lien": "http://fleuret.ai/careers",
      "lieu": "Paris, hybrid"
     },
     {
      "titre": "Product Designer (UI/UX)",
-     "lien": "mailto:jobs@fleuret.ai?subject=Product%20Designer",
+     "lien": "http://fleuret.ai/careers",
      "lieu": "Paris, hybrid"
     },
     {
      "titre": "Account Executive",
-     "lien": "mailto:jobs@fleuret.ai?subject=Account%20Executive",
+     "lien": "http://fleuret.ai/careers",
      "lieu": "Paris, hybrid"
     }
    ],
-   "empreinte": "d05b78eab03a7b1fc10e2bbce3efc2f57ef42cdd"
+   "empreinte": "98a914c15b121fa4cda480d9d11a63990cf0917a"
   },
   "Voltaback": {
    "site": "http://www.voltaback.com/",
@@ -1113,7 +1107,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "a6427112548ca2c788da252e0db3b5eaeb7f5114"
+   "empreinte": "645b184fdc74b450b7ced5c0a94f786e5671359e"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1941,7 +1935,41 @@
    "1340651",
    "1357161",
    "1282318",
-   "1319934"
+   "1319934",
+   "1318973",
+   "1356393",
+   "1339126",
+   "1356712",
+   "1314204",
+   "1348803",
+   "1357136",
+   "1354535",
+   "1318702",
+   "1355088",
+   "1357246",
+   "1321003",
+   "1335728",
+   "1357281",
+   "1343290",
+   "1333814",
+   "1309269",
+   "1357662",
+   "1282405",
+   "1337645",
+   "1348954",
+   "1346980",
+   "1342806",
+   "1343038",
+   "1349181",
+   "1342214",
+   "1320467",
+   "1347784",
+   "1348986",
+   "1348534",
+   "1342279",
+   "1347939",
+   "1261658",
+   "1345918"
   ],
   "startups": {}
  }
