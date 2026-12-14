@@ -998,7 +998,9 @@ def site_product_hunt(id_produit):
     """Adresse du site d'un produit Product Hunt, lue dans la redirection (sans suivre le lien)."""
     reponse = requests.head(f"https://www.producthunt.com/r/p/{id_produit}", headers=EN_TETES, timeout=20)
     adresse = urlparse(reponse.headers.get("location", ""))
-    return f"{adresse.scheme}://{adresse.netloc}/" if adresse.scheme.startswith("http") else ""
+    if not adresse.scheme.startswith("http"):  # pas de redirection (par exemple, Product Hunt refuse le robot)
+        raise requests.RequestException(f"pas de redirection (code {reponse.status_code})")
+    return f"{adresse.scheme}://{adresse.netloc}/"
 
 
 def product_hunt():
@@ -1006,7 +1008,7 @@ def product_hunt():
     suivi = charger_suivi()
     ph = suivi.setdefault("producthunt", {"lus": [], "startups": {}})
     aujourd_hui = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    nouvelles = 0
+    nouvelles, echecs = 0, 0
     for entree in re.findall(r"<entry>(.*?)</entry>", lire(FLUX_PRODUCT_HUNT).text, re.S):
         id_produit = re.search(r"Post/(\d+)", entree).group(1)
         if id_produit in ph["lus"]:
@@ -1014,9 +1016,13 @@ def product_hunt():
         nom = html.unescape(re.search(r"<title>(.*?)</title>", entree, re.S).group(1)).strip()
         try:
             site = site_product_hunt(id_produit)
-        except Exception as erreur:
+        except Exception as erreur:  # non marqué comme lu : réessayé au prochain lancement
             print(f"⚠️  Product Hunt {nom} : adresse introuvable ({erreur})")
-            continue  # réessayé au prochain lancement
+            ph["derniere_erreur"] = f"{aujourd_hui} : {erreur}"  # gardée dans le fichier pour le diagnostic
+            echecs += 1
+            if echecs >= 3:  # Product Hunt refuse le robot : on s'arrête pour aujourd'hui
+                break
+            continue
         ph["lus"].append(id_produit)
         domaine = urlparse(site).netloc.lower().removeprefix("www.")
         if (not domaine or domaine in ph["startups"] or domaine in GRANDS_GROUPES
