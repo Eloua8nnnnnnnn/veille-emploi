@@ -136,8 +136,14 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [],
-   "empreinte": "9b8534703da5bc80734227b4eb82ef60fd69c5af"
+   "offres": [
+    {
+     "titre": "Agent commercial terrain (H/F)",
+     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lieu": "Plusieurs secteurs ouverts en France"
+    }
+   ],
+   "empreinte": "d16849588dc20d5642f071b047b8678d5cdbaad0"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -351,14 +357,8 @@
    "levee_le": "2026-10-20",
    "outil": "page",
    "page": "https://archeon-medical.com/career/",
-   "offres": [
-    {
-     "titre": "NEW Business Developer Permanent – Europe",
-     "lien": "https://archeon-medical.com/wp-content/uploads/2026/11/2026-Business-Developer-Archeon.pdf",
-     "lieu": "Europe"
-    }
-   ],
-   "empreinte": "aaed3646fa794a40080be799b6480dad2a25e540"
+   "offres": [],
+   "empreinte": "9c0f2a22fb481115ba8ba27c1134f94930c93f2d"
   },
   "CarbonFarm": {
    "site": "https://carbonfarm.tech/",
@@ -667,7 +667,7 @@
    "outil": "page",
    "page": "https://www.zeliq.com/customer-stories/join",
    "offres": [],
-   "empreinte": "140a83ab9c60f5394d4015379972f06ab97725a7"
+   "empreinte": "20d727e607fd070ea2cf55028bb57b3ce17ca2b7"
   },
   "PRIMO": {
    "site": "https://www.getprimo.com/fr",
@@ -1107,7 +1107,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "645b184fdc74b450b7ced5c0a94f786e5671359e"
+   "empreinte": "4c7a5b30bdd384a47fc708c4c5d7fca0245dc26c"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1759,7 +1759,7 @@
    "outil": "page",
    "page": "http://www.donecle.com/ https:/www.donecle.com/2026/09/japans-first-jal-and-donecle-launch-joint-verification-for-fully-autonomous-drone-aircraft-exterior-inspections/",
    "offres": [],
-   "empreinte": "547a12f017c2db21f18a032e842c09488b1a8d00"
+   "empreinte": "d4e172983514b92140e969d20802e627facd8904"
   },
   "Mirabelle": {
    "site": "http://www.mirabelle-retraite.fr/",
@@ -1803,6 +1803,7 @@
  },
  "producthunt": {
   "lus": [],
-  "startups": {}
+  "startups": {},
+  "derniere_erreur": "2026-12-14 : pas de redirection (code 403)"
  }
 }
