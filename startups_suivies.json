@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "Plusieurs secteurs ouverts en France"
+     "lien": "https://qru.pet",
+     "lieu": "Plusieurs secteurs ouverts en France (notamment Île-de-France)"
     }
    ],
-   "empreinte": "d16849588dc20d5642f071b047b8678d5cdbaad0"
+   "empreinte": "9442297a379f94b9df86ac30a5a5105382812d97"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -667,7 +667,7 @@
    "outil": "page",
    "page": "https://www.zeliq.com/customer-stories/join",
    "offres": [],
-   "empreinte": "20d727e607fd070ea2cf55028bb57b3ce17ca2b7"
+   "empreinte": "b9f0a4e0f75e2a9ec06e44bd3d5a69c474472ddc"
   },
   "PRIMO": {
    "site": "https://www.getprimo.com/fr",
@@ -1234,6 +1234,11 @@
    "page": "http://www.tsuga.com/resources/join-us",
    "offres": [
     {
+     "titre": "Head of finance",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDr_iEX37R72QvznepLiAIGA-head-of-finance",
+     "lieu": "Paris, France"
+    },
+    {
      "titre": "Senior Product Manager",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
      "lieu": "Paris, France"
@@ -1262,14 +1267,9 @@
      "titre": "Product Marketing Manager, USA",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrOPV1aG3tyBT62QxvjdHqo-product-marketing-manager-usa",
      "lieu": "United states - remote"
-    },
-    {
-     "titre": "Regional Marketing Manager, USA",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrRdRy8RawI9Z9YvUHuyULI-regional-marketing-manager-usa",
-     "lieu": "United states - remote"
     }
    ],
-   "empreinte": "2cbe28256edec3a8e31305125b5c8b7a9cc25845"
+   "empreinte": "9291bb15eb9f0b8c241cdce6f27d88f4cb9054d4"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1392,7 +1392,7 @@
    "outil": "page",
    "page": "http://eledone-ai.com/recrutement",
    "offres": [],
-   "empreinte": "37898e5d93055739c983377cd0c27673d4fa3f15"
+   "empreinte": "9de2ea34640c982ba911a66dec02b6d8e7a83a79"
   },
   "Alta Ares": {
    "site": "http://altaares.com/",
@@ -1604,19 +1604,9 @@
      "titre": "Account Manager",
      "lien": "https://www.thiasantementale.fr/jobs",
      "lieu": "Paris 8e"
-    },
-    {
-     "titre": "Product Manager",
-     "lien": "https://www.thiasantementale.fr/jobs",
-     "lieu": "Montpellier"
-    },
-    {
-     "titre": "Assistant(e) opérations et support",
-     "lien": "https://www.thiasantementale.fr/jobs",
-     "lieu": "Paris 8ème arrondissement"
     }
    ],
-   "empreinte": "8959bcc0aade17e2caf83f2fbd16668724f2718f"
+   "empreinte": "17fe277eca4832cf9db4c510817fddbf4bfddcd8"
   },
   "MySunBed": {
    "site": "http://mysunbed.com",
@@ -1804,6 +1794,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-14 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-16 : pas de redirection (code 403)"
  }
 }
