@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "Plusieurs secteurs ouverts en France (Île-de-France mentionnée)"
+     "lien": "https://qru.pet/",
+     "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "3e11e862c60e4adf2df9ed1fe107ac44ebc10c1b"
+   "empreinte": "c12d85b3d2ea47db2432e4b058881b90c71b60f2"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -288,7 +288,7 @@
      "lieu": "Paris"
     }
    ],
-   "empreinte": "03d0b6b7b7894f9fee5f87f2c2b65c33c60ac811"
+   "empreinte": "9d5d8994ba793be0f74eb40333f6dbee46202eba"
   },
   "Treewater": {
    "site": "https://www.treewater.fr/",
@@ -1107,7 +1107,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "7948d5edc7ca2685cf61a8424d130e24f84a362f"
+   "empreinte": "689f8a846dcc19e9183c8ae453def283fcb0c5ab"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1565,7 +1565,7 @@
    "outil": "page",
    "page": "https://tiva-performance.com/pages/performance-club",
    "offres": [],
-   "empreinte": "32e7eb94ae14084f35191852bef764b23c846253"
+   "empreinte": "2937ce5df3de2f011c1d5a74590f4b919ee40af3"
   },
   "Lucis": {
    "site": "https://www.lucis.life/fr",
@@ -1794,6 +1794,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-16 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-17 : pas de redirection (code 403)"
  }
 }
