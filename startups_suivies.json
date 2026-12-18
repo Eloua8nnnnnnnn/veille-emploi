@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/",
+     "lien": "https://qru.pet",
      "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "c12d85b3d2ea47db2432e4b058881b90c71b60f2"
+   "empreinte": "3cead14231c5cbb0ef8a6a022f185a2f32f01f43"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -273,6 +273,11 @@
      "lieu": "Paris"
     },
     {
+     "titre": "AI Engineer",
+     "lien": "https://weflayr.com/careers/ai-engineer/",
+     "lieu": "Paris"
+    },
+    {
      "titre": "Senior Rust Engineer",
      "lien": "https://weflayr.com/careers/senior-rust-engineer/",
      "lieu": "Paris"
@@ -288,7 +293,7 @@
      "lieu": "Paris"
     }
    ],
-   "empreinte": "9d5d8994ba793be0f74eb40333f6dbee46202eba"
+   "empreinte": "62ff019c056cf10a8ba2fb2ddd1c4f2198da0c27"
   },
   "Treewater": {
    "site": "https://www.treewater.fr/",
@@ -1060,7 +1065,7 @@
      "lieu": "Remote - France"
     }
    ],
-   "empreinte": "ff426a26dcb415e6d865cc0382a7a7a84854c188"
+   "empreinte": "15c39b9344dfcc7680f017dccaaa306ce7ac5040"
   },
   "Hekat Fluidics": {
    "site": "http://hekat.com/",
@@ -1107,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "689f8a846dcc19e9183c8ae453def283fcb0c5ab"
+   "empreinte": "1863e9610b770808d289458c7907fa5d05abb98a"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1262,14 +1267,9 @@
      "titre": "Sales Leader - West Coast",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
      "lieu": "United states - remote"
-    },
-    {
-     "titre": "Product Marketing Manager, USA",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDrOPV1aG3tyBT62QxvjdHqo-product-marketing-manager-usa",
-     "lieu": "United states - remote"
     }
    ],
-   "empreinte": "9291bb15eb9f0b8c241cdce6f27d88f4cb9054d4"
+   "empreinte": "f96705bce686fe5ef6c4ecea1cfd82d0077fb2e0"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1565,7 +1565,7 @@
    "outil": "page",
    "page": "https://tiva-performance.com/pages/performance-club",
    "offres": [],
-   "empreinte": "2937ce5df3de2f011c1d5a74590f4b919ee40af3"
+   "empreinte": "02185bab2bdba6cb170a9c799d706e6ae9c0ebe9"
   },
   "Lucis": {
    "site": "https://www.lucis.life/fr",
@@ -1794,6 +1794,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-17 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-18 : pas de redirection (code 403)"
  }
 }
