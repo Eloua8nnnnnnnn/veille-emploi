@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet",
-     "lieu": "Plusieurs secteurs ouverts en France"
+     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lieu": "France (plusieurs secteurs ouverts)"
     }
    ],
-   "empreinte": "3cead14231c5cbb0ef8a6a022f185a2f32f01f43"
+   "empreinte": "5a1c2fe470c35c17485aee0ad6e746cc9872c8f3"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -505,20 +505,20 @@
     {
      "titre": "Product Engineer (reliability)",
      "lien": "http://fleuret.ai/careers",
-     "lieu": "Paris, hybrid"
+     "lieu": "Paris, hybride"
     },
     {
      "titre": "Product Designer (UI/UX)",
      "lien": "http://fleuret.ai/careers",
-     "lieu": "Paris, hybrid"
+     "lieu": "Paris, hybride"
     },
     {
-     "titre": "Account Executive",
-     "lien": "http://fleuret.ai/careers",
-     "lieu": "Paris, hybrid"
+     "titre": "Business Account Executive",
+     "lien": "http://fleuret.ai/careers/account-executive",
+     "lieu": "Paris, hybride"
     }
    ],
-   "empreinte": "98a914c15b121fa4cda480d9d11a63990cf0917a"
+   "empreinte": "07f31776cb529ca4895240016b0bcc72325fd220"
   },
   "Voltaback": {
    "site": "http://www.voltaback.com/",
@@ -672,7 +672,7 @@
    "outil": "page",
    "page": "https://www.zeliq.com/customer-stories/join",
    "offres": [],
-   "empreinte": "b9f0a4e0f75e2a9ec06e44bd3d5a69c474472ddc"
+   "empreinte": "cccfcf55340ccffa6838dda89ed1ab3cd9670ce3"
   },
   "PRIMO": {
    "site": "https://www.getprimo.com/fr",
@@ -1112,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "1863e9610b770808d289458c7907fa5d05abb98a"
+   "empreinte": "d131be160b559fdb05f758f67d76d3d4de97f0d0"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1794,6 +1794,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-18 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-19 : pas de redirection (code 403)"
  }
 }
