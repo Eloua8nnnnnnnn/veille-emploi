@@ -136,8 +136,14 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [],
-   "empreinte": "3b8c6e212617bc672382aeda0915c91c00fbab5a"
+   "offres": [
+    {
+     "titre": "Agent commercial terrain (H/F)",
+     "lien": "https://qru.pet/",
+     "lieu": "Plusieurs secteurs ouverts en France"
+    }
+   ],
+   "empreinte": "5823522ef13f0dbfa1db46f61d434f6a1e1f5187"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -1106,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "d4e721181d2f12fa13f82715d1ab5fef06e41081"
+   "empreinte": "8272fbc318d43869066de9de5e732678f6c7cc63"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1233,37 +1239,47 @@
    "page": "http://www.tsuga.com/resources/join-us",
    "offres": [
     {
-     "titre": "Head of finance",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDr_iEX37R72QvznepLiAIGA-head-of-finance",
-     "lieu": "Paris, France"
+     "titre": "Enterprise Sales Account Executive, Spain",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDru0fk6nPl03J-UovfMB5fG-enterprise-sales-account-executive-spain",
+     "lieu": "Spain - remote"
     },
     {
-     "titre": "Senior Product Manager",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
-     "lieu": "Paris, France"
-    },
-    {
-     "titre": "Senior backend engineer - NodeJS / Rust",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDo2YcQupubW5r7HskHJZsry-senior-backend-engineer-nodejs-rust",
-     "lieu": "Paris, France"
-    },
-    {
-     "titre": "Enterprise Sales Account Executive, West Coast (USA)",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqZOzhgenrHzNMkf824BtQH-enterprise-sales-account-executive-west-coast-usa",
+     "titre": "Enterprise Sales Account Executive, US (West Coast)",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDoWWD-LC8iWV4TljxSw-4zr-enterprise-sales-account-executive-us-west-coast",
      "lieu": "United states - remote"
     },
     {
-     "titre": "Enterprise Sales Account Executive, East Coast (USA)",
-     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDqX3TEhVQ04Tn6fjvaU83AB-enterprise-sales-account-executive-east-coast-usa",
-     "lieu": "United states - remote"
+     "titre": "Enterprise Sales Account Executive, Spain (Copy)",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDreggGggnFMdHNx8KRDADqw-enterprise-sales-account-executive-spain-copy",
+     "lieu": "Spain - remote · Hybrid"
+    },
+    {
+     "titre": "Enterprise Sales Account Executive, New York",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq1CY1hScWoj6EOt8As-iwZ-enterprise-sales-account-executive-new-york",
+     "lieu": "New york, United states · Hybrid"
     },
     {
      "titre": "Sales Leader - West Coast",
      "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDq6bfexhLj7c4KWOgza9DBr-sales-leader-west-coast",
      "lieu": "United states - remote"
+    },
+    {
+     "titre": "Head of finance",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDr_iEX37R72QvznepLiAIGA-head-of-finance",
+     "lieu": "Paris, France · Hybrid"
+    },
+    {
+     "titre": "Senior Product Manager",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ-senior-product-manager",
+     "lieu": "Paris, France · Hybrid"
+    },
+    {
+     "titre": "Senior backend engineer - NodeJS / Rust",
+     "lien": "http://www.tsuga.com/about-us/careers/am9icG9zdDo2YcQupubW5r7HskHJZsry-senior-backend-engineer-nodejs-rust",
+     "lieu": "Paris, France · Hybrid"
     }
    ],
-   "empreinte": "f96705bce686fe5ef6c4ecea1cfd82d0077fb2e0"
+   "empreinte": "5e249f4fe0f75af87b92a5e146a11bc59867f499"
   },
   "Wheere": {
    "site": "http://wheere.io/",
@@ -1788,6 +1804,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-20 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-21 : pas de redirection (code 403)"
  }
 }
