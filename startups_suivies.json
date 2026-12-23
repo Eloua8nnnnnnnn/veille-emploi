@@ -136,8 +136,14 @@
    "levee_le": "2026-11-09",
    "outil": "page",
    "page": "https://qru.pet/offre-emploi-barf/",
-   "offres": [],
-   "empreinte": "17daa4e2208f1c868810d2ad0da3f74475476249"
+   "offres": [
+    {
+     "titre": "Agent commercial terrain (H/F)",
+     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lieu": "Plusieurs secteurs ouverts en France"
+    }
+   ],
+   "empreinte": "092594917cfd83cfdf9d5e5a816bfea06fdddd44"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -979,14 +985,14 @@
    "page": "https://www.ascendance-ft.com/career",
    "offres": [
     {
-     "titre": "Pre-sales Engineer (all gender)",
-     "lien": "https://taleez.com/apply/technical-pre-sales-all-gender-toulouse-ascendance-cdi",
+     "titre": "IT MANAGER (all gender)",
+     "lien": "https://taleez.com/apply/it-manager-all-gender-toulouse-ascendance-cdi",
      "lieu": "Toulouse"
     },
     {
-     "titre": "Approvisionneur / Gestionnaire de stock (all gender)",
-     "lien": "https://taleez.com/apply/approvisionneur-gestionnaire-de-stock-all-gender-muret-ascendance-cdi",
-     "lieu": "Muret"
+     "titre": "Pre-sales Engineer (all gender)",
+     "lien": "https://taleez.com/apply/technical-pre-sales-all-gender-toulouse-ascendance-cdi",
+     "lieu": "Toulouse"
     },
     {
      "titre": "Stage - Talent & RH (all gender)",
@@ -996,7 +1002,7 @@
     {
      "titre": "Stage - Technicien Production & Assemblage Batteries (all gender)",
      "lien": "https://taleez.com/apply/stage-technicien-production-assemblage-batteries-all-gender-muret-ascendance",
-     "lieu": "Muret"
+     "lieu": "Toulouse"
     },
     {
      "titre": "Strategy & Partnership Director (all gender)",
@@ -1024,7 +1030,7 @@
      "lieu": "Toulouse"
     }
    ],
-   "empreinte": "3ffcc9df08ab68483d42e50034a3f6ab14582dba"
+   "empreinte": "e6b145e38257857539f8a86ec4f07f65f5bf8e35"
   },
   "Womed": {
    "site": "http://www.womedtech.com/",
@@ -1106,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "ef6aee35fadfadee6b562601a711c7ce3a122f94"
+   "empreinte": "6a139c167c2416c1426481acd923f8dbe6cb1384"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1798,6 +1804,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-22 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-23 : pas de redirection (code 403)"
  }
 }
