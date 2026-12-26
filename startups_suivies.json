@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
+     "lien": "https://qru.pet",
      "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "a1edfc58f0d6d0f2f99c0da6929a2159f7c29249"
+   "empreinte": "9dfddd7090595b98aafbf8dab340bedb7ccf32da"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -1112,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "86d398e09a868e0c6c8c70de1533c95a70029700"
+   "empreinte": "337dae36c5e0ca1323ad18ba00ee8b0f279c3b10"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1509,7 +1509,12 @@
    "page": "http://www.npco.ai/careers",
    "offres": [
     {
-     "titre": "AI Deployment Engineer - AI & Industry",
+     "titre": "Research PhD Proposal - Foundation Models for Industrial Physics",
+     "lien": "http://www.npco.ai/careers/phd-proposal-foundation-models-industrial-physics",
+     "lieu": "paris"
+    },
+    {
+     "titre": "Engineering AI Deployment Engineer - AI & Industry",
      "lien": "http://www.npco.ai/careers/ai-deployment-engineer-ai-industry",
      "lieu": "paris"
     },
@@ -1544,7 +1549,7 @@
      "lieu": "paris"
     }
    ],
-   "empreinte": "5880f8397f245ed689536d502f6afccd220bc35c"
+   "empreinte": "246a1a7e50d76ed1063dc44a4172b5f94284f16b"
   },
   "noa": {
    "site": "https://noa.fit/",
@@ -1804,6 +1809,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-25 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-26 : pas de redirection (code 403)"
  }
 }
