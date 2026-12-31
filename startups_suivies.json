@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet/offre-emploi-barf/",
-     "lieu": "Plusieurs secteurs ouverts en France"
+     "lien": "https://qru.pet/",
+     "lieu": "Plusieurs secteurs ouverts en France (dont Île-de-France)"
     }
    ],
-   "empreinte": "b45931e1623e85f2c17c5ca435421bdc371fea94"
+   "empreinte": "cc22a73af64650726768f17745a3726804c0e761"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -880,7 +880,7 @@
    "outil": "page",
    "page": "https://www.olenbee.com/blog/titres-restaurant/comment-mettre-titres-restaurant-premier-recrutement/",
    "offres": [],
-   "empreinte": "66146d08e45b36fca5d2f00b09a9d947cc33dc7e"
+   "empreinte": "87d402ab4eea207a945d71974be8ae54c45d2fc8"
   },
   "Outline": {
    "site": "http://www.outlineapp.ai/",
@@ -1112,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "b6672e81e4393e7c7bb320960f36a72cc1bcba5a"
+   "empreinte": "dd4516ddfa2fee79d4ce2ca7d4e6ff32efa4725a"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1803,6 +1803,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2026-12-30 : pas de redirection (code 403)"
+  "derniere_erreur": "2026-12-31 : pas de redirection (code 403)"
  }
 }
