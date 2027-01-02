@@ -139,11 +139,11 @@
    "offres": [
     {
      "titre": "Agent commercial terrain (H/F)",
-     "lien": "https://qru.pet",
+     "lien": "https://qru.pet/offre-emploi-barf/",
      "lieu": "Plusieurs secteurs ouverts en France"
     }
    ],
-   "empreinte": "383f308abed67de78757a09d9c395eb19761ae79"
+   "empreinte": "40f2e0533b1068853408882eedddf944ebcef1aa"
   },
   "Gimii": {
    "site": "https://gimii.fr/",
@@ -1112,7 +1112,7 @@
    "outil": "page",
    "page": "http://www.helloaria.me/careers/",
    "offres": [],
-   "empreinte": "d2b383c96f5e8cb2653b9669bd75f6b33f2487e8"
+   "empreinte": "7ffacd206ced2262ec606fe98c20370c04df3918"
   },
   "En Carta Diagnostics": {
    "site": "http://www.encarta.bio/",
@@ -1803,6 +1803,6 @@
  "producthunt": {
   "lus": [],
   "startups": {},
-  "derniere_erreur": "2027-01-01 : pas de redirection (code 403)"
+  "derniere_erreur": "2027-01-02 : pas de redirection (code 403)"
  }
 }
